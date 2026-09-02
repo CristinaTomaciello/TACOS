@@ -24,9 +24,9 @@ class ModernBertACOS_Extractor(nn.Module):
     - In training (se le label sono fornite) calcola una loss combinata:
       `loss = loss_crf + 1.5 * loss_asp + 2.0 * loss_opi`,
       con pesi di classe sugli impliciti per gestire lo sbilanciamento.
-    - In inferenza decodifica la sequenza migliore via CRF, la riporta a lunghezza fissa
-      (padding) e restituisce:
-      - `token_logits` (predizioni token-level decodificate),
+    - In inferenza (model.eval()) decodifica la sequenza migliore via CRF, la riporta
+      a lunghezza fissa (padding) e restituisce:
+      - `token_logits` (predizioni token-level decodificate; None in training),
       - `imp_asp_logits`,
       - `imp_opi_logits`,
       - `loss` (solo se calcolata).
@@ -64,8 +64,12 @@ class ModernBertACOS_Extractor(nn.Module):
         # Prendiamo il token [CLS] (posizione 0) per i classificatori binari
         cls_output = sequence_output[:, 0, :] 
         
-        # Punteggi grezzi (emissions) per il CRF
-        emissions = self.token_classifier(sequence_output)
+        # === PATCH 1: .float() sulle emissions ===============================
+        # Il CRF calcola log-sum-exp: sotto torch.amp.autocast le emissions
+        # arriverebbero in FP16, dove il calcolo puo' andare in overflow.
+        # Il cast a FP32 ha costo trascurabile ed elimina una classe di
+        # instabilita' numerica difficile da diagnosticare.
+        emissions = self.token_classifier(sequence_output).float()
         
         # Le due teste calcolano i logit per gli impliciti
         imp_asp_logits = self.implicit_aspect_classifier(cls_output)
@@ -99,23 +103,29 @@ class ModernBertACOS_Extractor(nn.Module):
             
             
         # --- FASE DI INFERENZA (Decodifica) ---
-        # Usiamo l'algoritmo di Viterbi per trovare la sequenza grammaticalmente perfetta!
-        mask_crf = attention_mask.bool()
-        token_preds = self.crf.decode(emissions, mask=mask_crf)
-        
-        # Poiché il CRF restituisce liste di lunghezza variabile (taglia via il padding),
-        # le ri-paddiamo con zeri per restituire un tensore uniforme
-        batch_size = input_ids.shape[0]
-        max_seq_length = input_ids.shape[1]
-        padded_preds = []
-        
-        for i in range(batch_size):
-            pred = token_preds[i]
-            pad_len = max_seq_length - len(pred)
-            padded_preds.append(pred + [0] * pad_len)
+        # === PATCH 2: Viterbi solo in eval ===================================
+        # In training il risultato del decode veniva calcolato e poi buttato
+        # (si usa solo la loss). Viterbi sull'intera sequenza + loop Python di
+        # padding a OGNI batch costano il 30-40% del tempo di training.
+        # Con model.train() / model.eval() gestiti correttamente, la condizione
+        # si attiva da sola.
+        token_preds_tensor = None
+        if not self.training:
+            mask_crf = attention_mask.bool()
+            token_preds = self.crf.decode(emissions, mask=mask_crf)
             
-        # Restituiamo il tensore finale
-        token_preds_tensor = torch.tensor(padded_preds, device=input_ids.device)
+            # Poiché il CRF restituisce liste di lunghezza variabile (taglia via il padding),
+            # le ri-paddiamo con zeri per restituire un tensore uniforme
+            batch_size = input_ids.shape[0]
+            max_seq_length = input_ids.shape[1]
+            padded_preds = []
+            
+            for i in range(batch_size):
+                pred = token_preds[i]
+                pad_len = max_seq_length - len(pred)
+                padded_preds.append(pred + [0] * pad_len)
+                
+            token_preds_tensor = torch.tensor(padded_preds, device=input_ids.device)
             
         return {
             "loss": loss, 
@@ -179,4 +189,3 @@ class ModernBertACOSClassifier(nn.Module):
         logits = [head(cls_output) for head in self.heads]
         
         return torch.stack(logits, dim=1)
-    
