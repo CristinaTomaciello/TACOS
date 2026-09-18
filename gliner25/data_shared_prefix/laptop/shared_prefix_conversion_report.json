@@ -1,0 +1,81 @@
+{
+  "status": "PASS",
+  "source_untouched": true,
+  "source_directory": "/content/drive/MyDrive/tesi_colab/gliner25/data/laptop",
+  "output_directory": "/content/drive/MyDrive/tesi_colab/gliner25/data_shared_prefix/laptop",
+  "source_sha256": {
+    "train.jsonl": "f2a8393ed6ec9265eabbe8898b415d6449bec5d2e6dd79d2d71778cd3b29d826",
+    "dev.jsonl": "f5fb8e96c911372655f8cadc80782c8b5b337e048c45476180e0caf7bca08b78",
+    "test.jsonl": "375c2dd0db3c1ad9b41ae2784cbf53133258e26d07a1692ef3b06b7c4da91509",
+    "schema_metadata.json": "fd178a3b9a9c8f3ac6e20a8b87eccfa4bf3af13722bd5f251d5c9d27aa49c688",
+    "dataset_manifest.json": "c61629ef6ff8153e1b4e00a8afadd16eddb6d5e6ffdcd1961af11c7b460a52de"
+  },
+  "output_sha256": {
+    "train.jsonl": "668f01878cedd862e36272b10f92d5cdce7154a400b2c2b6ee91b0b54025afb8",
+    "dev.jsonl": "7dfa04cea5f84c952f171ff4f31366eeb44885618c23334231d701d1b6c5c73e",
+    "test.jsonl": "f487714d74cb9a7fca7345d35d83e69b429145cdc97bbc8cb1912f35a6c3c728",
+    "schema_metadata.json": "fd178a3b9a9c8f3ac6e20a8b87eccfa4bf3af13722bd5f251d5c9d27aa49c688"
+  },
+  "conversion_stats": {
+    "train": {
+      "sentences": 2934,
+      "raw_acos_records": 4163,
+      "original_category_entries": 503723,
+      "shared_category_entries": 355014,
+      "category_entry_reduction_pct": 29.521979341820803,
+      "original_sentiment_entries": 12489,
+      "shared_sentiment_entries": 8802
+    },
+    "dev": {
+      "sentences": 326,
+      "raw_acos_records": 439,
+      "original_category_entries": 53119,
+      "shared_category_entries": 39446,
+      "category_entry_reduction_pct": 25.740318906605918,
+      "original_sentiment_entries": 1317,
+      "shared_sentiment_entries": 978
+    },
+    "test": {
+      "sentences": 816,
+      "raw_acos_records": 1156,
+      "original_category_entries": 139876,
+      "shared_category_entries": 98736,
+      "category_entry_reduction_pct": 29.411764705882348,
+      "original_sentiment_entries": 3468,
+      "shared_sentiment_entries": 2448
+    }
+  },
+  "validation": {
+    "train": {
+      "sentences": 2934,
+      "failures": 0,
+      "native_duplicate_dedup_cases": 5,
+      "original_prefix_elements_total": 1065728,
+      "shared_prefix_elements_total": 751104,
+      "prefix_reduction_pct": 29.521979341820803,
+      "max_original_prefix_elements": 2560,
+      "max_shared_prefix_elements": 256
+    },
+    "dev": {
+      "sentences": 326,
+      "failures": 0,
+      "native_duplicate_dedup_cases": 0,
+      "original_prefix_elements_total": 112384,
+      "shared_prefix_elements_total": 83456,
+      "prefix_reduction_pct": 25.740318906605918,
+      "max_original_prefix_elements": 1280,
+      "max_shared_prefix_elements": 256
+    },
+    "test": {
+      "sentences": 816,
+      "failures": 0,
+      "native_duplicate_dedup_cases": 0,
+      "original_prefix_elements_total": 295936,
+      "shared_prefix_elements_total": 208896,
+      "prefix_reduction_pct": 29.411764705882348,
+      "max_original_prefix_elements": 1792,
+      "max_shared_prefix_elements": 256
+    }
+  },
+  "n_failures": 0
+}

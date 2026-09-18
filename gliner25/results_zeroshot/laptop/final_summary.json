@@ -1,0 +1,577 @@
+{
+  "domain": "laptop",
+  "model_name": "fastino/gliner2.5-base-v1",
+  "architecture": "boundary",
+  "record_mode": "anchorless",
+  "protocol": {
+    "dev_used": false,
+    "weight_updates": false,
+    "primary_threshold_source": "checkpoint boundary_settings.record_anchor_threshold",
+    "primary_overlap_source": "runtime native resolved policy",
+    "test_threshold_selection": false,
+    "sensitivity_curve_is_descriptive": true,
+    "internal_audit_scope": "full_test"
+  },
+  "n_test_sentences": 816,
+  "n_test_quadruples": 1156,
+  "primary": {
+    "threshold": 0.5,
+    "overlap_policy": "disallow",
+    "n_pred_quadruples_pre_dedup": 892,
+    "n_pred_quadruples": 794,
+    "n_sentences_with_pred": 770,
+    "n_decoder_issues": 54,
+    "n_public_prefix_contamination_flags": 0,
+    "n_gold_multi_record_sentences": 234,
+    "n_predicted_ge2_multi_sentences": 4,
+    "multi_record_cardinality_recovery": 0.017094017094017096,
+    "metrics": {
+      "protocol": "exact_match_strings",
+      "n_sentences": 816,
+      "primary": {
+        "precision": 0.003778337531486146,
+        "recall": 0.0025951557093425604,
+        "f1": 0.0030769230769230765,
+        "tp": 3,
+        "n_pred": 794,
+        "n_gold": 1156
+      },
+      "cascade": {
+        "AO": {
+          "precision": 0.0743073047858942,
+          "recall": 0.051304347826086956,
+          "f1": 0.060699588477366256,
+          "tp": 59,
+          "n_pred": 794,
+          "n_gold": 1150,
+          "delta_f1_from_previous": null
+        },
+        "ACO": {
+          "precision": 0.003778337531486146,
+          "recall": 0.0025951557093425604,
+          "f1": 0.0030769230769230765,
+          "tp": 3,
+          "n_pred": 794,
+          "n_gold": 1156,
+          "delta_f1_from_previous": -0.05762266540044318
+        },
+        "ACOS": {
+          "precision": 0.003778337531486146,
+          "recall": 0.0025951557093425604,
+          "f1": 0.0030769230769230765,
+          "tp": 3,
+          "n_pred": 794,
+          "n_gold": 1156,
+          "delta_f1_from_previous": 0.0
+        }
+      },
+      "breakdown_implicit_explicit": {
+        "EA & EO": {
+          "precision": 0.09090909090909091,
+          "recall": 0.0014925373134328358,
+          "f1": 0.0029368575624082235,
+          "tp": 1,
+          "n_pred": 11,
+          "n_gold": 670
+        },
+        "IA & EO": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "n_pred": 272,
+          "n_gold": 168
+        },
+        "EA & IO": {
+          "precision": 0.08333333333333333,
+          "recall": 0.003968253968253968,
+          "f1": 0.007575757575757576,
+          "tp": 1,
+          "n_pred": 12,
+          "n_gold": 252
+        },
+        "IA & IO": {
+          "precision": 0.002004008016032064,
+          "recall": 0.015151515151515152,
+          "f1": 0.003539823008849558,
+          "tp": 1,
+          "n_pred": 499,
+          "n_gold": 66
+        }
+      },
+      "single_vs_multi": {
+        "single": {
+          "precision": 0.0035335689045936395,
+          "recall": 0.003436426116838488,
+          "f1": 0.003484320557491289,
+          "tp": 2,
+          "n_pred": 566,
+          "n_gold": 582,
+          "n_sentences": 582
+        },
+        "multi": {
+          "precision": 0.0043859649122807015,
+          "recall": 0.0017421602787456446,
+          "f1": 0.0024937655860349127,
+          "tp": 1,
+          "n_pred": 228,
+          "n_gold": 574,
+          "n_sentences": 234,
+          "predicted_ge2": 4,
+          "multi_record_recovery_rate": 0.017094017094017096
+        }
+      },
+      "cardinality": {
+        "n_sentences": 816,
+        "mean_absolute_cardinality_error": 0.49264705882352944,
+        "exact_cardinality_rate": 0.6495098039215687,
+        "by_gold_cardinality": {
+          "1": {
+            "n_sentences": 582,
+            "pred_ge_gold": 546,
+            "exact_cardinality": 526,
+            "mean_gold": 1.0,
+            "mean_pred": 0.9725085910652921,
+            "pred_ge_gold_rate": 0.9381443298969072,
+            "exact_cardinality_rate": 0.9037800687285223
+          },
+          "2": {
+            "n_sentences": 163,
+            "pred_ge_gold": 4,
+            "exact_cardinality": 4,
+            "mean_gold": 2.0,
+            "mean_pred": 0.9877300613496932,
+            "pred_ge_gold_rate": 0.024539877300613498,
+            "exact_cardinality_rate": 0.024539877300613498
+          },
+          "3": {
+            "n_sentences": 45,
+            "pred_ge_gold": 0,
+            "exact_cardinality": 0,
+            "mean_gold": 3.0,
+            "mean_pred": 0.9555555555555556,
+            "pred_ge_gold_rate": 0.0,
+            "exact_cardinality_rate": 0.0
+          },
+          "4+": {
+            "n_sentences": 26,
+            "pred_ge_gold": 0,
+            "exact_cardinality": 0,
+            "mean_gold": 4.346153846153846,
+            "mean_pred": 0.9230769230769231,
+            "pred_ge_gold_rate": 0.0,
+            "exact_cardinality_rate": 0.0
+          }
+        }
+      },
+      "secondary_normalized_strings": {
+        "protocol": "lowercase_whitespace_collapsed_on_aspect_opinion",
+        "primary": {
+          "precision": 0.003778337531486146,
+          "recall": 0.0025951557093425604,
+          "f1": 0.0030769230769230765,
+          "tp": 3,
+          "n_pred": 794,
+          "n_gold": 1156
+        },
+        "cascade": {
+          "AO": {
+            "precision": 0.0743073047858942,
+            "recall": 0.051304347826086956,
+            "f1": 0.060699588477366256,
+            "tp": 59,
+            "n_pred": 794,
+            "n_gold": 1150,
+            "delta_f1_from_previous": null
+          },
+          "ACO": {
+            "precision": 0.003778337531486146,
+            "recall": 0.0025951557093425604,
+            "f1": 0.0030769230769230765,
+            "tp": 3,
+            "n_pred": 794,
+            "n_gold": 1156,
+            "delta_f1_from_previous": -0.05762266540044318
+          },
+          "ACOS": {
+            "precision": 0.003778337531486146,
+            "recall": 0.0025951557093425604,
+            "f1": 0.0030769230769230765,
+            "tp": 3,
+            "n_pred": 794,
+            "n_gold": 1156,
+            "delta_f1_from_previous": 0.0
+          }
+        },
+        "breakdown_implicit_explicit": {
+          "EA & EO": {
+            "precision": 0.09090909090909091,
+            "recall": 0.0014925373134328358,
+            "f1": 0.0029368575624082235,
+            "tp": 1,
+            "n_pred": 11,
+            "n_gold": 670
+          },
+          "IA & EO": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 272,
+            "n_gold": 168
+          },
+          "EA & IO": {
+            "precision": 0.08333333333333333,
+            "recall": 0.003968253968253968,
+            "f1": 0.007575757575757576,
+            "tp": 1,
+            "n_pred": 12,
+            "n_gold": 252
+          },
+          "IA & IO": {
+            "precision": 0.002004008016032064,
+            "recall": 0.015151515151515152,
+            "f1": 0.003539823008849558,
+            "tp": 1,
+            "n_pred": 499,
+            "n_gold": 66
+          }
+        },
+        "single_vs_multi": {
+          "single": {
+            "precision": 0.0035335689045936395,
+            "recall": 0.003436426116838488,
+            "f1": 0.003484320557491289,
+            "tp": 2,
+            "n_pred": 566,
+            "n_gold": 582,
+            "n_sentences": 582
+          },
+          "multi": {
+            "precision": 0.0043859649122807015,
+            "recall": 0.0017421602787456446,
+            "f1": 0.0024937655860349127,
+            "tp": 1,
+            "n_pred": 228,
+            "n_gold": 574,
+            "n_sentences": 234,
+            "predicted_ge2": 4,
+            "multi_record_recovery_rate": 0.017094017094017096
+          }
+        }
+      }
+    }
+  },
+  "internal_audit": {
+    "scope": "full_test",
+    "n_sentences_audited": 816,
+    "overall": {
+      "n_sentences": 816,
+      "n_sentences_with_any_internal_contamination": 691,
+      "pct_sentences_with_any_internal_contamination": 84.68137254901961,
+      "n_sentences_with_active_internal_contamination": 691,
+      "pct_sentences_with_active_internal_contamination": 84.68137254901961,
+      "n_contaminated_instances": 21912,
+      "n_active_contaminated_instances": 21912,
+      "n_aspect_prefix_contaminations": 11450,
+      "n_opinion_prefix_contaminations": 3570,
+      "n_aspect_cross_contaminations": 10097,
+      "n_opinion_cross_contaminations": 2753,
+      "n_active_aspect_prefix_contaminations": 11450,
+      "n_active_opinion_prefix_contaminations": 3570,
+      "n_active_aspect_cross_contaminations": 10097,
+      "n_active_opinion_cross_contaminations": 2753
+    },
+    "breakdown_by_gold_type": {
+      "EA & EO": {
+        "n_sentences": 467,
+        "n_sentences_with_any_internal_contamination": 376,
+        "pct_sentences_with_any_internal_contamination": 80.51391862955032,
+        "n_sentences_with_active_internal_contamination": 376,
+        "pct_sentences_with_active_internal_contamination": 80.51391862955032,
+        "n_contaminated_instances": 11895,
+        "n_active_contaminated_instances": 11895,
+        "n_aspect_prefix_contaminations": 4792,
+        "n_opinion_prefix_contaminations": 1152,
+        "n_aspect_cross_contaminations": 6950,
+        "n_opinion_cross_contaminations": 1121,
+        "n_active_aspect_prefix_contaminations": 4792,
+        "n_active_opinion_prefix_contaminations": 1152,
+        "n_active_aspect_cross_contaminations": 6950,
+        "n_active_opinion_cross_contaminations": 1121
+      },
+      "IA & EO": {
+        "n_sentences": 128,
+        "n_sentences_with_any_internal_contamination": 110,
+        "pct_sentences_with_any_internal_contamination": 85.9375,
+        "n_sentences_with_active_internal_contamination": 110,
+        "pct_sentences_with_active_internal_contamination": 85.9375,
+        "n_contaminated_instances": 3504,
+        "n_active_contaminated_instances": 3504,
+        "n_aspect_prefix_contaminations": 2644,
+        "n_opinion_prefix_contaminations": 640,
+        "n_aspect_cross_contaminations": 835,
+        "n_opinion_cross_contaminations": 736,
+        "n_active_aspect_prefix_contaminations": 2644,
+        "n_active_opinion_prefix_contaminations": 640,
+        "n_active_aspect_cross_contaminations": 835,
+        "n_active_opinion_cross_contaminations": 736
+      },
+      "EA & IO": {
+        "n_sentences": 225,
+        "n_sentences_with_any_internal_contamination": 197,
+        "pct_sentences_with_any_internal_contamination": 87.55555555555556,
+        "n_sentences_with_active_internal_contamination": 197,
+        "pct_sentences_with_active_internal_contamination": 87.55555555555556,
+        "n_contaminated_instances": 6253,
+        "n_active_contaminated_instances": 6253,
+        "n_aspect_prefix_contaminations": 3022,
+        "n_opinion_prefix_contaminations": 1202,
+        "n_aspect_cross_contaminations": 3076,
+        "n_opinion_cross_contaminations": 896,
+        "n_active_aspect_prefix_contaminations": 3022,
+        "n_active_opinion_prefix_contaminations": 1202,
+        "n_active_aspect_cross_contaminations": 3076,
+        "n_active_opinion_cross_contaminations": 896
+      },
+      "IA & IO": {
+        "n_sentences": 64,
+        "n_sentences_with_any_internal_contamination": 61,
+        "pct_sentences_with_any_internal_contamination": 95.3125,
+        "n_sentences_with_active_internal_contamination": 61,
+        "pct_sentences_with_active_internal_contamination": 95.3125,
+        "n_contaminated_instances": 1952,
+        "n_active_contaminated_instances": 1952,
+        "n_aspect_prefix_contaminations": 1568,
+        "n_opinion_prefix_contaminations": 832,
+        "n_aspect_cross_contaminations": 327,
+        "n_opinion_cross_contaminations": 224,
+        "n_active_aspect_prefix_contaminations": 1568,
+        "n_active_opinion_prefix_contaminations": 832,
+        "n_active_aspect_cross_contaminations": 327,
+        "n_active_opinion_cross_contaminations": 224
+      }
+    },
+    "breakdown_single_vs_multi": {
+      "single_record": {
+        "n_sentences": 582,
+        "n_sentences_with_any_internal_contamination": 502,
+        "pct_sentences_with_any_internal_contamination": 86.25429553264605,
+        "n_sentences_with_active_internal_contamination": 502,
+        "pct_sentences_with_active_internal_contamination": 86.25429553264605,
+        "n_contaminated_instances": 15973,
+        "n_active_contaminated_instances": 15973,
+        "n_aspect_prefix_contaminations": 9098,
+        "n_opinion_prefix_contaminations": 2784,
+        "n_aspect_cross_contaminations": 6599,
+        "n_opinion_cross_contaminations": 1761,
+        "n_active_aspect_prefix_contaminations": 9098,
+        "n_active_opinion_prefix_contaminations": 2784,
+        "n_active_aspect_cross_contaminations": 6599,
+        "n_active_opinion_cross_contaminations": 1761
+      },
+      "multi_record": {
+        "n_sentences": 234,
+        "n_sentences_with_any_internal_contamination": 189,
+        "pct_sentences_with_any_internal_contamination": 80.76923076923077,
+        "n_sentences_with_active_internal_contamination": 189,
+        "pct_sentences_with_active_internal_contamination": 80.76923076923077,
+        "n_contaminated_instances": 5939,
+        "n_active_contaminated_instances": 5939,
+        "n_aspect_prefix_contaminations": 2352,
+        "n_opinion_prefix_contaminations": 786,
+        "n_aspect_cross_contaminations": 3498,
+        "n_opinion_cross_contaminations": 992,
+        "n_active_aspect_prefix_contaminations": 2352,
+        "n_active_opinion_prefix_contaminations": 786,
+        "n_active_aspect_cross_contaminations": 3498,
+        "n_active_opinion_cross_contaminations": 992
+      }
+    },
+    "gold_type_breakdown_is_exclusive": false,
+    "full_file": "internal_audit_full.jsonl",
+    "summary_file": "internal_audit_summary.json",
+    "compatibility_safety_file": "internal_safety_check.json"
+  },
+  "sensitivity_thresholds": [
+    0.01,
+    0.02,
+    0.03,
+    0.05,
+    0.08,
+    0.1,
+    0.15,
+    0.2,
+    0.3,
+    0.4,
+    0.5
+  ],
+  "threshold_curve": [
+    {
+      "threshold": 0.01,
+      "is_primary_threshold": false,
+      "overlap_policy": "disallow",
+      "n_pred_quadruples_pre_dedup": 1062,
+      "n_pred_quadruples": 844,
+      "n_decoder_issues": 0,
+      "n_public_prefix_contamination_flags": 0,
+      "acos_f1": 0.003999999999999999,
+      "acos_precision": 0.004739336492890996,
+      "acos_recall": 0.0034602076124567475,
+      "n_gold_multi_record_sentences": 234,
+      "n_predicted_ge2_multi_sentences": 15,
+      "multi_record_cardinality_recovery": 0.0641025641025641
+    },
+    {
+      "threshold": 0.02,
+      "is_primary_threshold": false,
+      "overlap_policy": "disallow",
+      "n_pred_quadruples_pre_dedup": 1063,
+      "n_pred_quadruples": 844,
+      "n_decoder_issues": 0,
+      "n_public_prefix_contamination_flags": 0,
+      "acos_f1": 0.003999999999999999,
+      "acos_precision": 0.004739336492890996,
+      "acos_recall": 0.0034602076124567475,
+      "n_gold_multi_record_sentences": 234,
+      "n_predicted_ge2_multi_sentences": 15,
+      "multi_record_cardinality_recovery": 0.0641025641025641
+    },
+    {
+      "threshold": 0.03,
+      "is_primary_threshold": false,
+      "overlap_policy": "disallow",
+      "n_pred_quadruples_pre_dedup": 1069,
+      "n_pred_quadruples": 844,
+      "n_decoder_issues": 0,
+      "n_public_prefix_contamination_flags": 0,
+      "acos_f1": 0.003999999999999999,
+      "acos_precision": 0.004739336492890996,
+      "acos_recall": 0.0034602076124567475,
+      "n_gold_multi_record_sentences": 234,
+      "n_predicted_ge2_multi_sentences": 15,
+      "multi_record_cardinality_recovery": 0.0641025641025641
+    },
+    {
+      "threshold": 0.05,
+      "is_primary_threshold": false,
+      "overlap_policy": "disallow",
+      "n_pred_quadruples_pre_dedup": 1015,
+      "n_pred_quadruples": 843,
+      "n_decoder_issues": 0,
+      "n_public_prefix_contamination_flags": 0,
+      "acos_f1": 0.004002001000500251,
+      "acos_precision": 0.004744958481613286,
+      "acos_recall": 0.0034602076124567475,
+      "n_gold_multi_record_sentences": 234,
+      "n_predicted_ge2_multi_sentences": 14,
+      "multi_record_cardinality_recovery": 0.05982905982905983
+    },
+    {
+      "threshold": 0.08,
+      "is_primary_threshold": false,
+      "overlap_policy": "disallow",
+      "n_pred_quadruples_pre_dedup": 975,
+      "n_pred_quadruples": 836,
+      "n_decoder_issues": 0,
+      "n_public_prefix_contamination_flags": 0,
+      "acos_f1": 0.004016064257028112,
+      "acos_precision": 0.004784688995215311,
+      "acos_recall": 0.0034602076124567475,
+      "n_gold_multi_record_sentences": 234,
+      "n_predicted_ge2_multi_sentences": 8,
+      "multi_record_cardinality_recovery": 0.03418803418803419
+    },
+    {
+      "threshold": 0.1,
+      "is_primary_threshold": false,
+      "overlap_policy": "disallow",
+      "n_pred_quadruples_pre_dedup": 956,
+      "n_pred_quadruples": 836,
+      "n_decoder_issues": 0,
+      "n_public_prefix_contamination_flags": 0,
+      "acos_f1": 0.004016064257028112,
+      "acos_precision": 0.004784688995215311,
+      "acos_recall": 0.0034602076124567475,
+      "n_gold_multi_record_sentences": 234,
+      "n_predicted_ge2_multi_sentences": 6,
+      "multi_record_cardinality_recovery": 0.02564102564102564
+    },
+    {
+      "threshold": 0.15,
+      "is_primary_threshold": false,
+      "overlap_policy": "disallow",
+      "n_pred_quadruples_pre_dedup": 957,
+      "n_pred_quadruples": 845,
+      "n_decoder_issues": 0,
+      "n_public_prefix_contamination_flags": 0,
+      "acos_f1": 0.00399800099950025,
+      "acos_precision": 0.004733727810650888,
+      "acos_recall": 0.0034602076124567475,
+      "n_gold_multi_record_sentences": 234,
+      "n_predicted_ge2_multi_sentences": 8,
+      "multi_record_cardinality_recovery": 0.03418803418803419
+    },
+    {
+      "threshold": 0.2,
+      "is_primary_threshold": false,
+      "overlap_policy": "disallow",
+      "n_pred_quadruples_pre_dedup": 951,
+      "n_pred_quadruples": 847,
+      "n_decoder_issues": 0,
+      "n_public_prefix_contamination_flags": 0,
+      "acos_f1": 0.00399400898652022,
+      "acos_precision": 0.004722550177095631,
+      "acos_recall": 0.0034602076124567475,
+      "n_gold_multi_record_sentences": 234,
+      "n_predicted_ge2_multi_sentences": 8,
+      "multi_record_cardinality_recovery": 0.03418803418803419
+    },
+    {
+      "threshold": 0.3,
+      "is_primary_threshold": false,
+      "overlap_policy": "disallow",
+      "n_pred_quadruples_pre_dedup": 935,
+      "n_pred_quadruples": 833,
+      "n_decoder_issues": 1,
+      "n_public_prefix_contamination_flags": 0,
+      "acos_f1": 0.004022121669180492,
+      "acos_precision": 0.004801920768307323,
+      "acos_recall": 0.0034602076124567475,
+      "n_gold_multi_record_sentences": 234,
+      "n_predicted_ge2_multi_sentences": 2,
+      "multi_record_cardinality_recovery": 0.008547008547008548
+    },
+    {
+      "threshold": 0.4,
+      "is_primary_threshold": false,
+      "overlap_policy": "disallow",
+      "n_pred_quadruples_pre_dedup": 924,
+      "n_pred_quadruples": 822,
+      "n_decoder_issues": 18,
+      "n_public_prefix_contamination_flags": 0,
+      "acos_f1": 0.0030333670374115265,
+      "acos_precision": 0.0036496350364963502,
+      "acos_recall": 0.0025951557093425604,
+      "n_gold_multi_record_sentences": 234,
+      "n_predicted_ge2_multi_sentences": 7,
+      "multi_record_cardinality_recovery": 0.029914529914529916
+    },
+    {
+      "threshold": 0.5,
+      "is_primary_threshold": true,
+      "overlap_policy": "disallow",
+      "n_pred_quadruples_pre_dedup": 892,
+      "n_pred_quadruples": 794,
+      "n_decoder_issues": 54,
+      "n_public_prefix_contamination_flags": 0,
+      "acos_f1": 0.0030769230769230765,
+      "acos_precision": 0.003778337531486146,
+      "acos_recall": 0.0025951557093425604,
+      "n_gold_multi_record_sentences": 234,
+      "n_predicted_ge2_multi_sentences": 4,
+      "multi_record_cardinality_recovery": 0.017094017094017096
+    }
+  ],
+  "harmonized_overlap_check": null
+}

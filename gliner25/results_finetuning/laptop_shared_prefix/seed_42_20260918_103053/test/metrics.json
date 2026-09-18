@@ -1,0 +1,262 @@
+{
+  "checkpoint": "/root/tesi_colab/gliner25/results_finetuning/laptop_shared_prefix/seed_42_20260918_103053/training/best",
+  "checkpoint_selection_source": "minimum DEV eval_loss",
+  "threshold": 0.08,
+  "threshold_source": "maximum DEV ACOS exact-match F1",
+  "threshold_grid": [
+    0.02,
+    0.05,
+    0.08,
+    0.1,
+    0.15,
+    0.2,
+    0.3,
+    0.5
+  ],
+  "overlap_policy": "disallow",
+  "n_pred_quadruples_pre_dedup": 747,
+  "n_pred_quadruples": 747,
+  "n_gold_quadruples": 1156,
+  "n_sentences_with_pred": 746,
+  "n_decoder_issues": 0,
+  "n_public_prefix_contamination_flags": 0,
+  "n_gold_multi_record_sentences": 234,
+  "n_predicted_ge2_multi_sentences": 1,
+  "multi_record_cardinality_recovery": 0.004273504273504274,
+  "metrics": {
+    "protocol": "exact_match_strings",
+    "n_sentences": 816,
+    "primary": {
+      "precision": 0.3654618473895582,
+      "recall": 0.23615916955017302,
+      "f1": 0.2869153967419863,
+      "tp": 273,
+      "n_pred": 747,
+      "n_gold": 1156
+    },
+    "cascade": {
+      "AO": {
+        "precision": 0.6693440428380187,
+        "recall": 0.43478260869565216,
+        "f1": 0.5271481286241434,
+        "tp": 500,
+        "n_pred": 747,
+        "n_gold": 1150,
+        "delta_f1_from_previous": null
+      },
+      "ACO": {
+        "precision": 0.39357429718875503,
+        "recall": 0.25432525951557095,
+        "f1": 0.3089858118759853,
+        "tp": 294,
+        "n_pred": 747,
+        "n_gold": 1156,
+        "delta_f1_from_previous": -0.2181623167481581
+      },
+      "ACOS": {
+        "precision": 0.3654618473895582,
+        "recall": 0.23615916955017302,
+        "f1": 0.2869153967419863,
+        "tp": 273,
+        "n_pred": 747,
+        "n_gold": 1156,
+        "delta_f1_from_previous": -0.02207041513399899
+      }
+    },
+    "breakdown_implicit_explicit": {
+      "EA & EO": {
+        "precision": 0.3416988416988417,
+        "recall": 0.26417910447761195,
+        "f1": 0.29797979797979796,
+        "tp": 177,
+        "n_pred": 518,
+        "n_gold": 670
+      },
+      "IA & EO": {
+        "precision": 0.6022727272727273,
+        "recall": 0.31547619047619047,
+        "f1": 0.4140625,
+        "tp": 53,
+        "n_pred": 88,
+        "n_gold": 168
+      },
+      "EA & IO": {
+        "precision": 0.29310344827586204,
+        "recall": 0.1349206349206349,
+        "f1": 0.18478260869565216,
+        "tp": 34,
+        "n_pred": 116,
+        "n_gold": 252
+      },
+      "IA & IO": {
+        "precision": 0.36,
+        "recall": 0.13636363636363635,
+        "f1": 0.1978021978021978,
+        "tp": 9,
+        "n_pred": 25,
+        "n_gold": 66
+      }
+    },
+    "single_vs_multi": {
+      "single": {
+        "precision": 0.38996138996138996,
+        "recall": 0.3470790378006873,
+        "f1": 0.36727272727272725,
+        "tp": 202,
+        "n_pred": 518,
+        "n_gold": 582,
+        "n_sentences": 582
+      },
+      "multi": {
+        "precision": 0.31004366812227074,
+        "recall": 0.12369337979094076,
+        "f1": 0.17683686176836863,
+        "tp": 71,
+        "n_pred": 229,
+        "n_gold": 574,
+        "n_sentences": 234,
+        "predicted_ge2": 1,
+        "multi_record_recovery_rate": 0.004273504273504274
+      }
+    },
+    "cardinality": {
+      "n_sentences": 816,
+      "mean_absolute_cardinality_error": 0.5012254901960784,
+      "exact_cardinality_rate": 0.6348039215686274,
+      "by_gold_cardinality": {
+        "1": {
+          "n_sentences": 582,
+          "pred_ge_gold": 518,
+          "exact_cardinality": 518,
+          "mean_gold": 1.0,
+          "mean_pred": 0.8900343642611683,
+          "pred_ge_gold_rate": 0.8900343642611683,
+          "exact_cardinality_rate": 0.8900343642611683
+        },
+        "2": {
+          "n_sentences": 163,
+          "pred_ge_gold": 0,
+          "exact_cardinality": 0,
+          "mean_gold": 2.0,
+          "mean_pred": 0.9631901840490797,
+          "pred_ge_gold_rate": 0.0,
+          "exact_cardinality_rate": 0.0
+        },
+        "3": {
+          "n_sentences": 45,
+          "pred_ge_gold": 0,
+          "exact_cardinality": 0,
+          "mean_gold": 3.0,
+          "mean_pred": 1.0,
+          "pred_ge_gold_rate": 0.0,
+          "exact_cardinality_rate": 0.0
+        },
+        "4+": {
+          "n_sentences": 26,
+          "pred_ge_gold": 0,
+          "exact_cardinality": 0,
+          "mean_gold": 4.346153846153846,
+          "mean_pred": 1.0384615384615385,
+          "pred_ge_gold_rate": 0.0,
+          "exact_cardinality_rate": 0.0
+        }
+      }
+    },
+    "secondary_normalized_strings": {
+      "protocol": "lowercase_whitespace_collapsed_on_aspect_opinion",
+      "primary": {
+        "precision": 0.3654618473895582,
+        "recall": 0.23615916955017302,
+        "f1": 0.2869153967419863,
+        "tp": 273,
+        "n_pred": 747,
+        "n_gold": 1156
+      },
+      "cascade": {
+        "AO": {
+          "precision": 0.6693440428380187,
+          "recall": 0.43478260869565216,
+          "f1": 0.5271481286241434,
+          "tp": 500,
+          "n_pred": 747,
+          "n_gold": 1150,
+          "delta_f1_from_previous": null
+        },
+        "ACO": {
+          "precision": 0.39357429718875503,
+          "recall": 0.25432525951557095,
+          "f1": 0.3089858118759853,
+          "tp": 294,
+          "n_pred": 747,
+          "n_gold": 1156,
+          "delta_f1_from_previous": -0.2181623167481581
+        },
+        "ACOS": {
+          "precision": 0.3654618473895582,
+          "recall": 0.23615916955017302,
+          "f1": 0.2869153967419863,
+          "tp": 273,
+          "n_pred": 747,
+          "n_gold": 1156,
+          "delta_f1_from_previous": -0.02207041513399899
+        }
+      },
+      "breakdown_implicit_explicit": {
+        "EA & EO": {
+          "precision": 0.3416988416988417,
+          "recall": 0.26417910447761195,
+          "f1": 0.29797979797979796,
+          "tp": 177,
+          "n_pred": 518,
+          "n_gold": 670
+        },
+        "IA & EO": {
+          "precision": 0.6022727272727273,
+          "recall": 0.31547619047619047,
+          "f1": 0.4140625,
+          "tp": 53,
+          "n_pred": 88,
+          "n_gold": 168
+        },
+        "EA & IO": {
+          "precision": 0.29310344827586204,
+          "recall": 0.1349206349206349,
+          "f1": 0.18478260869565216,
+          "tp": 34,
+          "n_pred": 116,
+          "n_gold": 252
+        },
+        "IA & IO": {
+          "precision": 0.36,
+          "recall": 0.13636363636363635,
+          "f1": 0.1978021978021978,
+          "tp": 9,
+          "n_pred": 25,
+          "n_gold": 66
+        }
+      },
+      "single_vs_multi": {
+        "single": {
+          "precision": 0.38996138996138996,
+          "recall": 0.3470790378006873,
+          "f1": 0.36727272727272725,
+          "tp": 202,
+          "n_pred": 518,
+          "n_gold": 582,
+          "n_sentences": 582
+        },
+        "multi": {
+          "precision": 0.31004366812227074,
+          "recall": 0.12369337979094076,
+          "f1": 0.17683686176836863,
+          "tp": 71,
+          "n_pred": 229,
+          "n_gold": 574,
+          "n_sentences": 234,
+          "predicted_ge2": 1,
+          "multi_record_recovery_rate": 0.004273504273504274
+        }
+      }
+    }
+  }
+}

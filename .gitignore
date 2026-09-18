@@ -25,3 +25,12 @@ build/
 *.egg-info/
 *.log
 *.bak
+
+results_finetuning/**/training/
+results_finetuning/**/*.pt
+results_finetuning/**/wandb/
+__pycache__/
+*.pyc
+gliner25/results_finetuning/**/training/
+gliner25/results_finetuning/**/*.safetensors
+gliner25/results_zeroshot/**/*.safetensors

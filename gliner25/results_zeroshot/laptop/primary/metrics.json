@@ -1,0 +1,248 @@
+{
+  "threshold": 0.5,
+  "overlap_policy": "disallow",
+  "n_pred_quadruples_pre_dedup": 892,
+  "n_pred_quadruples": 794,
+  "n_sentences_with_pred": 770,
+  "n_decoder_issues": 54,
+  "n_public_prefix_contamination_flags": 0,
+  "n_gold_multi_record_sentences": 234,
+  "n_predicted_ge2_multi_sentences": 4,
+  "multi_record_cardinality_recovery": 0.017094017094017096,
+  "metrics": {
+    "protocol": "exact_match_strings",
+    "n_sentences": 816,
+    "primary": {
+      "precision": 0.003778337531486146,
+      "recall": 0.0025951557093425604,
+      "f1": 0.0030769230769230765,
+      "tp": 3,
+      "n_pred": 794,
+      "n_gold": 1156
+    },
+    "cascade": {
+      "AO": {
+        "precision": 0.0743073047858942,
+        "recall": 0.051304347826086956,
+        "f1": 0.060699588477366256,
+        "tp": 59,
+        "n_pred": 794,
+        "n_gold": 1150,
+        "delta_f1_from_previous": null
+      },
+      "ACO": {
+        "precision": 0.003778337531486146,
+        "recall": 0.0025951557093425604,
+        "f1": 0.0030769230769230765,
+        "tp": 3,
+        "n_pred": 794,
+        "n_gold": 1156,
+        "delta_f1_from_previous": -0.05762266540044318
+      },
+      "ACOS": {
+        "precision": 0.003778337531486146,
+        "recall": 0.0025951557093425604,
+        "f1": 0.0030769230769230765,
+        "tp": 3,
+        "n_pred": 794,
+        "n_gold": 1156,
+        "delta_f1_from_previous": 0.0
+      }
+    },
+    "breakdown_implicit_explicit": {
+      "EA & EO": {
+        "precision": 0.09090909090909091,
+        "recall": 0.0014925373134328358,
+        "f1": 0.0029368575624082235,
+        "tp": 1,
+        "n_pred": 11,
+        "n_gold": 670
+      },
+      "IA & EO": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "n_pred": 272,
+        "n_gold": 168
+      },
+      "EA & IO": {
+        "precision": 0.08333333333333333,
+        "recall": 0.003968253968253968,
+        "f1": 0.007575757575757576,
+        "tp": 1,
+        "n_pred": 12,
+        "n_gold": 252
+      },
+      "IA & IO": {
+        "precision": 0.002004008016032064,
+        "recall": 0.015151515151515152,
+        "f1": 0.003539823008849558,
+        "tp": 1,
+        "n_pred": 499,
+        "n_gold": 66
+      }
+    },
+    "single_vs_multi": {
+      "single": {
+        "precision": 0.0035335689045936395,
+        "recall": 0.003436426116838488,
+        "f1": 0.003484320557491289,
+        "tp": 2,
+        "n_pred": 566,
+        "n_gold": 582,
+        "n_sentences": 582
+      },
+      "multi": {
+        "precision": 0.0043859649122807015,
+        "recall": 0.0017421602787456446,
+        "f1": 0.0024937655860349127,
+        "tp": 1,
+        "n_pred": 228,
+        "n_gold": 574,
+        "n_sentences": 234,
+        "predicted_ge2": 4,
+        "multi_record_recovery_rate": 0.017094017094017096
+      }
+    },
+    "cardinality": {
+      "n_sentences": 816,
+      "mean_absolute_cardinality_error": 0.49264705882352944,
+      "exact_cardinality_rate": 0.6495098039215687,
+      "by_gold_cardinality": {
+        "1": {
+          "n_sentences": 582,
+          "pred_ge_gold": 546,
+          "exact_cardinality": 526,
+          "mean_gold": 1.0,
+          "mean_pred": 0.9725085910652921,
+          "pred_ge_gold_rate": 0.9381443298969072,
+          "exact_cardinality_rate": 0.9037800687285223
+        },
+        "2": {
+          "n_sentences": 163,
+          "pred_ge_gold": 4,
+          "exact_cardinality": 4,
+          "mean_gold": 2.0,
+          "mean_pred": 0.9877300613496932,
+          "pred_ge_gold_rate": 0.024539877300613498,
+          "exact_cardinality_rate": 0.024539877300613498
+        },
+        "3": {
+          "n_sentences": 45,
+          "pred_ge_gold": 0,
+          "exact_cardinality": 0,
+          "mean_gold": 3.0,
+          "mean_pred": 0.9555555555555556,
+          "pred_ge_gold_rate": 0.0,
+          "exact_cardinality_rate": 0.0
+        },
+        "4+": {
+          "n_sentences": 26,
+          "pred_ge_gold": 0,
+          "exact_cardinality": 0,
+          "mean_gold": 4.346153846153846,
+          "mean_pred": 0.9230769230769231,
+          "pred_ge_gold_rate": 0.0,
+          "exact_cardinality_rate": 0.0
+        }
+      }
+    },
+    "secondary_normalized_strings": {
+      "protocol": "lowercase_whitespace_collapsed_on_aspect_opinion",
+      "primary": {
+        "precision": 0.003778337531486146,
+        "recall": 0.0025951557093425604,
+        "f1": 0.0030769230769230765,
+        "tp": 3,
+        "n_pred": 794,
+        "n_gold": 1156
+      },
+      "cascade": {
+        "AO": {
+          "precision": 0.0743073047858942,
+          "recall": 0.051304347826086956,
+          "f1": 0.060699588477366256,
+          "tp": 59,
+          "n_pred": 794,
+          "n_gold": 1150,
+          "delta_f1_from_previous": null
+        },
+        "ACO": {
+          "precision": 0.003778337531486146,
+          "recall": 0.0025951557093425604,
+          "f1": 0.0030769230769230765,
+          "tp": 3,
+          "n_pred": 794,
+          "n_gold": 1156,
+          "delta_f1_from_previous": -0.05762266540044318
+        },
+        "ACOS": {
+          "precision": 0.003778337531486146,
+          "recall": 0.0025951557093425604,
+          "f1": 0.0030769230769230765,
+          "tp": 3,
+          "n_pred": 794,
+          "n_gold": 1156,
+          "delta_f1_from_previous": 0.0
+        }
+      },
+      "breakdown_implicit_explicit": {
+        "EA & EO": {
+          "precision": 0.09090909090909091,
+          "recall": 0.0014925373134328358,
+          "f1": 0.0029368575624082235,
+          "tp": 1,
+          "n_pred": 11,
+          "n_gold": 670
+        },
+        "IA & EO": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "n_pred": 272,
+          "n_gold": 168
+        },
+        "EA & IO": {
+          "precision": 0.08333333333333333,
+          "recall": 0.003968253968253968,
+          "f1": 0.007575757575757576,
+          "tp": 1,
+          "n_pred": 12,
+          "n_gold": 252
+        },
+        "IA & IO": {
+          "precision": 0.002004008016032064,
+          "recall": 0.015151515151515152,
+          "f1": 0.003539823008849558,
+          "tp": 1,
+          "n_pred": 499,
+          "n_gold": 66
+        }
+      },
+      "single_vs_multi": {
+        "single": {
+          "precision": 0.0035335689045936395,
+          "recall": 0.003436426116838488,
+          "f1": 0.003484320557491289,
+          "tp": 2,
+          "n_pred": 566,
+          "n_gold": 582,
+          "n_sentences": 582
+        },
+        "multi": {
+          "precision": 0.0043859649122807015,
+          "recall": 0.0017421602787456446,
+          "f1": 0.0024937655860349127,
+          "tp": 1,
+          "n_pred": 228,
+          "n_gold": 574,
+          "n_sentences": 234,
+          "predicted_ge2": 4,
+          "multi_record_recovery_rate": 0.017094017094017096
+        }
+      }
+    }
+  }
+}
