@@ -1,0 +1,81 @@
+{
+  "status": "PASS",
+  "source_untouched": true,
+  "source_directory": "/content/drive/MyDrive/tesi_colab/gliner25/data/restaurant",
+  "output_directory": "/content/drive/MyDrive/tesi_colab/gliner25/data_shared_prefix/restaurant",
+  "source_sha256": {
+    "train.jsonl": "ca6a5e522f2268749935c5ce2502c21f4aede77b7d6ac404fbc50bd321723a9c",
+    "dev.jsonl": "9dc3f09ff3ef6befd67b951650ae898cf632738d3164748a5ecfcc01876a1164",
+    "test.jsonl": "73c27183f82baa5a6eb4546c32c9b6f4507edecc0ed9723bfe4e248549ebf48b",
+    "schema_metadata.json": "dc63ddcb1e6e0f22319bb4cd937ec94bd58df6fcd972712f7f4f096f30bbf711",
+    "dataset_manifest.json": "d9b285335fb57959e5fdce3444b86d474ec3c020682052ed0cf97db9b18649d6"
+  },
+  "output_sha256": {
+    "train.jsonl": "171290d807beb54c1a58609520062af7c50214738c678b7c9106b72df5acf724",
+    "dev.jsonl": "603b31931255fd817c4b6300c336f244d0a6060be0ea6bd886e6b0efc0097385",
+    "test.jsonl": "95fd9e87c06f0157f4c15d353a6866b32596a32361b2d6eec41dea68b253c296",
+    "schema_metadata.json": "dc63ddcb1e6e0f22319bb4cd937ec94bd58df6fcd972712f7f4f096f30bbf711"
+  },
+  "conversion_stats": {
+    "train": {
+      "sentences": 1530,
+      "raw_acos_records": 2482,
+      "original_category_entries": 32266,
+      "shared_category_entries": 19890,
+      "category_entry_reduction_pct": 38.35616438356164,
+      "original_sentiment_entries": 7446,
+      "shared_sentiment_entries": 4590
+    },
+    "dev": {
+      "sentences": 171,
+      "raw_acos_records": 260,
+      "original_category_entries": 3380,
+      "shared_category_entries": 2223,
+      "category_entry_reduction_pct": 34.23076923076923,
+      "original_sentiment_entries": 780,
+      "shared_sentiment_entries": 513
+    },
+    "test": {
+      "sentences": 583,
+      "raw_acos_records": 916,
+      "original_category_entries": 11908,
+      "shared_category_entries": 7579,
+      "category_entry_reduction_pct": 36.35371179039302,
+      "original_sentiment_entries": 2748,
+      "shared_sentiment_entries": 1749
+    }
+  },
+  "validation": {
+    "train": {
+      "sentences": 1530,
+      "failures": 0,
+      "native_duplicate_dedup_cases": 4,
+      "original_prefix_elements_total": 99280,
+      "shared_prefix_elements_total": 61200,
+      "prefix_reduction_pct": 38.35616438356164,
+      "max_original_prefix_elements": 320,
+      "max_shared_prefix_elements": 40
+    },
+    "dev": {
+      "sentences": 171,
+      "failures": 0,
+      "native_duplicate_dedup_cases": 0,
+      "original_prefix_elements_total": 10400,
+      "shared_prefix_elements_total": 6840,
+      "prefix_reduction_pct": 34.23076923076923,
+      "max_original_prefix_elements": 200,
+      "max_shared_prefix_elements": 40
+    },
+    "test": {
+      "sentences": 583,
+      "failures": 0,
+      "native_duplicate_dedup_cases": 0,
+      "original_prefix_elements_total": 36640,
+      "shared_prefix_elements_total": 23320,
+      "prefix_reduction_pct": 36.35371179039302,
+      "max_original_prefix_elements": 1040,
+      "max_shared_prefix_elements": 40
+    }
+  },
+  "n_failures": 0
+}

@@ -1,0 +1,208 @@
+{
+  "domain": "restaurant",
+  "dataset": "Restaurant-ACOS",
+  "task": "ACOS",
+  "format": "GLiNER2.5 structured JSONL",
+  "record_mode": "anchorless",
+  "source_parsing_dir": "/content/drive/MyDrive/tesi_colab/data_parsing",
+  "output_dir": "/content/drive/MyDrive/tesi_colab/gliner25/data/restaurant",
+  "num_categories": 13,
+  "category_choices": [
+    "AMBIENCE#GENERAL",
+    "DRINKS#PRICES",
+    "DRINKS#QUALITY",
+    "DRINKS#STYLE_OPTIONS",
+    "FOOD#GENERAL",
+    "FOOD#PRICES",
+    "FOOD#QUALITY",
+    "FOOD#STYLE_OPTIONS",
+    "LOCATION#GENERAL",
+    "RESTAURANT#GENERAL",
+    "RESTAURANT#MISCELLANEOUS",
+    "RESTAURANT#PRICES",
+    "SERVICE#GENERAL"
+  ],
+  "sentiment_choices": [
+    "negative",
+    "neutral",
+    "positive"
+  ],
+  "record_metadata": {
+    "acos": {
+      "mode": "anchorless",
+      "fields": {
+        "aspect": {
+          "cardinality": "optional_one"
+        },
+        "opinion": {
+          "cardinality": "optional_one"
+        },
+        "category": {
+          "cardinality": "required_one"
+        },
+        "sentiment": {
+          "cardinality": "required_one"
+        }
+      }
+    }
+  },
+  "splits": {
+    "train": {
+      "source_file": "/content/drive/MyDrive/tesi_colab/data_parsing/train_rest_parsed.pkl",
+      "output_file": "/content/drive/MyDrive/tesi_colab/gliner25/data/restaurant/train.jsonl",
+      "sentences": 1530,
+      "source_quadruples": 2482,
+      "converted_quadruples": 2482,
+      "cardinality_distribution": {
+        "1": 921,
+        "2": 372,
+        "3": 160,
+        "4": 60,
+        "5": 9,
+        "6": 5,
+        "7": 2,
+        "8": 1
+      },
+      "configuration_distribution": {
+        "EA_EO": 1660,
+        "IA_EO": 374,
+        "EA_IO": 216,
+        "IA_IO": 232
+      },
+      "multi_record_sentences": 609,
+      "issues": 0
+    },
+    "dev": {
+      "source_file": "/content/drive/MyDrive/tesi_colab/data_parsing/dev_rest_parsed.pkl",
+      "output_file": "/content/drive/MyDrive/tesi_colab/gliner25/data/restaurant/dev.jsonl",
+      "sentences": 171,
+      "source_quadruples": 260,
+      "converted_quadruples": 260,
+      "cardinality_distribution": {
+        "1": 107,
+        "2": 45,
+        "3": 14,
+        "4": 4,
+        "5": 1
+      },
+      "configuration_distribution": {
+        "EA_EO": 172,
+        "IA_EO": 34,
+        "EA_IO": 28,
+        "IA_IO": 26
+      },
+      "multi_record_sentences": 64,
+      "issues": 0
+    },
+    "test": {
+      "source_file": "/content/drive/MyDrive/tesi_colab/data_parsing/test_rest_parsed.pkl",
+      "output_file": "/content/drive/MyDrive/tesi_colab/gliner25/data/restaurant/test.jsonl",
+      "sentences": 583,
+      "source_quadruples": 916,
+      "converted_quadruples": 916,
+      "cardinality_distribution": {
+        "1": 370,
+        "2": 148,
+        "3": 42,
+        "4": 15,
+        "5": 4,
+        "6": 3,
+        "26": 1
+      },
+      "configuration_distribution": {
+        "EA_EO": 596,
+        "IA_EO": 122,
+        "EA_IO": 107,
+        "IA_IO": 91
+      },
+      "multi_record_sentences": 213,
+      "issues": 0
+    }
+  },
+  "shared_prefix_transform": {
+    "enabled": true,
+    "domain": "restaurant",
+    "source_directory": "/content/drive/MyDrive/tesi_colab/gliner25/data/restaurant",
+    "output_directory": "/content/drive/MyDrive/tesi_colab/gliner25/data_shared_prefix/restaurant",
+    "policy": "Full category/sentiment choices only in the first ACOS record of each review; later records keep their gold category/sentiment as scalar values.",
+    "category_choices_per_review": 13,
+    "sentiment_choices_per_review": 3,
+    "conversion_stats": {
+      "train": {
+        "sentences": 1530,
+        "raw_acos_records": 2482,
+        "original_category_entries": 32266,
+        "shared_category_entries": 19890,
+        "category_entry_reduction_pct": 38.35616438356164,
+        "original_sentiment_entries": 7446,
+        "shared_sentiment_entries": 4590
+      },
+      "dev": {
+        "sentences": 171,
+        "raw_acos_records": 260,
+        "original_category_entries": 3380,
+        "shared_category_entries": 2223,
+        "category_entry_reduction_pct": 34.23076923076923,
+        "original_sentiment_entries": 780,
+        "shared_sentiment_entries": 513
+      },
+      "test": {
+        "sentences": 583,
+        "raw_acos_records": 916,
+        "original_category_entries": 11908,
+        "shared_category_entries": 7579,
+        "category_entry_reduction_pct": 36.35371179039302,
+        "original_sentiment_entries": 2748,
+        "shared_sentiment_entries": 1749
+      }
+    },
+    "validation": {
+      "train": {
+        "sentences": 1530,
+        "failures": 0,
+        "native_duplicate_dedup_cases": 4,
+        "original_prefix_elements_total": 99280,
+        "shared_prefix_elements_total": 61200,
+        "prefix_reduction_pct": 38.35616438356164,
+        "max_original_prefix_elements": 320,
+        "max_shared_prefix_elements": 40
+      },
+      "dev": {
+        "sentences": 171,
+        "failures": 0,
+        "native_duplicate_dedup_cases": 0,
+        "original_prefix_elements_total": 10400,
+        "shared_prefix_elements_total": 6840,
+        "prefix_reduction_pct": 34.23076923076923,
+        "max_original_prefix_elements": 200,
+        "max_shared_prefix_elements": 40
+      },
+      "test": {
+        "sentences": 583,
+        "failures": 0,
+        "native_duplicate_dedup_cases": 0,
+        "original_prefix_elements_total": 36640,
+        "shared_prefix_elements_total": 23320,
+        "prefix_reduction_pct": 36.35371179039302,
+        "max_original_prefix_elements": 1040,
+        "max_shared_prefix_elements": 40
+      }
+    },
+    "source_untouched": true,
+    "source_sha256_before": {
+      "train.jsonl": "ca6a5e522f2268749935c5ce2502c21f4aede77b7d6ac404fbc50bd321723a9c",
+      "dev.jsonl": "9dc3f09ff3ef6befd67b951650ae898cf632738d3164748a5ecfcc01876a1164",
+      "test.jsonl": "73c27183f82baa5a6eb4546c32c9b6f4507edecc0ed9723bfe4e248549ebf48b",
+      "schema_metadata.json": "dc63ddcb1e6e0f22319bb4cd937ec94bd58df6fcd972712f7f4f096f30bbf711",
+      "dataset_manifest.json": "d9b285335fb57959e5fdce3444b86d474ec3c020682052ed0cf97db9b18649d6"
+    },
+    "source_sha256_after": {
+      "train.jsonl": "ca6a5e522f2268749935c5ce2502c21f4aede77b7d6ac404fbc50bd321723a9c",
+      "dev.jsonl": "9dc3f09ff3ef6befd67b951650ae898cf632738d3164748a5ecfcc01876a1164",
+      "test.jsonl": "73c27183f82baa5a6eb4546c32c9b6f4507edecc0ed9723bfe4e248549ebf48b",
+      "schema_metadata.json": "dc63ddcb1e6e0f22319bb4cd937ec94bd58df6fcd972712f7f4f096f30bbf711",
+      "dataset_manifest.json": "d9b285335fb57959e5fdce3444b86d474ec3c020682052ed0cf97db9b18649d6"
+    },
+    "status": "PASS"
+  }
+}

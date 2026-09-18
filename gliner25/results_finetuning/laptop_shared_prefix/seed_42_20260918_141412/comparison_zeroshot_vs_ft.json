@@ -1,0 +1,86 @@
+{
+  "domain": "laptop",
+  "zero_shot_source": "/workspace/tesi_colab/gliner25/results_zeroshot/laptop/primary/metrics.json",
+  "fine_tuned_source": "/workspace/tesi_colab/gliner25/results_finetuning/laptop_shared_prefix/seed_42_20260918_141412/test/metrics.json",
+  "primary_metrics": {
+    "f1": {
+      "zero_shot": 0.0030769230769230765,
+      "fine_tuned": 0.3151028600100351,
+      "delta_ft_minus_zs": 0.31202593693311204
+    },
+    "precision": {
+      "zero_shot": 0.003778337531486146,
+      "fine_tuned": 0.3751493428912784,
+      "delta_ft_minus_zs": 0.37137100535979223
+    },
+    "recall": {
+      "zero_shot": 0.0025951557093425604,
+      "fine_tuned": 0.27162629757785467,
+      "delta_ft_minus_zs": 0.2690311418685121
+    }
+  },
+  "multi_record_cardinality_recovery": {
+    "zero_shot": 0.017094017094017096,
+    "fine_tuned": 0.08547008547008547,
+    "delta_ft_minus_zs": 0.06837606837606838
+  },
+  "n_public_prefix_contamination_flags": {
+    "zero_shot": 0,
+    "fine_tuned": 0,
+    "delta_ft_minus_zs": 0.0
+  },
+  "contamination_active_pct_overall": {
+    "zero_shot": 84.68137254901961,
+    "fine_tuned": 0.0,
+    "delta_ft_minus_zs": -84.68137254901961
+  },
+  "contamination_any_pct_overall": {
+    "zero_shot": 84.68137254901961,
+    "fine_tuned": 0.0,
+    "delta_ft_minus_zs": -84.68137254901961
+  },
+  "contamination_active_pct_by_gold_type": {
+    "EA & EO": {
+      "zero_shot": 80.51391862955032,
+      "fine_tuned": 0.0,
+      "delta_ft_minus_zs": -80.51391862955032
+    },
+    "IA & EO": {
+      "zero_shot": 85.9375,
+      "fine_tuned": 0.0,
+      "delta_ft_minus_zs": -85.9375
+    },
+    "EA & IO": {
+      "zero_shot": 87.55555555555556,
+      "fine_tuned": 0.0,
+      "delta_ft_minus_zs": -87.55555555555556
+    },
+    "IA & IO": {
+      "zero_shot": 95.3125,
+      "fine_tuned": 0.0,
+      "delta_ft_minus_zs": -95.3125
+    }
+  },
+  "contamination_any_pct_by_gold_type": {
+    "EA & EO": {
+      "zero_shot": 80.51391862955032,
+      "fine_tuned": 0.0,
+      "delta_ft_minus_zs": -80.51391862955032
+    },
+    "IA & EO": {
+      "zero_shot": 85.9375,
+      "fine_tuned": 0.0,
+      "delta_ft_minus_zs": -85.9375
+    },
+    "EA & IO": {
+      "zero_shot": 87.55555555555556,
+      "fine_tuned": 0.0,
+      "delta_ft_minus_zs": -87.55555555555556
+    },
+    "IA & IO": {
+      "zero_shot": 95.3125,
+      "fine_tuned": 0.0,
+      "delta_ft_minus_zs": -95.3125
+    }
+  }
+}

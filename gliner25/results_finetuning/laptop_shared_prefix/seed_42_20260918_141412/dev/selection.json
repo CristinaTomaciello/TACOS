@@ -1,0 +1,36 @@
+{
+  "selection_split": "dev",
+  "selection_metric": "ACOS exact-match F1 (common evaluator primary metric)",
+  "threshold_grid": [
+    0.02,
+    0.05,
+    0.08,
+    0.1,
+    0.15,
+    0.2,
+    0.3,
+    0.5
+  ],
+  "grid_extended_with_native_threshold": false,
+  "tie_break_1": "closest_to_checkpoint_native_threshold",
+  "tie_break_2": "higher_threshold",
+  "checkpoint_native_threshold": 0.5,
+  "selected_threshold": 0.2,
+  "selected_row": {
+    "threshold": 0.2,
+    "distance_from_checkpoint_native_threshold": 0.3,
+    "overlap_policy": "disallow",
+    "n_pred_quadruples_pre_dedup": 385,
+    "n_pred_quadruples": 332,
+    "n_gold_quadruples": 439,
+    "n_decoder_issues": 0,
+    "n_public_prefix_contamination_flags": 0,
+    "acos_f1": 0.3813229571984436,
+    "acos_precision": 0.4427710843373494,
+    "acos_recall": 0.3348519362186788,
+    "n_gold_multi_record_sentences": 89,
+    "n_predicted_ge2_multi_sentences": 10,
+    "multi_record_cardinality_recovery": 0.11235955056179775
+  },
+  "test_used_for_selection": false
+}

@@ -1,0 +1,12 @@
+threshold,is_native_threshold,overlap_policy,n_pred_quadruples_pre_dedup,n_pred_quadruples,n_gold_quadruples,n_decoder_issues,n_public_prefix_contamination_flags,acos_f1,acos_precision,acos_recall,n_gold_multi_record_sentences,n_predicted_ge2_multi_sentences,multi_record_cardinality_recovery
+0.05,False,disallow,318,271,260,0,0,0.4444444444444444,0.4354243542435424,0.45384615384615384,64,53,0.828125
+0.08,False,disallow,223,215,260,0,0,0.4463157894736842,0.4930232558139535,0.4076923076923077,64,29,0.453125
+0.1,False,disallow,193,191,260,0,0,0.4478935698447893,0.5287958115183246,0.38846153846153847,64,15,0.234375
+0.15,False,disallow,156,156,260,0,0,0.43269230769230765,0.5769230769230769,0.34615384615384615,64,2,0.03125
+0.2,False,disallow,121,121,260,0,0,0.39370078740157477,0.6198347107438017,0.28846153846153844,64,0,0.0
+0.3,False,disallow,0,0,260,0,0,0.0,0.0,0.0,64,0,0.0
+0.4,False,disallow,0,0,260,0,0,0.0,0.0,0.0,64,0,0.0
+0.5,True,disallow,0,0,260,0,0,0.0,0.0,0.0,64,0,0.0
+0.6,False,disallow,0,0,260,0,0,0.0,0.0,0.0,64,0,0.0
+0.7,False,disallow,0,0,260,0,0,0.0,0.0,0.0,64,0,0.0
+0.8,False,disallow,0,0,260,0,0,0.0,0.0,0.0,64,0,0.0

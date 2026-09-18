@@ -1,0 +1,18 @@
+{
+  "domain": "laptop",
+  "model_name": "fastino/gliner2.5-base-v1",
+  "dataset": "/workspace/tesi_colab/gliner25/data_shared_prefix/laptop",
+  "dataset_variant": "shared-prefix",
+  "python": "3.10.12 (main, Aug 31 2026, 10:18:17) [GCC 11.4.0]",
+  "platform": "Linux-5.15.0-186-generic-x86_64-with-glibc2.35",
+  "torch": "2.11.0+cu128",
+  "cuda_available": true,
+  "cuda_version": "12.8",
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "device": "cuda",
+  "allocator_conf": "expandable_segments:True",
+  "seed": 42,
+  "gliner2_version": "2.0.0",
+  "evaluator_path": "/workspace/tesi_colab/common/evaluator.py",
+  "evaluator_sha256": "b66eb26f98054b8e1fcc3322ca27d9abe8862ffaa824f4e8975b94dd64a36114"
+}

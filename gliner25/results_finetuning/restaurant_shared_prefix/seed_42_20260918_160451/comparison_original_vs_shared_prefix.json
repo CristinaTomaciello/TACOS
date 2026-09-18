@@ -1,0 +1,101 @@
+{
+  "domain": "restaurant",
+  "original_source": "/workspace/tesi_colab/gliner25/results_finetuning/restaurant/final_summary.json",
+  "shared_prefix_source": "/workspace/tesi_colab/gliner25/results_finetuning/restaurant_shared_prefix/seed_42_20260918_160451/final_summary.json",
+  "training_config_diff": {
+    "original": {
+      "num_epochs": 20,
+      "batch_size": 8,
+      "gradient_accumulation_steps": 2,
+      "encoder_lr": 5e-06,
+      "task_lr": 0.0001,
+      "warmup_ratio": 0.1
+    },
+    "shared_prefix": {
+      "num_epochs": 20,
+      "batch_size": 8,
+      "gradient_accumulation_steps": 2,
+      "encoder_lr": 5e-06,
+      "task_lr": 0.0001,
+      "warmup_ratio": 0.1
+    }
+  },
+  "best_checkpoint": {
+    "total_epochs": {
+      "zero_shot": 11,
+      "fine_tuned": 10,
+      "delta_ft_minus_zs": -1.0
+    },
+    "best_eval_loss": {
+      "zero_shot": 182.12359341708097,
+      "fine_tuned": 162.73953143033114,
+      "delta_ft_minus_zs": -19.384061986749828
+    }
+  },
+  "dev_selected_threshold": {
+    "zero_shot": 0.08,
+    "fine_tuned": 0.1,
+    "delta_ft_minus_zs": 0.020000000000000004
+  },
+  "test_primary": {
+    "f1": {
+      "zero_shot": 0.43597379392495533,
+      "fine_tuned": 0.41392649903288203,
+      "delta_ft_minus_zs": -0.0220472948920733
+    },
+    "precision": {
+      "zero_shot": 0.4796854521625164,
+      "fine_tuned": 0.5055118110236221,
+      "delta_ft_minus_zs": 0.02582635886110568
+    },
+    "recall": {
+      "zero_shot": 0.39956331877729256,
+      "fine_tuned": 0.35043668122270744,
+      "delta_ft_minus_zs": -0.04912663755458513
+    }
+  },
+  "test_cascade": {
+    "AO": {
+      "f1": {
+        "zero_shot": 0.5871006630500301,
+        "fine_tuned": 0.5630306988896147,
+        "delta_ft_minus_zs": -0.024069964160415402
+      }
+    },
+    "ACO": {
+      "f1": {
+        "zero_shot": 0.478856462179869,
+        "fine_tuned": 0.46034816247582205,
+        "delta_ft_minus_zs": -0.018508299704046938
+      }
+    },
+    "ACOS": {
+      "f1": {
+        "zero_shot": 0.43597379392495533,
+        "fine_tuned": 0.41392649903288203,
+        "delta_ft_minus_zs": -0.0220472948920733
+      }
+    }
+  },
+  "test_multi_record_cardinality_recovery": {
+    "zero_shot": 0.5868544600938967,
+    "fine_tuned": 0.2112676056338028,
+    "delta_ft_minus_zs": -0.37558685446009393
+  },
+  "test_single_vs_multi": {
+    "single": {
+      "f1": {
+        "zero_shot": 0.5336856010568031,
+        "fine_tuned": 0.5261744966442952,
+        "delta_ft_minus_zs": -0.007511104412507907
+      }
+    },
+    "multi": {
+      "f1": {
+        "zero_shot": 0.35574837310195223,
+        "fine_tuned": 0.31017369727047145,
+        "delta_ft_minus_zs": -0.04557467583148078
+      }
+    }
+  }
+}

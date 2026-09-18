@@ -1,0 +1,236 @@
+{
+  "protocol": "exact_match_strings",
+  "n_sentences": 171,
+  "primary": {
+    "precision": 0.5287958115183246,
+    "recall": 0.38846153846153847,
+    "f1": 0.4478935698447893,
+    "tp": 101,
+    "n_pred": 191,
+    "n_gold": 260
+  },
+  "cascade": {
+    "AO": {
+      "precision": 0.6701570680628273,
+      "recall": 0.512,
+      "f1": 0.5804988662131519,
+      "tp": 128,
+      "n_pred": 191,
+      "n_gold": 250,
+      "delta_f1_from_previous": null
+    },
+    "ACO": {
+      "precision": 0.5445026178010471,
+      "recall": 0.4,
+      "f1": 0.4611973392461198,
+      "tp": 104,
+      "n_pred": 191,
+      "n_gold": 260,
+      "delta_f1_from_previous": -0.11930152696703217
+    },
+    "ACOS": {
+      "precision": 0.5287958115183246,
+      "recall": 0.38846153846153847,
+      "f1": 0.4478935698447893,
+      "tp": 101,
+      "n_pred": 191,
+      "n_gold": 260,
+      "delta_f1_from_previous": -0.01330376940133049
+    }
+  },
+  "breakdown_implicit_explicit": {
+    "EA & EO": {
+      "precision": 0.5467625899280576,
+      "recall": 0.4418604651162791,
+      "f1": 0.4887459807073955,
+      "tp": 76,
+      "n_pred": 139,
+      "n_gold": 172
+    },
+    "IA & EO": {
+      "precision": 0.4090909090909091,
+      "recall": 0.2647058823529412,
+      "f1": 0.3214285714285714,
+      "tp": 9,
+      "n_pred": 22,
+      "n_gold": 34
+    },
+    "EA & IO": {
+      "precision": 0.47619047619047616,
+      "recall": 0.35714285714285715,
+      "f1": 0.40816326530612246,
+      "tp": 10,
+      "n_pred": 21,
+      "n_gold": 28
+    },
+    "IA & IO": {
+      "precision": 0.6666666666666666,
+      "recall": 0.23076923076923078,
+      "f1": 0.3428571428571429,
+      "tp": 6,
+      "n_pred": 9,
+      "n_gold": 26
+    }
+  },
+  "single_vs_multi": {
+    "single": {
+      "precision": 0.5688073394495413,
+      "recall": 0.5794392523364486,
+      "f1": 0.5740740740740741,
+      "tp": 62,
+      "n_pred": 109,
+      "n_gold": 107,
+      "n_sentences": 107
+    },
+    "multi": {
+      "precision": 0.47560975609756095,
+      "recall": 0.2549019607843137,
+      "f1": 0.33191489361702126,
+      "tp": 39,
+      "n_pred": 82,
+      "n_gold": 153,
+      "n_sentences": 64,
+      "predicted_ge2": 15,
+      "multi_record_recovery_rate": 0.234375
+    }
+  },
+  "cardinality": {
+    "n_sentences": 171,
+    "mean_absolute_cardinality_error": 0.47368421052631576,
+    "exact_cardinality_rate": 0.631578947368421,
+    "by_gold_cardinality": {
+      "1": {
+        "n_sentences": 107,
+        "pred_ge_gold": 104,
+        "exact_cardinality": 99,
+        "mean_gold": 1.0,
+        "mean_pred": 1.0186915887850467,
+        "pred_ge_gold_rate": 0.9719626168224299,
+        "exact_cardinality_rate": 0.9252336448598131
+      },
+      "2": {
+        "n_sentences": 45,
+        "pred_ge_gold": 9,
+        "exact_cardinality": 9,
+        "mean_gold": 2.0,
+        "mean_pred": 1.2,
+        "pred_ge_gold_rate": 0.2,
+        "exact_cardinality_rate": 0.2
+      },
+      "3": {
+        "n_sentences": 14,
+        "pred_ge_gold": 0,
+        "exact_cardinality": 0,
+        "mean_gold": 3.0,
+        "mean_pred": 1.1428571428571428,
+        "pred_ge_gold_rate": 0.0,
+        "exact_cardinality_rate": 0.0
+      },
+      "4+": {
+        "n_sentences": 5,
+        "pred_ge_gold": 1,
+        "exact_cardinality": 0,
+        "mean_gold": 4.2,
+        "mean_pred": 2.4,
+        "pred_ge_gold_rate": 0.2,
+        "exact_cardinality_rate": 0.0
+      }
+    }
+  },
+  "secondary_normalized_strings": {
+    "protocol": "lowercase_whitespace_collapsed_on_aspect_opinion",
+    "primary": {
+      "precision": 0.5287958115183246,
+      "recall": 0.38846153846153847,
+      "f1": 0.4478935698447893,
+      "tp": 101,
+      "n_pred": 191,
+      "n_gold": 260
+    },
+    "cascade": {
+      "AO": {
+        "precision": 0.6701570680628273,
+        "recall": 0.512,
+        "f1": 0.5804988662131519,
+        "tp": 128,
+        "n_pred": 191,
+        "n_gold": 250,
+        "delta_f1_from_previous": null
+      },
+      "ACO": {
+        "precision": 0.5445026178010471,
+        "recall": 0.4,
+        "f1": 0.4611973392461198,
+        "tp": 104,
+        "n_pred": 191,
+        "n_gold": 260,
+        "delta_f1_from_previous": -0.11930152696703217
+      },
+      "ACOS": {
+        "precision": 0.5287958115183246,
+        "recall": 0.38846153846153847,
+        "f1": 0.4478935698447893,
+        "tp": 101,
+        "n_pred": 191,
+        "n_gold": 260,
+        "delta_f1_from_previous": -0.01330376940133049
+      }
+    },
+    "breakdown_implicit_explicit": {
+      "EA & EO": {
+        "precision": 0.5467625899280576,
+        "recall": 0.4418604651162791,
+        "f1": 0.4887459807073955,
+        "tp": 76,
+        "n_pred": 139,
+        "n_gold": 172
+      },
+      "IA & EO": {
+        "precision": 0.4090909090909091,
+        "recall": 0.2647058823529412,
+        "f1": 0.3214285714285714,
+        "tp": 9,
+        "n_pred": 22,
+        "n_gold": 34
+      },
+      "EA & IO": {
+        "precision": 0.47619047619047616,
+        "recall": 0.35714285714285715,
+        "f1": 0.40816326530612246,
+        "tp": 10,
+        "n_pred": 21,
+        "n_gold": 28
+      },
+      "IA & IO": {
+        "precision": 0.6666666666666666,
+        "recall": 0.23076923076923078,
+        "f1": 0.3428571428571429,
+        "tp": 6,
+        "n_pred": 9,
+        "n_gold": 26
+      }
+    },
+    "single_vs_multi": {
+      "single": {
+        "precision": 0.5688073394495413,
+        "recall": 0.5794392523364486,
+        "f1": 0.5740740740740741,
+        "tp": 62,
+        "n_pred": 109,
+        "n_gold": 107,
+        "n_sentences": 107
+      },
+      "multi": {
+        "precision": 0.47560975609756095,
+        "recall": 0.2549019607843137,
+        "f1": 0.33191489361702126,
+        "tp": 39,
+        "n_pred": 82,
+        "n_gold": 153,
+        "n_sentences": 64,
+        "predicted_ge2": 15,
+        "multi_record_recovery_rate": 0.234375
+      }
+    }
+  }
+}

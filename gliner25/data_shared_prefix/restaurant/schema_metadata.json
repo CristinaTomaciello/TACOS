@@ -1,0 +1,52 @@
+{
+  "domain": "restaurant",
+  "task": "ACOS",
+  "structure_name": "acos",
+  "record_mode": "anchorless",
+  "category_choices": [
+    "AMBIENCE#GENERAL",
+    "DRINKS#PRICES",
+    "DRINKS#QUALITY",
+    "DRINKS#STYLE_OPTIONS",
+    "FOOD#GENERAL",
+    "FOOD#PRICES",
+    "FOOD#QUALITY",
+    "FOOD#STYLE_OPTIONS",
+    "LOCATION#GENERAL",
+    "RESTAURANT#GENERAL",
+    "RESTAURANT#MISCELLANEOUS",
+    "RESTAURANT#PRICES",
+    "SERVICE#GENERAL"
+  ],
+  "sentiment_choices": [
+    "negative",
+    "neutral",
+    "positive"
+  ],
+  "num_categories": 13,
+  "field_descriptions": {
+    "aspect": "Explicit aspect term evaluated in the review. It is absent when the aspect is implicit.",
+    "opinion": "Explicit opinion expression associated with the aspect. It is absent when the opinion is implicit.",
+    "category": "ACOS aspect category from the fixed domain ontology.",
+    "sentiment": "Sentiment polarity of this ACOS record."
+  },
+  "record_metadata": {
+    "acos": {
+      "mode": "anchorless",
+      "fields": {
+        "aspect": {
+          "cardinality": "optional_one"
+        },
+        "opinion": {
+          "cardinality": "optional_one"
+        },
+        "category": {
+          "cardinality": "required_one"
+        },
+        "sentiment": {
+          "cardinality": "required_one"
+        }
+      }
+    }
+  }
+}

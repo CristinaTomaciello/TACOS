@@ -1,0 +1,176 @@
+{
+  "json_structures": [
+    {
+      "acos": {
+        "aspect": "",
+        "opinion": "",
+        "category": {
+          "value": "",
+          "choices": [
+            "BATTERY#DESIGN_FEATURES",
+            "BATTERY#GENERAL",
+            "BATTERY#OPERATION_PERFORMANCE",
+            "BATTERY#QUALITY",
+            "COMPANY#DESIGN_FEATURES",
+            "COMPANY#GENERAL",
+            "COMPANY#OPERATION_PERFORMANCE",
+            "COMPANY#PRICE",
+            "COMPANY#QUALITY",
+            "CPU#DESIGN_FEATURES",
+            "CPU#GENERAL",
+            "CPU#OPERATION_PERFORMANCE",
+            "CPU#PRICE",
+            "CPU#QUALITY",
+            "DISPLAY#DESIGN_FEATURES",
+            "DISPLAY#GENERAL",
+            "DISPLAY#OPERATION_PERFORMANCE",
+            "DISPLAY#PRICE",
+            "DISPLAY#QUALITY",
+            "DISPLAY#USABILITY",
+            "FANS&COOLING#DESIGN_FEATURES",
+            "FANS&COOLING#GENERAL",
+            "FANS&COOLING#OPERATION_PERFORMANCE",
+            "FANS&COOLING#QUALITY",
+            "GRAPHICS#DESIGN_FEATURES",
+            "GRAPHICS#GENERAL",
+            "GRAPHICS#OPERATION_PERFORMANCE",
+            "GRAPHICS#USABILITY",
+            "HARDWARE#DESIGN_FEATURES",
+            "HARDWARE#GENERAL",
+            "HARDWARE#OPERATION_PERFORMANCE",
+            "HARDWARE#PRICE",
+            "HARDWARE#QUALITY",
+            "HARDWARE#USABILITY",
+            "HARD_DISC#DESIGN_FEATURES",
+            "HARD_DISC#GENERAL",
+            "HARD_DISC#MISCELLANEOUS",
+            "HARD_DISC#OPERATION_PERFORMANCE",
+            "HARD_DISC#PRICE",
+            "HARD_DISC#QUALITY",
+            "HARD_DISC#USABILITY",
+            "KEYBOARD#DESIGN_FEATURES",
+            "KEYBOARD#GENERAL",
+            "KEYBOARD#MISCELLANEOUS",
+            "KEYBOARD#OPERATION_PERFORMANCE",
+            "KEYBOARD#PORTABILITY",
+            "KEYBOARD#PRICE",
+            "KEYBOARD#QUALITY",
+            "KEYBOARD#USABILITY",
+            "LAPTOP#CONNECTIVITY",
+            "LAPTOP#DESIGN_FEATURES",
+            "LAPTOP#GENERAL",
+            "LAPTOP#MISCELLANEOUS",
+            "LAPTOP#OPERATION_PERFORMANCE",
+            "LAPTOP#PORTABILITY",
+            "LAPTOP#PRICE",
+            "LAPTOP#QUALITY",
+            "LAPTOP#USABILITY",
+            "MEMORY#DESIGN_FEATURES",
+            "MEMORY#GENERAL",
+            "MEMORY#OPERATION_PERFORMANCE",
+            "MEMORY#QUALITY",
+            "MEMORY#USABILITY",
+            "MOTHERBOARD#GENERAL",
+            "MOTHERBOARD#OPERATION_PERFORMANCE",
+            "MOTHERBOARD#QUALITY",
+            "MOUSE#DESIGN_FEATURES",
+            "MOUSE#GENERAL",
+            "MOUSE#USABILITY",
+            "MULTIMEDIA_DEVICES#CONNECTIVITY",
+            "MULTIMEDIA_DEVICES#DESIGN_FEATURES",
+            "MULTIMEDIA_DEVICES#GENERAL",
+            "MULTIMEDIA_DEVICES#OPERATION_PERFORMANCE",
+            "MULTIMEDIA_DEVICES#PRICE",
+            "MULTIMEDIA_DEVICES#QUALITY",
+            "MULTIMEDIA_DEVICES#USABILITY",
+            "OPTICAL_DRIVES#DESIGN_FEATURES",
+            "OPTICAL_DRIVES#GENERAL",
+            "OPTICAL_DRIVES#OPERATION_PERFORMANCE",
+            "OPTICAL_DRIVES#USABILITY",
+            "OS#DESIGN_FEATURES",
+            "OS#GENERAL",
+            "OS#MISCELLANEOUS",
+            "OS#OPERATION_PERFORMANCE",
+            "OS#PRICE",
+            "OS#QUALITY",
+            "OS#USABILITY",
+            "Out_Of_Scope#DESIGN_FEATURES",
+            "Out_Of_Scope#GENERAL",
+            "Out_Of_Scope#OPERATION_PERFORMANCE",
+            "Out_Of_Scope#USABILITY",
+            "PORTS#CONNECTIVITY",
+            "PORTS#DESIGN_FEATURES",
+            "PORTS#GENERAL",
+            "PORTS#OPERATION_PERFORMANCE",
+            "PORTS#PORTABILITY",
+            "PORTS#QUALITY",
+            "PORTS#USABILITY",
+            "POWER_SUPPLY#CONNECTIVITY",
+            "POWER_SUPPLY#DESIGN_FEATURES",
+            "POWER_SUPPLY#GENERAL",
+            "POWER_SUPPLY#OPERATION_PERFORMANCE",
+            "POWER_SUPPLY#QUALITY",
+            "SHIPPING#GENERAL",
+            "SHIPPING#OPERATION_PERFORMANCE",
+            "SHIPPING#PRICE",
+            "SHIPPING#QUALITY",
+            "SOFTWARE#DESIGN_FEATURES",
+            "SOFTWARE#GENERAL",
+            "SOFTWARE#OPERATION_PERFORMANCE",
+            "SOFTWARE#PORTABILITY",
+            "SOFTWARE#PRICE",
+            "SOFTWARE#QUALITY",
+            "SOFTWARE#USABILITY",
+            "SUPPORT#DESIGN_FEATURES",
+            "SUPPORT#GENERAL",
+            "SUPPORT#OPERATION_PERFORMANCE",
+            "SUPPORT#PRICE",
+            "SUPPORT#QUALITY",
+            "WARRANTY#GENERAL",
+            "WARRANTY#QUALITY"
+          ]
+        },
+        "sentiment": {
+          "value": "",
+          "choices": [
+            "negative",
+            "neutral",
+            "positive"
+          ]
+        }
+      }
+    }
+  ],
+  "classifications": [],
+  "entities": {},
+  "relations": [],
+  "json_descriptions": {
+    "acos": {
+      "aspect": "Explicit aspect term evaluated in the review, copied verbatim from the text. Absent when implicit.",
+      "opinion": "Explicit opinion expression associated with the aspect, copied verbatim from the text. Absent when implicit.",
+      "category": "ACOS aspect category from the fixed Laptop ontology.",
+      "sentiment": "Sentiment polarity of this ACOS record."
+    }
+  },
+  "entity_descriptions": {},
+  "relation_descriptions": {},
+  "record_metadata": {
+    "acos": {
+      "mode": "anchorless",
+      "fields": {
+        "aspect": {
+          "cardinality": "optional_one"
+        },
+        "opinion": {
+          "cardinality": "optional_one"
+        },
+        "category": {
+          "cardinality": "required_one"
+        },
+        "sentiment": {
+          "cardinality": "required_one"
+        }
+      }
+    }
+  }
+}

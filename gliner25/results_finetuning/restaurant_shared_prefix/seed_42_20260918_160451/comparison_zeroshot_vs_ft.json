@@ -1,0 +1,28 @@
+{
+  "domain": "restaurant",
+  "dataset_variant": "shared-prefix",
+  "zero_shot_source": "/workspace/tesi_colab/gliner25/results_zeroshot/restaurant/primary/metrics.json",
+  "fine_tuned_source": "/workspace/tesi_colab/gliner25/results_finetuning/restaurant_shared_prefix/seed_42_20260918_160451/test/metrics.json",
+  "primary_metrics": {
+    "f1": {
+      "zero_shot": 0.026507620941020542,
+      "fine_tuned": 0.41392649903288203,
+      "delta_ft_minus_zs": 0.3874188780918615
+    },
+    "precision": {
+      "zero_shot": 0.03372681281618887,
+      "fine_tuned": 0.5055118110236221,
+      "delta_ft_minus_zs": 0.4717849982074332
+    },
+    "recall": {
+      "zero_shot": 0.021834061135371178,
+      "fine_tuned": 0.35043668122270744,
+      "delta_ft_minus_zs": 0.32860262008733626
+    }
+  },
+  "multi_record_cardinality_recovery": {
+    "zero_shot": 0.009389671361502348,
+    "fine_tuned": 0.2112676056338028,
+    "delta_ft_minus_zs": 0.20187793427230047
+  }
+}

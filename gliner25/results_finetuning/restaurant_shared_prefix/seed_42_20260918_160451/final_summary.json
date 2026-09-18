@@ -1,0 +1,841 @@
+{
+  "domain": "restaurant",
+  "dataset_variant": "shared-prefix",
+  "model_name": "fastino/gliner2.5-base-v1",
+  "architecture": "boundary",
+  "record_mode": "anchorless",
+  "seed": 42,
+  "protocol": {
+    "fine_tuning": "full_model",
+    "use_lora": false,
+    "train_split_for_weight_updates": "train",
+    "checkpoint_selection_split": "dev",
+    "checkpoint_selection_metric": "eval_loss",
+    "threshold_selection_split": "dev",
+    "threshold_selection_metric": "exact-match ACOS F1",
+    "test_used_for_training": false,
+    "test_used_for_checkpoint_selection": false,
+    "test_used_for_threshold_selection": false,
+    "test_threshold_sensitivity": false,
+    "internal_audit_scope": "full_test"
+  },
+  "data_stats": {
+    "train": {
+      "sentences": 1530,
+      "quadruples": 2482,
+      "multi_record_sentences": 609,
+      "max_records_per_sentence": 8
+    },
+    "dev": {
+      "sentences": 171,
+      "quadruples": 260,
+      "multi_record_sentences": 64,
+      "max_records_per_sentence": 5
+    },
+    "test": {
+      "sentences": 583,
+      "quadruples": 916,
+      "multi_record_sentences": 213,
+      "max_records_per_sentence": 26
+    }
+  },
+  "training_config": {
+    "output_dir": "/workspace/tesi_colab/gliner25/results_finetuning/restaurant_shared_prefix/seed_42_20260918_160451/training",
+    "experiment_name": "gliner25_acos_restaurant_shared_prefix_seed42",
+    "num_epochs": 20,
+    "batch_size": 8,
+    "gradient_accumulation_steps": 2,
+    "effective_batch_size": 16,
+    "encoder_lr": 5e-06,
+    "task_lr": 0.0001,
+    "weight_decay": 0.01,
+    "max_grad_norm": 0.5,
+    "scheduler_type": "linear",
+    "warmup_ratio": 0.1,
+    "fp16": false,
+    "bf16": false,
+    "eval_strategy": "epoch",
+    "save_total_limit": 3,
+    "save_best": true,
+    "metric_for_best": "eval_loss",
+    "greater_is_better": false,
+    "logging_steps": 50,
+    "logging_first_step": true,
+    "report_to_wandb": true,
+    "wandb_project": "BigData-TextMining-ACOS",
+    "wandb_entity": "cristinatextmining",
+    "wandb_run_name": "FT_GLiNER25_Restaurant_shared_prefix_bs16_lr5e-06-0.0001_seed42",
+    "wandb_tags": [
+      "finetuning",
+      "gliner2.5",
+      "boundary",
+      "anchorless",
+      "acos",
+      "restaurant",
+      "shared-prefix"
+    ],
+    "wandb_notes": "Full fine-tuning GLiNER2.5 Restaurant-ACOS su dati shared-prefix, copia fedele degli iperparametri del run originale (data/restaurant), per isolare l'effetto del formato dati. Checkpoint selezionato via DEV eval_loss; soglia selezionata sul DEV col common evaluator (griglia estesa con la soglia nativa, come nell'originale).",
+    "early_stopping": true,
+    "early_stopping_patience": 3,
+    "seed": 42,
+    "deterministic": false,
+    "gradient_checkpointing": false,
+    "validate_data": false,
+    "num_workers": 2,
+    "pin_memory": true,
+    "use_lora": false
+  },
+  "best_checkpoint": "/workspace/tesi_colab/gliner25/results_finetuning/restaurant_shared_prefix/seed_42_20260918_160451/training/best",
+  "dev_selection": {
+    "selection_split": "dev",
+    "selection_metric": "ACOS exact-match F1",
+    "threshold_grid": [
+      0.05,
+      0.08,
+      0.1,
+      0.15,
+      0.2,
+      0.3,
+      0.4,
+      0.5,
+      0.6,
+      0.7,
+      0.8
+    ],
+    "threshold_grid_resolved": [
+      0.05,
+      0.08,
+      0.1,
+      0.15,
+      0.2,
+      0.3,
+      0.4,
+      0.5,
+      0.6,
+      0.7,
+      0.8
+    ],
+    "grid_extended_with_native_threshold": true,
+    "tie_break_1": "closest_to_checkpoint_native_threshold",
+    "tie_break_2": "higher_threshold",
+    "native_threshold": 0.5,
+    "selected_threshold": 0.1,
+    "selected_row": {
+      "threshold": 0.1,
+      "is_native_threshold": false,
+      "overlap_policy": "disallow",
+      "n_pred_quadruples_pre_dedup": 193,
+      "n_pred_quadruples": 191,
+      "n_gold_quadruples": 260,
+      "n_decoder_issues": 0,
+      "n_public_prefix_contamination_flags": 0,
+      "acos_f1": 0.4478935698447893,
+      "acos_precision": 0.5287958115183246,
+      "acos_recall": 0.38846153846153847,
+      "n_gold_multi_record_sentences": 64,
+      "n_predicted_ge2_multi_sentences": 15,
+      "multi_record_cardinality_recovery": 0.234375
+    },
+    "test_used_for_selection": false
+  },
+  "dev_selected_metrics": {
+    "protocol": "exact_match_strings",
+    "n_sentences": 171,
+    "primary": {
+      "precision": 0.5287958115183246,
+      "recall": 0.38846153846153847,
+      "f1": 0.4478935698447893,
+      "tp": 101,
+      "n_pred": 191,
+      "n_gold": 260
+    },
+    "cascade": {
+      "AO": {
+        "precision": 0.6701570680628273,
+        "recall": 0.512,
+        "f1": 0.5804988662131519,
+        "tp": 128,
+        "n_pred": 191,
+        "n_gold": 250,
+        "delta_f1_from_previous": null
+      },
+      "ACO": {
+        "precision": 0.5445026178010471,
+        "recall": 0.4,
+        "f1": 0.4611973392461198,
+        "tp": 104,
+        "n_pred": 191,
+        "n_gold": 260,
+        "delta_f1_from_previous": -0.11930152696703217
+      },
+      "ACOS": {
+        "precision": 0.5287958115183246,
+        "recall": 0.38846153846153847,
+        "f1": 0.4478935698447893,
+        "tp": 101,
+        "n_pred": 191,
+        "n_gold": 260,
+        "delta_f1_from_previous": -0.01330376940133049
+      }
+    },
+    "breakdown_implicit_explicit": {
+      "EA & EO": {
+        "precision": 0.5467625899280576,
+        "recall": 0.4418604651162791,
+        "f1": 0.4887459807073955,
+        "tp": 76,
+        "n_pred": 139,
+        "n_gold": 172
+      },
+      "IA & EO": {
+        "precision": 0.4090909090909091,
+        "recall": 0.2647058823529412,
+        "f1": 0.3214285714285714,
+        "tp": 9,
+        "n_pred": 22,
+        "n_gold": 34
+      },
+      "EA & IO": {
+        "precision": 0.47619047619047616,
+        "recall": 0.35714285714285715,
+        "f1": 0.40816326530612246,
+        "tp": 10,
+        "n_pred": 21,
+        "n_gold": 28
+      },
+      "IA & IO": {
+        "precision": 0.6666666666666666,
+        "recall": 0.23076923076923078,
+        "f1": 0.3428571428571429,
+        "tp": 6,
+        "n_pred": 9,
+        "n_gold": 26
+      }
+    },
+    "single_vs_multi": {
+      "single": {
+        "precision": 0.5688073394495413,
+        "recall": 0.5794392523364486,
+        "f1": 0.5740740740740741,
+        "tp": 62,
+        "n_pred": 109,
+        "n_gold": 107,
+        "n_sentences": 107
+      },
+      "multi": {
+        "precision": 0.47560975609756095,
+        "recall": 0.2549019607843137,
+        "f1": 0.33191489361702126,
+        "tp": 39,
+        "n_pred": 82,
+        "n_gold": 153,
+        "n_sentences": 64,
+        "predicted_ge2": 15,
+        "multi_record_recovery_rate": 0.234375
+      }
+    },
+    "cardinality": {
+      "n_sentences": 171,
+      "mean_absolute_cardinality_error": 0.47368421052631576,
+      "exact_cardinality_rate": 0.631578947368421,
+      "by_gold_cardinality": {
+        "1": {
+          "n_sentences": 107,
+          "pred_ge_gold": 104,
+          "exact_cardinality": 99,
+          "mean_gold": 1.0,
+          "mean_pred": 1.0186915887850467,
+          "pred_ge_gold_rate": 0.9719626168224299,
+          "exact_cardinality_rate": 0.9252336448598131
+        },
+        "2": {
+          "n_sentences": 45,
+          "pred_ge_gold": 9,
+          "exact_cardinality": 9,
+          "mean_gold": 2.0,
+          "mean_pred": 1.2,
+          "pred_ge_gold_rate": 0.2,
+          "exact_cardinality_rate": 0.2
+        },
+        "3": {
+          "n_sentences": 14,
+          "pred_ge_gold": 0,
+          "exact_cardinality": 0,
+          "mean_gold": 3.0,
+          "mean_pred": 1.1428571428571428,
+          "pred_ge_gold_rate": 0.0,
+          "exact_cardinality_rate": 0.0
+        },
+        "4+": {
+          "n_sentences": 5,
+          "pred_ge_gold": 1,
+          "exact_cardinality": 0,
+          "mean_gold": 4.2,
+          "mean_pred": 2.4,
+          "pred_ge_gold_rate": 0.2,
+          "exact_cardinality_rate": 0.0
+        }
+      }
+    },
+    "secondary_normalized_strings": {
+      "protocol": "lowercase_whitespace_collapsed_on_aspect_opinion",
+      "primary": {
+        "precision": 0.5287958115183246,
+        "recall": 0.38846153846153847,
+        "f1": 0.4478935698447893,
+        "tp": 101,
+        "n_pred": 191,
+        "n_gold": 260
+      },
+      "cascade": {
+        "AO": {
+          "precision": 0.6701570680628273,
+          "recall": 0.512,
+          "f1": 0.5804988662131519,
+          "tp": 128,
+          "n_pred": 191,
+          "n_gold": 250,
+          "delta_f1_from_previous": null
+        },
+        "ACO": {
+          "precision": 0.5445026178010471,
+          "recall": 0.4,
+          "f1": 0.4611973392461198,
+          "tp": 104,
+          "n_pred": 191,
+          "n_gold": 260,
+          "delta_f1_from_previous": -0.11930152696703217
+        },
+        "ACOS": {
+          "precision": 0.5287958115183246,
+          "recall": 0.38846153846153847,
+          "f1": 0.4478935698447893,
+          "tp": 101,
+          "n_pred": 191,
+          "n_gold": 260,
+          "delta_f1_from_previous": -0.01330376940133049
+        }
+      },
+      "breakdown_implicit_explicit": {
+        "EA & EO": {
+          "precision": 0.5467625899280576,
+          "recall": 0.4418604651162791,
+          "f1": 0.4887459807073955,
+          "tp": 76,
+          "n_pred": 139,
+          "n_gold": 172
+        },
+        "IA & EO": {
+          "precision": 0.4090909090909091,
+          "recall": 0.2647058823529412,
+          "f1": 0.3214285714285714,
+          "tp": 9,
+          "n_pred": 22,
+          "n_gold": 34
+        },
+        "EA & IO": {
+          "precision": 0.47619047619047616,
+          "recall": 0.35714285714285715,
+          "f1": 0.40816326530612246,
+          "tp": 10,
+          "n_pred": 21,
+          "n_gold": 28
+        },
+        "IA & IO": {
+          "precision": 0.6666666666666666,
+          "recall": 0.23076923076923078,
+          "f1": 0.3428571428571429,
+          "tp": 6,
+          "n_pred": 9,
+          "n_gold": 26
+        }
+      },
+      "single_vs_multi": {
+        "single": {
+          "precision": 0.5688073394495413,
+          "recall": 0.5794392523364486,
+          "f1": 0.5740740740740741,
+          "tp": 62,
+          "n_pred": 109,
+          "n_gold": 107,
+          "n_sentences": 107
+        },
+        "multi": {
+          "precision": 0.47560975609756095,
+          "recall": 0.2549019607843137,
+          "f1": 0.33191489361702126,
+          "tp": 39,
+          "n_pred": 82,
+          "n_gold": 153,
+          "n_sentences": 64,
+          "predicted_ge2": 15,
+          "multi_record_recovery_rate": 0.234375
+        }
+      }
+    }
+  },
+  "test": {
+    "checkpoint": "/workspace/tesi_colab/gliner25/results_finetuning/restaurant_shared_prefix/seed_42_20260918_160451/training/best",
+    "checkpoint_selection_source": "minimum DEV eval_loss",
+    "threshold": 0.1,
+    "threshold_source": "DEV exact-match ACOS F1",
+    "threshold_grid": [
+      0.05,
+      0.08,
+      0.1,
+      0.15,
+      0.2,
+      0.3,
+      0.4,
+      0.5,
+      0.6,
+      0.7,
+      0.8
+    ],
+    "overlap_policy": "disallow",
+    "n_pred_quadruples_pre_dedup": 650,
+    "n_pred_quadruples": 635,
+    "n_gold_quadruples": 916,
+    "n_sentences_with_pred": 573,
+    "n_decoder_issues": 0,
+    "n_public_prefix_contamination_flags": 0,
+    "n_gold_multi_record_sentences": 213,
+    "n_predicted_ge2_multi_sentences": 45,
+    "multi_record_cardinality_recovery": 0.2112676056338028,
+    "metrics": {
+      "protocol": "exact_match_strings",
+      "n_sentences": 583,
+      "primary": {
+        "precision": 0.5055118110236221,
+        "recall": 0.35043668122270744,
+        "f1": 0.41392649903288203,
+        "tp": 321,
+        "n_pred": 635,
+        "n_gold": 916
+      },
+      "cascade": {
+        "AO": {
+          "precision": 0.6787401574803149,
+          "recall": 0.4810267857142857,
+          "f1": 0.5630306988896147,
+          "tp": 431,
+          "n_pred": 635,
+          "n_gold": 896,
+          "delta_f1_from_previous": null
+        },
+        "ACO": {
+          "precision": 0.5622047244094488,
+          "recall": 0.38973799126637554,
+          "f1": 0.46034816247582205,
+          "tp": 357,
+          "n_pred": 635,
+          "n_gold": 916,
+          "delta_f1_from_previous": -0.1026825364137926
+        },
+        "ACOS": {
+          "precision": 0.5055118110236221,
+          "recall": 0.35043668122270744,
+          "f1": 0.41392649903288203,
+          "tp": 321,
+          "n_pred": 635,
+          "n_gold": 916,
+          "delta_f1_from_previous": -0.04642166344294002
+        }
+      },
+      "breakdown_implicit_explicit": {
+        "EA & EO": {
+          "precision": 0.5231788079470199,
+          "recall": 0.3976510067114094,
+          "f1": 0.451858913250715,
+          "tp": 237,
+          "n_pred": 453,
+          "n_gold": 596
+        },
+        "IA & EO": {
+          "precision": 0.5128205128205128,
+          "recall": 0.32786885245901637,
+          "f1": 0.4,
+          "tp": 40,
+          "n_pred": 78,
+          "n_gold": 122
+        },
+        "EA & IO": {
+          "precision": 0.2545454545454545,
+          "recall": 0.1308411214953271,
+          "f1": 0.17283950617283947,
+          "tp": 14,
+          "n_pred": 55,
+          "n_gold": 107
+        },
+        "IA & IO": {
+          "precision": 0.6122448979591837,
+          "recall": 0.32967032967032966,
+          "f1": 0.4285714285714286,
+          "tp": 30,
+          "n_pred": 49,
+          "n_gold": 91
+        }
+      },
+      "single_vs_multi": {
+        "single": {
+          "precision": 0.5226666666666666,
+          "recall": 0.5297297297297298,
+          "f1": 0.5261744966442952,
+          "tp": 196,
+          "n_pred": 375,
+          "n_gold": 370,
+          "n_sentences": 370
+        },
+        "multi": {
+          "precision": 0.4807692307692308,
+          "recall": 0.22893772893772893,
+          "f1": 0.31017369727047145,
+          "tp": 125,
+          "n_pred": 260,
+          "n_gold": 546,
+          "n_sentences": 213,
+          "predicted_ge2": 45,
+          "multi_record_recovery_rate": 0.2112676056338028
+        }
+      },
+      "cardinality": {
+        "n_sentences": 583,
+        "mean_absolute_cardinality_error": 0.5300171526586621,
+        "exact_cardinality_rate": 0.6466552315608919,
+        "by_gold_cardinality": {
+          "1": {
+            "n_sentences": 370,
+            "pred_ge_gold": 363,
+            "exact_cardinality": 351,
+            "mean_gold": 1.0,
+            "mean_pred": 1.0135135135135136,
+            "pred_ge_gold_rate": 0.981081081081081,
+            "exact_cardinality_rate": 0.9486486486486486
+          },
+          "2": {
+            "n_sentences": 148,
+            "pred_ge_gold": 26,
+            "exact_cardinality": 24,
+            "mean_gold": 2.0,
+            "mean_pred": 1.1824324324324325,
+            "pred_ge_gold_rate": 0.17567567567567569,
+            "exact_cardinality_rate": 0.16216216216216217
+          },
+          "3": {
+            "n_sentences": 42,
+            "pred_ge_gold": 2,
+            "exact_cardinality": 2,
+            "mean_gold": 3.0,
+            "mean_pred": 1.3571428571428572,
+            "pred_ge_gold_rate": 0.047619047619047616,
+            "exact_cardinality_rate": 0.047619047619047616
+          },
+          "4+": {
+            "n_sentences": 23,
+            "pred_ge_gold": 0,
+            "exact_cardinality": 0,
+            "mean_gold": 5.391304347826087,
+            "mean_pred": 1.2173913043478262,
+            "pred_ge_gold_rate": 0.0,
+            "exact_cardinality_rate": 0.0
+          }
+        }
+      },
+      "secondary_normalized_strings": {
+        "protocol": "lowercase_whitespace_collapsed_on_aspect_opinion",
+        "primary": {
+          "precision": 0.5055118110236221,
+          "recall": 0.35043668122270744,
+          "f1": 0.41392649903288203,
+          "tp": 321,
+          "n_pred": 635,
+          "n_gold": 916
+        },
+        "cascade": {
+          "AO": {
+            "precision": 0.6787401574803149,
+            "recall": 0.4810267857142857,
+            "f1": 0.5630306988896147,
+            "tp": 431,
+            "n_pred": 635,
+            "n_gold": 896,
+            "delta_f1_from_previous": null
+          },
+          "ACO": {
+            "precision": 0.5622047244094488,
+            "recall": 0.38973799126637554,
+            "f1": 0.46034816247582205,
+            "tp": 357,
+            "n_pred": 635,
+            "n_gold": 916,
+            "delta_f1_from_previous": -0.1026825364137926
+          },
+          "ACOS": {
+            "precision": 0.5055118110236221,
+            "recall": 0.35043668122270744,
+            "f1": 0.41392649903288203,
+            "tp": 321,
+            "n_pred": 635,
+            "n_gold": 916,
+            "delta_f1_from_previous": -0.04642166344294002
+          }
+        },
+        "breakdown_implicit_explicit": {
+          "EA & EO": {
+            "precision": 0.5231788079470199,
+            "recall": 0.3976510067114094,
+            "f1": 0.451858913250715,
+            "tp": 237,
+            "n_pred": 453,
+            "n_gold": 596
+          },
+          "IA & EO": {
+            "precision": 0.5128205128205128,
+            "recall": 0.32786885245901637,
+            "f1": 0.4,
+            "tp": 40,
+            "n_pred": 78,
+            "n_gold": 122
+          },
+          "EA & IO": {
+            "precision": 0.2545454545454545,
+            "recall": 0.1308411214953271,
+            "f1": 0.17283950617283947,
+            "tp": 14,
+            "n_pred": 55,
+            "n_gold": 107
+          },
+          "IA & IO": {
+            "precision": 0.6122448979591837,
+            "recall": 0.32967032967032966,
+            "f1": 0.4285714285714286,
+            "tp": 30,
+            "n_pred": 49,
+            "n_gold": 91
+          }
+        },
+        "single_vs_multi": {
+          "single": {
+            "precision": 0.5226666666666666,
+            "recall": 0.5297297297297298,
+            "f1": 0.5261744966442952,
+            "tp": 196,
+            "n_pred": 375,
+            "n_gold": 370,
+            "n_sentences": 370
+          },
+          "multi": {
+            "precision": 0.4807692307692308,
+            "recall": 0.22893772893772893,
+            "f1": 0.31017369727047145,
+            "tp": 125,
+            "n_pred": 260,
+            "n_gold": 546,
+            "n_sentences": 213,
+            "predicted_ge2": 45,
+            "multi_record_recovery_rate": 0.2112676056338028
+          }
+        }
+      }
+    }
+  },
+  "internal_audit": {
+    "domain": "restaurant",
+    "dataset_variant": "shared-prefix",
+    "model_name": "fastino/gliner2.5-base-v1",
+    "checkpoint": "/workspace/tesi_colab/gliner25/results_finetuning/restaurant_shared_prefix/seed_42_20260918_160451/training/best",
+    "record_mode": "anchorless",
+    "audit_scope": "full_test",
+    "active_threshold": 0.1,
+    "active_threshold_source": "DEV selected",
+    "record_temperature": 1.0,
+    "gold_type_labels": [
+      "EA & EO",
+      "IA & EO",
+      "EA & IO",
+      "IA & IO"
+    ],
+    "gold_type_breakdown_is_exclusive": false,
+    "gold_type_breakdown_note": "Buckets are not mutually exclusive: a multi-record sentence containing different gold types appears in every matching bucket.",
+    "overall": {
+      "n_sentences": 583,
+      "n_sentences_with_any_internal_contamination": 129,
+      "pct_sentences_with_any_internal_contamination": 22.126929674099486,
+      "n_sentences_with_active_internal_contamination": 0,
+      "pct_sentences_with_active_internal_contamination": 0.0,
+      "n_contaminated_instances": 138,
+      "n_active_contaminated_instances": 0,
+      "n_aspect_prefix_contaminations": 8,
+      "n_opinion_prefix_contaminations": 117,
+      "n_aspect_cross_contaminations": 13,
+      "n_opinion_cross_contaminations": 14,
+      "n_active_aspect_prefix_contaminations": 0,
+      "n_active_opinion_prefix_contaminations": 0,
+      "n_active_aspect_cross_contaminations": 0,
+      "n_active_opinion_cross_contaminations": 0
+    },
+    "breakdown_by_gold_type": {
+      "EA & EO": {
+        "n_sentences": 366,
+        "n_sentences_with_any_internal_contamination": 98,
+        "pct_sentences_with_any_internal_contamination": 26.775956284153004,
+        "n_sentences_with_active_internal_contamination": 0,
+        "pct_sentences_with_active_internal_contamination": 0.0,
+        "n_contaminated_instances": 107,
+        "n_active_contaminated_instances": 0,
+        "n_aspect_prefix_contaminations": 8,
+        "n_opinion_prefix_contaminations": 88,
+        "n_aspect_cross_contaminations": 13,
+        "n_opinion_cross_contaminations": 12,
+        "n_active_aspect_prefix_contaminations": 0,
+        "n_active_opinion_prefix_contaminations": 0,
+        "n_active_aspect_cross_contaminations": 0,
+        "n_active_opinion_cross_contaminations": 0
+      },
+      "IA & EO": {
+        "n_sentences": 112,
+        "n_sentences_with_any_internal_contamination": 34,
+        "pct_sentences_with_any_internal_contamination": 30.357142857142858,
+        "n_sentences_with_active_internal_contamination": 0,
+        "pct_sentences_with_active_internal_contamination": 0.0,
+        "n_contaminated_instances": 34,
+        "n_active_contaminated_instances": 0,
+        "n_aspect_prefix_contaminations": 0,
+        "n_opinion_prefix_contaminations": 30,
+        "n_aspect_cross_contaminations": 2,
+        "n_opinion_cross_contaminations": 2,
+        "n_active_aspect_prefix_contaminations": 0,
+        "n_active_opinion_prefix_contaminations": 0,
+        "n_active_aspect_cross_contaminations": 0,
+        "n_active_opinion_cross_contaminations": 0
+      },
+      "EA & IO": {
+        "n_sentences": 76,
+        "n_sentences_with_any_internal_contamination": 0,
+        "pct_sentences_with_any_internal_contamination": 0.0,
+        "n_sentences_with_active_internal_contamination": 0,
+        "pct_sentences_with_active_internal_contamination": 0.0,
+        "n_contaminated_instances": 0,
+        "n_active_contaminated_instances": 0,
+        "n_aspect_prefix_contaminations": 0,
+        "n_opinion_prefix_contaminations": 0,
+        "n_aspect_cross_contaminations": 0,
+        "n_opinion_cross_contaminations": 0,
+        "n_active_aspect_prefix_contaminations": 0,
+        "n_active_opinion_prefix_contaminations": 0,
+        "n_active_aspect_cross_contaminations": 0,
+        "n_active_opinion_cross_contaminations": 0
+      },
+      "IA & IO": {
+        "n_sentences": 90,
+        "n_sentences_with_any_internal_contamination": 0,
+        "pct_sentences_with_any_internal_contamination": 0.0,
+        "n_sentences_with_active_internal_contamination": 0,
+        "pct_sentences_with_active_internal_contamination": 0.0,
+        "n_contaminated_instances": 0,
+        "n_active_contaminated_instances": 0,
+        "n_aspect_prefix_contaminations": 0,
+        "n_opinion_prefix_contaminations": 0,
+        "n_aspect_cross_contaminations": 0,
+        "n_opinion_cross_contaminations": 0,
+        "n_active_aspect_prefix_contaminations": 0,
+        "n_active_opinion_prefix_contaminations": 0,
+        "n_active_aspect_cross_contaminations": 0,
+        "n_active_opinion_cross_contaminations": 0
+      }
+    },
+    "breakdown_single_vs_multi": {
+      "single_record": {
+        "n_sentences": 370,
+        "n_sentences_with_any_internal_contamination": 105,
+        "pct_sentences_with_any_internal_contamination": 28.37837837837838,
+        "n_sentences_with_active_internal_contamination": 0,
+        "pct_sentences_with_active_internal_contamination": 0.0,
+        "n_contaminated_instances": 114,
+        "n_active_contaminated_instances": 0,
+        "n_aspect_prefix_contaminations": 8,
+        "n_opinion_prefix_contaminations": 102,
+        "n_aspect_cross_contaminations": 7,
+        "n_opinion_cross_contaminations": 11,
+        "n_active_aspect_prefix_contaminations": 0,
+        "n_active_opinion_prefix_contaminations": 0,
+        "n_active_aspect_cross_contaminations": 0,
+        "n_active_opinion_cross_contaminations": 0
+      },
+      "multi_record": {
+        "n_sentences": 213,
+        "n_sentences_with_any_internal_contamination": 24,
+        "pct_sentences_with_any_internal_contamination": 11.267605633802816,
+        "n_sentences_with_active_internal_contamination": 0,
+        "pct_sentences_with_active_internal_contamination": 0.0,
+        "n_contaminated_instances": 24,
+        "n_active_contaminated_instances": 0,
+        "n_aspect_prefix_contaminations": 0,
+        "n_opinion_prefix_contaminations": 15,
+        "n_aspect_cross_contaminations": 6,
+        "n_opinion_cross_contaminations": 3,
+        "n_active_aspect_prefix_contaminations": 0,
+        "n_active_opinion_prefix_contaminations": 0,
+        "n_active_aspect_cross_contaminations": 0,
+        "n_active_opinion_cross_contaminations": 0
+      }
+    }
+  },
+  "comparison_to_zeroshot": {
+    "domain": "restaurant",
+    "dataset_variant": "shared-prefix",
+    "zero_shot_source": "/workspace/tesi_colab/gliner25/results_zeroshot/restaurant/primary/metrics.json",
+    "fine_tuned_source": "/workspace/tesi_colab/gliner25/results_finetuning/restaurant_shared_prefix/seed_42_20260918_160451/test/metrics.json",
+    "primary_metrics": {
+      "f1": {
+        "zero_shot": 0.026507620941020542,
+        "fine_tuned": 0.41392649903288203,
+        "delta_ft_minus_zs": 0.3874188780918615
+      },
+      "precision": {
+        "zero_shot": 0.03372681281618887,
+        "fine_tuned": 0.5055118110236221,
+        "delta_ft_minus_zs": 0.4717849982074332
+      },
+      "recall": {
+        "zero_shot": 0.021834061135371178,
+        "fine_tuned": 0.35043668122270744,
+        "delta_ft_minus_zs": 0.32860262008733626
+      }
+    },
+    "multi_record_cardinality_recovery": {
+      "zero_shot": 0.009389671361502348,
+      "fine_tuned": 0.2112676056338028,
+      "delta_ft_minus_zs": 0.20187793427230047
+    }
+  },
+  "best_checkpoint_info": {
+    "checkpoint_path": "/workspace/tesi_colab/gliner25/results_finetuning/restaurant_shared_prefix/seed_42_20260918_160451/training/best",
+    "metric_for_best": "eval_loss",
+    "greater_is_better": false,
+    "best_metric_value": 162.73953143033114,
+    "total_epochs": 10,
+    "total_steps": 960,
+    "total_time_seconds": 533.2667617797852,
+    "eval_metrics_history_last": {
+      "eval_loss": 164.99660249189898,
+      "eval_classification_loss": 0.0,
+      "eval_structure_loss": 0.0,
+      "eval_count_loss": 0.8419861901890148,
+      "step": 960,
+      "epoch": 9,
+      "eval_proposal_oracle_recall": 0.9935400516795866,
+      "eval_start_recall": 1.0,
+      "eval_end_recall": 0.9987080103359173,
+      "eval_candidates_per_query": 48.0,
+      "eval_recall_length_1": 0.992867332382311,
+      "eval_recall_length_2": 1.0,
+      "eval_recall_length_3_4": 1.0,
+      "eval_recall_length_5_8": 1.0,
+      "eval_recall_length_9_plus": 1.0,
+      "eval_absent_query_false_positive_rate": 0.1625,
+      "dev_acos_f1": 0.0
+    }
+  },
+  "schema_builder_path": "/workspace/tesi_colab/gliner25/results_finetuning/restaurant_shared_prefix/seed_42_20260918_160451/schema_builder.json"
+}
