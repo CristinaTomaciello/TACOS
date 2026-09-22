@@ -1,0 +1,122 @@
+{
+  "domain": "restaurant",
+  "dataset": "Restaurant-ACOS",
+  "task": "ACOS",
+  "format": "GLiNER2.5 structured JSONL",
+  "record_mode": "anchorless",
+  "source_parsing_dir": "/content/drive/MyDrive/tesi_colab/data_parsing",
+  "output_dir": "/content/drive/MyDrive/tesi_colab/gliner25/data/restaurant",
+  "num_categories": 13,
+  "category_choices": [
+    "AMBIENCE#GENERAL",
+    "DRINKS#PRICES",
+    "DRINKS#QUALITY",
+    "DRINKS#STYLE_OPTIONS",
+    "FOOD#GENERAL",
+    "FOOD#PRICES",
+    "FOOD#QUALITY",
+    "FOOD#STYLE_OPTIONS",
+    "LOCATION#GENERAL",
+    "RESTAURANT#GENERAL",
+    "RESTAURANT#MISCELLANEOUS",
+    "RESTAURANT#PRICES",
+    "SERVICE#GENERAL"
+  ],
+  "sentiment_choices": [
+    "negative",
+    "neutral",
+    "positive"
+  ],
+  "record_metadata": {
+    "acos": {
+      "mode": "anchorless",
+      "fields": {
+        "aspect": {
+          "cardinality": "optional_one"
+        },
+        "opinion": {
+          "cardinality": "optional_one"
+        },
+        "category": {
+          "cardinality": "required_one"
+        },
+        "sentiment": {
+          "cardinality": "required_one"
+        }
+      }
+    }
+  },
+  "splits": {
+    "train": {
+      "source_file": "/content/drive/MyDrive/tesi_colab/data_parsing/train_rest_parsed.pkl",
+      "output_file": "/content/drive/MyDrive/tesi_colab/gliner25/data/restaurant/train.jsonl",
+      "sentences": 1530,
+      "source_quadruples": 2482,
+      "converted_quadruples": 2482,
+      "cardinality_distribution": {
+        "1": 921,
+        "2": 372,
+        "3": 160,
+        "4": 60,
+        "5": 9,
+        "6": 5,
+        "7": 2,
+        "8": 1
+      },
+      "configuration_distribution": {
+        "EA_EO": 1660,
+        "IA_EO": 374,
+        "EA_IO": 216,
+        "IA_IO": 232
+      },
+      "multi_record_sentences": 609,
+      "issues": 0
+    },
+    "dev": {
+      "source_file": "/content/drive/MyDrive/tesi_colab/data_parsing/dev_rest_parsed.pkl",
+      "output_file": "/content/drive/MyDrive/tesi_colab/gliner25/data/restaurant/dev.jsonl",
+      "sentences": 171,
+      "source_quadruples": 260,
+      "converted_quadruples": 260,
+      "cardinality_distribution": {
+        "1": 107,
+        "2": 45,
+        "3": 14,
+        "4": 4,
+        "5": 1
+      },
+      "configuration_distribution": {
+        "EA_EO": 172,
+        "IA_EO": 34,
+        "EA_IO": 28,
+        "IA_IO": 26
+      },
+      "multi_record_sentences": 64,
+      "issues": 0
+    },
+    "test": {
+      "source_file": "/content/drive/MyDrive/tesi_colab/data_parsing/test_rest_parsed.pkl",
+      "output_file": "/content/drive/MyDrive/tesi_colab/gliner25/data/restaurant/test.jsonl",
+      "sentences": 583,
+      "source_quadruples": 916,
+      "converted_quadruples": 916,
+      "cardinality_distribution": {
+        "1": 370,
+        "2": 148,
+        "3": 42,
+        "4": 15,
+        "5": 4,
+        "6": 3,
+        "26": 1
+      },
+      "configuration_distribution": {
+        "EA_EO": 596,
+        "IA_EO": 122,
+        "EA_IO": 107,
+        "IA_IO": 91
+      },
+      "multi_record_sentences": 213,
+      "issues": 0
+    }
+  }
+}

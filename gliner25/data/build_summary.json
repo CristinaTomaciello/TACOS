@@ -1,0 +1,163 @@
+{
+  "laptop": {
+    "domain": "laptop",
+    "output_dir": "/content/drive/MyDrive/tesi_colab/gliner25/data/laptop",
+    "schema_metadata": "/content/drive/MyDrive/tesi_colab/gliner25/data/laptop/schema_metadata.json",
+    "manifest": "/content/drive/MyDrive/tesi_colab/gliner25/data/laptop/dataset_manifest.json",
+    "num_categories": 121,
+    "splits": {
+      "train": {
+        "source_file": "/content/drive/MyDrive/tesi_colab/data_parsing/train_laptop_parsed.pkl",
+        "output_file": "/content/drive/MyDrive/tesi_colab/gliner25/data/laptop/train.jsonl",
+        "sentences": 2934,
+        "source_quadruples": 4163,
+        "converted_quadruples": 4163,
+        "cardinality_distribution": {
+          "1": 2108,
+          "2": 577,
+          "3": 163,
+          "4": 51,
+          "5": 14,
+          "6": 14,
+          "7": 4,
+          "8": 2,
+          "10": 1
+        },
+        "configuration_distribution": {
+          "EA_EO": 2340,
+          "IA_EO": 677,
+          "EA_IO": 893,
+          "IA_IO": 253
+        },
+        "multi_record_sentences": 826,
+        "issues": 0
+      },
+      "dev": {
+        "source_file": "/content/drive/MyDrive/tesi_colab/data_parsing/dev_laptop_parsed.pkl",
+        "output_file": "/content/drive/MyDrive/tesi_colab/gliner25/data/laptop/dev.jsonl",
+        "sentences": 326,
+        "source_quadruples": 439,
+        "converted_quadruples": 439,
+        "cardinality_distribution": {
+          "1": 237,
+          "2": 72,
+          "3": 11,
+          "4": 5,
+          "5": 1
+        },
+        "configuration_distribution": {
+          "EA_EO": 259,
+          "IA_EO": 65,
+          "EA_IO": 92,
+          "IA_IO": 23
+        },
+        "multi_record_sentences": 89,
+        "issues": 0
+      },
+      "test": {
+        "source_file": "/content/drive/MyDrive/tesi_colab/data_parsing/test_laptop_parsed.pkl",
+        "output_file": "/content/drive/MyDrive/tesi_colab/gliner25/data/laptop/test.jsonl",
+        "sentences": 816,
+        "source_quadruples": 1156,
+        "converted_quadruples": 1156,
+        "cardinality_distribution": {
+          "1": 582,
+          "2": 163,
+          "3": 45,
+          "4": 21,
+          "5": 2,
+          "6": 2,
+          "7": 1
+        },
+        "configuration_distribution": {
+          "EA_EO": 670,
+          "IA_EO": 168,
+          "EA_IO": 252,
+          "IA_IO": 66
+        },
+        "multi_record_sentences": 234,
+        "issues": 0
+      }
+    }
+  },
+  "restaurant": {
+    "domain": "restaurant",
+    "output_dir": "/content/drive/MyDrive/tesi_colab/gliner25/data/restaurant",
+    "schema_metadata": "/content/drive/MyDrive/tesi_colab/gliner25/data/restaurant/schema_metadata.json",
+    "manifest": "/content/drive/MyDrive/tesi_colab/gliner25/data/restaurant/dataset_manifest.json",
+    "num_categories": 13,
+    "splits": {
+      "train": {
+        "source_file": "/content/drive/MyDrive/tesi_colab/data_parsing/train_rest_parsed.pkl",
+        "output_file": "/content/drive/MyDrive/tesi_colab/gliner25/data/restaurant/train.jsonl",
+        "sentences": 1530,
+        "source_quadruples": 2482,
+        "converted_quadruples": 2482,
+        "cardinality_distribution": {
+          "1": 921,
+          "2": 372,
+          "3": 160,
+          "4": 60,
+          "5": 9,
+          "6": 5,
+          "7": 2,
+          "8": 1
+        },
+        "configuration_distribution": {
+          "EA_EO": 1660,
+          "IA_EO": 374,
+          "EA_IO": 216,
+          "IA_IO": 232
+        },
+        "multi_record_sentences": 609,
+        "issues": 0
+      },
+      "dev": {
+        "source_file": "/content/drive/MyDrive/tesi_colab/data_parsing/dev_rest_parsed.pkl",
+        "output_file": "/content/drive/MyDrive/tesi_colab/gliner25/data/restaurant/dev.jsonl",
+        "sentences": 171,
+        "source_quadruples": 260,
+        "converted_quadruples": 260,
+        "cardinality_distribution": {
+          "1": 107,
+          "2": 45,
+          "3": 14,
+          "4": 4,
+          "5": 1
+        },
+        "configuration_distribution": {
+          "EA_EO": 172,
+          "IA_EO": 34,
+          "EA_IO": 28,
+          "IA_IO": 26
+        },
+        "multi_record_sentences": 64,
+        "issues": 0
+      },
+      "test": {
+        "source_file": "/content/drive/MyDrive/tesi_colab/data_parsing/test_rest_parsed.pkl",
+        "output_file": "/content/drive/MyDrive/tesi_colab/gliner25/data/restaurant/test.jsonl",
+        "sentences": 583,
+        "source_quadruples": 916,
+        "converted_quadruples": 916,
+        "cardinality_distribution": {
+          "1": 370,
+          "2": 148,
+          "3": 42,
+          "4": 15,
+          "5": 4,
+          "6": 3,
+          "26": 1
+        },
+        "configuration_distribution": {
+          "EA_EO": 596,
+          "IA_EO": 122,
+          "EA_IO": 107,
+          "IA_IO": 91
+        },
+        "multi_record_sentences": 213,
+        "issues": 0
+      }
+    }
+  }
+}
