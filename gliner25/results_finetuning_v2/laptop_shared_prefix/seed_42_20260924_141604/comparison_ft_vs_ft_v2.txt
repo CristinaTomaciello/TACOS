@@ -1,0 +1,31 @@
+==========================================================================================
+Laptop shared-prefix — FT (v1) vs FT v2
+==========================================================================================
+metrica                                       ft_v1        ft_v2        delta
+------------------------------------------------------------------------------------------
+TEST primary F1                              0.3151       0.3197      +0.0046
+TEST primary precision                       0.3751       0.3127      -0.0625
+TEST primary recall                          0.2716       0.3270      +0.0554
+TEST cascade AO F1                           0.5767       0.6274      +0.0506
+TEST cascade ACO F1                          0.3462       0.3484      +0.0022
+TEST cascade ACOS F1                         0.3151       0.3197      +0.0046
+TEST multi-record recovery                   0.0855       0.7009      +0.6154
+TEST single F1                               0.3866       0.3725      -0.0141
+TEST multi F1                                0.2147       0.2510      +0.0363
+DEV selected threshold                       0.2000       0.1000      -0.1000
+Best checkpoint: eval_loss                 133.7808     138.2669      +4.4861
+Best checkpoint: epoca del best                  11           11           +0
+Epoche totali di training (stop)                 14           16            -
+------------------------------------------------------------------------------------------
+
+Differenze di configurazione (ft_v1 -> ft_v2):
+  num_epochs                             20 -> 18            <-- cambiata
+  early_stopping_patience                 3 -> 5             <-- cambiata
+  gold_injection_start                 None -> 1.0           <-- cambiata
+  gold_injection_end                   None -> 0.15          <-- cambiata
+  gold_injection_hold_frac             None -> 0.05          <-- cambiata
+  batch_size                              4 -> 4           
+  gradient_accumulation_steps             4 -> 4           
+  encoder_lr                          5e-06 -> 5e-06       
+  task_lr                            0.0001 -> 0.0001      
+  warmup_ratio                          0.1 -> 0.1         

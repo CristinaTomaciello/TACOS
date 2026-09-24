@@ -1,0 +1,24 @@
+Confronto zero-shot -> fine-tuning — Laptop
+==============================================================================
+
+metrica                                       zero-shot   fine-tuned      delta
+------------------------------------------------------------------------------
+ACOS F1                                          0.0031       0.3197     0.3166
+ACOS precision                                   0.0038       0.3127     0.3089
+ACOS recall                                      0.0026       0.3270     0.3244
+Multi-record cardinality recovery                0.0171       0.7009     0.6838
+Flag pubblici prefix contamination               0.0000       0.0000     0.0000
+Contaminazione attiva overall (%)               84.6814       0.0000   -84.6814
+Contaminazione presente overall (%, any)        84.6814       0.0000   -84.6814
+
+Contaminazione attiva per gold-type (%):
+  EA & EO      zero-shot= 80.5139  fine-tuned=  0.0000  delta=-80.5139
+  IA & EO      zero-shot= 85.9375  fine-tuned=  0.0000  delta=-85.9375
+  EA & IO      zero-shot= 87.5556  fine-tuned=  0.0000  delta=-87.5556
+  IA & IO      zero-shot= 95.3125  fine-tuned=  0.0000  delta=-95.3125
+
+Contaminazione presente per gold-type (%, any — indipendente dalla soglia):
+  EA & EO      zero-shot= 80.5139  fine-tuned=  0.0000  delta=-80.5139
+  IA & EO      zero-shot= 85.9375  fine-tuned=  0.0000  delta=-85.9375
+  EA & IO      zero-shot= 87.5556  fine-tuned=  0.0000  delta=-87.5556
+  IA & IO      zero-shot= 95.3125  fine-tuned=  0.0000  delta=-95.3125
