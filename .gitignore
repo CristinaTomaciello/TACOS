@@ -1,6 +1,6 @@
 venv
-env
-
+.credentials.env
+*.env
 models/
 
 DanceHA/Inf-ABSIA.csv
