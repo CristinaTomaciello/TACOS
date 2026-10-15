@@ -20,7 +20,6 @@ __pycache__/
 *.tar.gz
 *.egg-info/
 dist/
-build/
 *.egg
 *.egg-info/
 *.log
