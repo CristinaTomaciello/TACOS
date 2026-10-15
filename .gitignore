@@ -47,3 +47,10 @@ gliner25/results_finetuning_v2/**/*.safetensors
 gliner25/results_zeroshot/**/*.safetensors
 pipeline_gliner25/results_step1/**/training/
 pipeline_gliner25/results_step2/**/training/
+
+**/executed/
+**/wandb/
+.hf_cache/
+slurm-*.out
+__pycache__/
+.ipynb_checkpoints/

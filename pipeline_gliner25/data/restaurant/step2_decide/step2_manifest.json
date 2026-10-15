@@ -1,0 +1,193 @@
+{
+  "created_utc": "2026-10-15T14:05:22.233588+00:00",
+  "domain": "restaurant",
+  "source_dir": "/content/drive/MyDrive/tesi_colab/data_parsing",
+  "stage1_decoding": {
+    "span_mode": "token_end_exclusive",
+    "swap_A_B": false,
+    "sentiment_map": {
+      "0": "negative",
+      "1": "neutral",
+      "2": "positive"
+    }
+  },
+  "markers": {
+    "aspect": [
+      "ASP_B",
+      "ASP_E"
+    ],
+    "opinion": [
+      "OPI_B",
+      "OPI_E"
+    ]
+  },
+  "multi_label_policy": "most_frequent_train",
+  "candidates_definition": "stessi candidati di prepare_pairs_dataset (ModernBERT step 2): aspetti x opinioni gold + implicito (-1,-1), (NULL,NULL) non annotata esclusa",
+  "crosscheck_with_modernbert_candidates": {
+    "train": {
+      "identical": true,
+      "n_reference": 6362,
+      "n_ours": 6362,
+      "only_reference": 0,
+      "only_ours": 0,
+      "reference_pairs_stats": {
+        "conflitti_sentiment": 1
+      }
+    },
+    "dev": {
+      "identical": true,
+      "n_reference": 622,
+      "n_ours": 622,
+      "only_reference": 0,
+      "only_ours": 0,
+      "reference_pairs_stats": {}
+    },
+    "test": {
+      "identical": true,
+      "n_reference": 2305,
+      "n_ours": 2305,
+      "only_reference": 0,
+      "only_ours": 0,
+      "reference_pairs_stats": {}
+    }
+  },
+  "labels": {
+    "n_categories": 13,
+    "category_chars": 206,
+    "category_words_estimate": 39,
+    "n_sentiments": 3
+  },
+  "splits": {
+    "train": {
+      "n_sentences": 1530,
+      "n_quadruples": 2482,
+      "n_candidates": 6362,
+      "n_valid_pairs": 2424,
+      "n_negative_pairs": 3938,
+      "neg_per_valid": 1.6245874587458746,
+      "n_multi_category_pairs": 55,
+      "quads_lost_single_category": 57,
+      "pct_quads_lost_single_category": 2.296535052377115,
+      "n_pairs_ambiguous_text": 87,
+      "n_sentences_without_candidates": 0,
+      "max_candidates_per_sentence": 34,
+      "mean_candidates_per_sentence": 4.158169934640523,
+      "words_max": 90,
+      "words_mean": 24.354448286702294,
+      "implicit_pair_counts": {
+        "IA & EO (neg)": 1522,
+        "EA & IO (neg)": 1360,
+        "EA & EO (valid)": 1628,
+        "IA & IO (valid)": 225,
+        "EA & EO (neg)": 1056,
+        "IA & EO (valid)": 368,
+        "EA & IO (valid)": 203
+      },
+      "pair_stats": {
+        "null_null_saltate": 1305,
+        "conflitti_sentiment": 1
+      }
+    },
+    "dev": {
+      "n_sentences": 171,
+      "n_quadruples": 260,
+      "n_candidates": 622,
+      "n_valid_pairs": 251,
+      "n_negative_pairs": 371,
+      "neg_per_valid": 1.4780876494023905,
+      "n_multi_category_pairs": 8,
+      "quads_lost_single_category": 9,
+      "pct_quads_lost_single_category": 3.4615384615384617,
+      "n_pairs_ambiguous_text": 10,
+      "n_sentences_without_candidates": 0,
+      "max_candidates_per_sentence": 24,
+      "mean_candidates_per_sentence": 3.6374269005847952,
+      "words_max": 52,
+      "words_mean": 20.387459807073956,
+      "implicit_pair_counts": {
+        "IA & IO (valid)": 24,
+        "IA & EO (neg)": 154,
+        "EA & IO (neg)": 144,
+        "EA & EO (valid)": 168,
+        "EA & EO (neg)": 73,
+        "IA & EO (valid)": 34,
+        "EA & IO (valid)": 25
+      },
+      "pair_stats": {
+        "null_null_saltate": 147
+      }
+    },
+    "test": {
+      "n_sentences": 583,
+      "n_quadruples": 916,
+      "n_candidates": 2305,
+      "n_valid_pairs": 896,
+      "n_negative_pairs": 1409,
+      "neg_per_valid": 1.5725446428571428,
+      "n_multi_category_pairs": 20,
+      "quads_lost_single_category": 20,
+      "pct_quads_lost_single_category": 2.183406113537118,
+      "n_pairs_ambiguous_text": 26,
+      "n_sentences_without_candidates": 0,
+      "max_candidates_per_sentence": 107,
+      "mean_candidates_per_sentence": 3.95368782161235,
+      "words_max": 84,
+      "words_mean": 26.14403470715835,
+      "implicit_pair_counts": {
+        "IA & EO (valid)": 119,
+        "IA & EO (neg)": 529,
+        "EA & IO (neg)": 505,
+        "EA & EO (valid)": 584,
+        "EA & EO (neg)": 375,
+        "EA & IO (valid)": 103,
+        "IA & IO (valid)": 90
+      },
+      "pair_stats": {
+        "null_null_saltate": 493
+      }
+    }
+  },
+  "post_checks": {
+    "train": {
+      "n_rows": 6362,
+      "n_problems": 0,
+      "first_problems": [],
+      "gliner2_input_example_validator": {
+        "status": "ok",
+        "n_ok": 6362,
+        "n_fail": 0,
+        "first_error": null
+      }
+    },
+    "dev": {
+      "n_rows": 622,
+      "n_problems": 0,
+      "first_problems": [],
+      "gliner2_input_example_validator": {
+        "status": "ok",
+        "n_ok": 622,
+        "n_fail": 0,
+        "first_error": null
+      }
+    },
+    "test": {
+      "n_rows": 2305,
+      "n_problems": 0,
+      "first_problems": [],
+      "gliner2_input_example_validator": {
+        "status": "ok",
+        "n_ok": 2305,
+        "n_fail": 0,
+        "first_error": null
+      }
+    }
+  },
+  "files_sha256": {
+    "dev.jsonl": "1d022f875594737e9c67ad90dc7e7857b191e1560842d69ebf8311ddc2ab8213",
+    "dev_pairs.jsonl": "f53c0da47f844b9a8ec2aad5ee72f382bfe4fcb8dc2f91379ff0ccbeb28ceb7e",
+    "test.jsonl": "c04e1395a03abb06ff9f495b8375d904d181ac1a5f3cadc560e495b774364f2b",
+    "test_pairs.jsonl": "74ee8a09baf6efcda2927edb42e8835661d56bc1d8ba3c0cd166de8fd941093d",
+    "train.jsonl": "04efe3a80921882ce02ac5049c5e649fc69a5f1aef1ef8ab30f0aa8d55360c1d",
+    "train_pairs.jsonl": "3e53a34d2fa3177ee0b1209494e62c4d555685ac3f98f1fd869c7de0df475bbd"
+  }
+}

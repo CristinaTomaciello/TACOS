@@ -1,0 +1,26 @@
+{
+  "train": {
+    "words_max": 109,
+    "words_p99": 53,
+    "words_mean": 17.78118609406953,
+    "subwords_max": 129,
+    "subwords_p99": 67,
+    "pct_subwords_gt_256": 0.0
+  },
+  "dev": {
+    "words_max": 89,
+    "words_p99": 51,
+    "words_mean": 17.812883435582823,
+    "subwords_max": 104,
+    "subwords_p99": 66,
+    "pct_subwords_gt_256": 0.0
+  },
+  "test": {
+    "words_max": 64,
+    "words_p99": 43,
+    "words_mean": 17.223039215686274,
+    "subwords_max": 77,
+    "subwords_p99": 58,
+    "pct_subwords_gt_256": 0.0
+  }
+}

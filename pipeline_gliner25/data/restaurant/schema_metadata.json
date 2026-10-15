@@ -1,0 +1,33 @@
+{
+  "stage": 1,
+  "entity_labels": [
+    "aspect",
+    "opinion"
+  ],
+  "relation_labels": [
+    "aspect_opinion"
+  ],
+  "asp_null": "[ASP-NULL]",
+  "opi_null": "[OPI-NULL]",
+  "input_prefix": "[ASP-NULL] [OPI-NULL] ",
+  "category_choices": [
+    "AMBIENCE#GENERAL",
+    "DRINKS#PRICES",
+    "DRINKS#QUALITY",
+    "DRINKS#STYLE_OPTIONS",
+    "FOOD#GENERAL",
+    "FOOD#PRICES",
+    "FOOD#QUALITY",
+    "FOOD#STYLE_OPTIONS",
+    "LOCATION#GENERAL",
+    "RESTAURANT#GENERAL",
+    "RESTAURANT#MISCELLANEOUS",
+    "RESTAURANT#PRICES",
+    "SERVICE#GENERAL"
+  ],
+  "sentiment_choices": [
+    "negative",
+    "neutral",
+    "positive"
+  ]
+}

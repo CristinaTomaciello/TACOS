@@ -1,0 +1,157 @@
+{
+  "created_utc": "2026-10-13T15:38:54.879506+00:00",
+  "domain": "laptop",
+  "source_dir": "/content/drive/MyDrive/tesi_colab/data_parsing",
+  "model_name": "fastino/gliner2.5-base-v1",
+  "gliner2_version": null,
+  "input_prefix": "[ASP-NULL] [OPI-NULL] ",
+  "decoding": {
+    "span_mode": "token_end_exclusive",
+    "swap_A_B": false,
+    "sentiment_map": {
+      "0": "negative",
+      "1": "neutral",
+      "2": "positive"
+    },
+    "aspect_key": "span_A",
+    "opinion_key": "span_B"
+  },
+  "crosscheck_with_legacy_gold": {
+    "status": "ok",
+    "agreement": 1.0,
+    "chosen": {
+      "mode": "token_end_exclusive",
+      "swap": false,
+      "sent_map": {
+        "0": "negative",
+        "1": "neutral",
+        "2": "positive"
+      }
+    },
+    "legacy_n_sentences": 816
+  },
+  "legacy_category_check": {
+    "equal": true,
+    "only_in_new": [],
+    "only_in_legacy": []
+  },
+  "drop_empty_train": true,
+  "dropped_train_ids": [],
+  "n_categories": 121,
+  "splits": {
+    "train": {
+      "n_sentences": 2934,
+      "n_quadruples_raw": 4163,
+      "n_pairs_unique_span": 4138,
+      "n_pairs_unique_text": 4132,
+      "n_exact_duplicate_quadruples": 0,
+      "n_multi_label_pairs": 25,
+      "quads_lost_single_label": 25,
+      "pct_quads_lost_single_label": 0.6005284650492433,
+      "quads_lost_single_category_only": 25,
+      "pct_quads_lost_single_category_only": 0.6005284650492433,
+      "pairs_collapsed_same_text_diff_span": 6,
+      "pct_quads_lost_total_stage1": 0.7446552966610618,
+      "n_sentences_empty": 0,
+      "n_sentences_entity_text_repeated": 85,
+      "n_sentences_aspect_text_equals_opinion_text": 5,
+      "gold_type_counts": {
+        "EA & IO": 893,
+        "IA & IO": 253,
+        "IA & EO": 677,
+        "EA & EO": 2340
+      },
+      "pairs_per_sentence": {
+        "1": 2122,
+        "2": 571,
+        "3": 161,
+        "4": 47,
+        "5": 12,
+        "6": 15,
+        "7": 3,
+        "8": 2,
+        "10": 1
+      },
+      "max_pairs_per_sentence": 10,
+      "max_words_with_prefix": 109,
+      "n_rows_written": 2934
+    },
+    "dev": {
+      "n_sentences": 326,
+      "n_quadruples_raw": 439,
+      "n_pairs_unique_span": 438,
+      "n_pairs_unique_text": 438,
+      "n_exact_duplicate_quadruples": 0,
+      "n_multi_label_pairs": 1,
+      "quads_lost_single_label": 1,
+      "pct_quads_lost_single_label": 0.22779043280182232,
+      "quads_lost_single_category_only": 1,
+      "pct_quads_lost_single_category_only": 0.22779043280182232,
+      "pairs_collapsed_same_text_diff_span": 0,
+      "pct_quads_lost_total_stage1": 0.22779043280182232,
+      "n_sentences_empty": 0,
+      "n_sentences_entity_text_repeated": 8,
+      "n_sentences_aspect_text_equals_opinion_text": 0,
+      "gold_type_counts": {
+        "EA & EO": 259,
+        "EA & IO": 92,
+        "IA & IO": 23,
+        "IA & EO": 65
+      },
+      "pairs_per_sentence": {
+        "1": 237,
+        "2": 72,
+        "3": 12,
+        "4": 4,
+        "5": 1
+      },
+      "max_pairs_per_sentence": 5,
+      "max_words_with_prefix": 89,
+      "n_rows_written": 326
+    },
+    "test": {
+      "n_sentences": 816,
+      "n_quadruples_raw": 1156,
+      "n_pairs_unique_span": 1150,
+      "n_pairs_unique_text": 1150,
+      "n_exact_duplicate_quadruples": 0,
+      "n_multi_label_pairs": 6,
+      "quads_lost_single_label": 6,
+      "pct_quads_lost_single_label": 0.5190311418685121,
+      "quads_lost_single_category_only": 6,
+      "pct_quads_lost_single_category_only": 0.5190311418685121,
+      "pairs_collapsed_same_text_diff_span": 0,
+      "pct_quads_lost_total_stage1": 0.5190311418685121,
+      "n_sentences_empty": 0,
+      "n_sentences_entity_text_repeated": 19,
+      "n_sentences_aspect_text_equals_opinion_text": 0,
+      "gold_type_counts": {
+        "EA & EO": 670,
+        "EA & IO": 252,
+        "IA & EO": 168,
+        "IA & IO": 66
+      },
+      "pairs_per_sentence": {
+        "1": 586,
+        "2": 160,
+        "3": 45,
+        "4": 20,
+        "5": 2,
+        "6": 2,
+        "7": 1
+      },
+      "max_pairs_per_sentence": 7,
+      "max_words_with_prefix": 64,
+      "n_rows_written": 816
+    }
+  },
+  "files_sha256": {
+    "dev.jsonl": "9ce3565e48f85c9af7c7fc554b4e644b6f2d7731ff9a793f086860d388abfc22",
+    "gold_dev_canonical.jsonl": "88c9ea9f55149846cfcba4b3a4a0dc3745735c786514c4f1155034ba00269d5b",
+    "gold_test_canonical.jsonl": "da8cdc1607a0aaf044de6d2d8240bc8c73f3ea05df981653d890cd88996764a6",
+    "gold_train_canonical.jsonl": "d0ec775cb9808d33d14f21e5652d5e87c31a93b5acb0f14ba9f7ea4b3c19dc54",
+    "schema_metadata.json": "189607df3e95813e9333fe9bea82c9f84c5c1476b9b18ea5536e29ff402b7db0",
+    "test.jsonl": "26831dd84d42500bd9f0783945c927343ab780e6737896e035cce051e6487e6d",
+    "train.jsonl": "fdd5f5dccfa10b470513abb12b2c4f0780f2d98537c419a020338f860c928be7"
+  }
+}

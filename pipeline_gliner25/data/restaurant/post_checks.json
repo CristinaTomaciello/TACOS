@@ -1,0 +1,31 @@
+{
+  "train": {
+    "n_rows": 1530,
+    "n_structural_problems": 0,
+    "first_problems": [],
+    "gliner2_input_example_validator": {
+      "status": "skipped",
+      "reason": "ModuleNotFoundError(\"No module named 'gliner2'\")"
+    }
+  },
+  "dev": {
+    "n_rows": 171,
+    "n_structural_problems": 0,
+    "first_problems": [],
+    "n_roundtrip_mismatches": 0,
+    "gliner2_input_example_validator": {
+      "status": "skipped",
+      "reason": "ModuleNotFoundError(\"No module named 'gliner2'\")"
+    }
+  },
+  "test": {
+    "n_rows": 583,
+    "n_structural_problems": 0,
+    "first_problems": [],
+    "n_roundtrip_mismatches": 0,
+    "gliner2_input_example_validator": {
+      "status": "skipped",
+      "reason": "ModuleNotFoundError(\"No module named 'gliner2'\")"
+    }
+  }
+}

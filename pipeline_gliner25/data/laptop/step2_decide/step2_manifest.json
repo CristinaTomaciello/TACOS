@@ -1,0 +1,190 @@
+{
+  "created_utc": "2026-10-15T14:05:22.311758+00:00",
+  "domain": "laptop",
+  "source_dir": "/content/drive/MyDrive/tesi_colab/data_parsing",
+  "stage1_decoding": {
+    "span_mode": "token_end_exclusive",
+    "swap_A_B": false,
+    "sentiment_map": {
+      "0": "negative",
+      "1": "neutral",
+      "2": "positive"
+    }
+  },
+  "markers": {
+    "aspect": [
+      "ASP_B",
+      "ASP_E"
+    ],
+    "opinion": [
+      "OPI_B",
+      "OPI_E"
+    ]
+  },
+  "multi_label_policy": "most_frequent_train",
+  "candidates_definition": "stessi candidati di prepare_pairs_dataset (ModernBERT step 2): aspetti x opinioni gold + implicito (-1,-1), (NULL,NULL) non annotata esclusa",
+  "crosscheck_with_modernbert_candidates": {
+    "train": {
+      "identical": true,
+      "n_reference": 9247,
+      "n_ours": 9247,
+      "only_reference": 0,
+      "only_ours": 0,
+      "reference_pairs_stats": {}
+    },
+    "dev": {
+      "identical": true,
+      "n_reference": 990,
+      "n_ours": 990,
+      "only_reference": 0,
+      "only_ours": 0,
+      "reference_pairs_stats": {}
+    },
+    "test": {
+      "identical": true,
+      "n_reference": 2509,
+      "n_ours": 2509,
+      "only_reference": 0,
+      "only_ours": 0,
+      "reference_pairs_stats": {}
+    }
+  },
+  "labels": {
+    "n_categories": 121,
+    "category_chars": 2471,
+    "category_words_estimate": 371,
+    "n_sentiments": 3
+  },
+  "splits": {
+    "train": {
+      "n_sentences": 2934,
+      "n_quadruples": 4163,
+      "n_candidates": 9247,
+      "n_valid_pairs": 4138,
+      "n_negative_pairs": 5109,
+      "neg_per_valid": 1.234654422426293,
+      "n_multi_category_pairs": 25,
+      "quads_lost_single_category": 25,
+      "pct_quads_lost_single_category": 0.6005284650492433,
+      "n_pairs_ambiguous_text": 105,
+      "n_sentences_without_candidates": 0,
+      "max_candidates_per_sentence": 34,
+      "mean_candidates_per_sentence": 3.1516700749829583,
+      "words_max": 113,
+      "words_mean": 24.185789985941387,
+      "implicit_pair_counts": {
+        "EA & IO (valid)": 887,
+        "IA & IO (valid)": 249,
+        "IA & EO (valid)": 676,
+        "IA & EO (neg)": 2174,
+        "EA & IO (neg)": 1931,
+        "EA & EO (neg)": 1004,
+        "EA & EO (valid)": 2326
+      },
+      "pair_stats": {
+        "null_null_saltate": 2685
+      }
+    },
+    "dev": {
+      "n_sentences": 326,
+      "n_quadruples": 439,
+      "n_candidates": 990,
+      "n_valid_pairs": 438,
+      "n_negative_pairs": 552,
+      "neg_per_valid": 1.2602739726027397,
+      "n_multi_category_pairs": 1,
+      "quads_lost_single_category": 1,
+      "pct_quads_lost_single_category": 0.22779043280182232,
+      "n_pairs_ambiguous_text": 9,
+      "n_sentences_without_candidates": 0,
+      "max_candidates_per_sentence": 19,
+      "mean_candidates_per_sentence": 3.03680981595092,
+      "words_max": 93,
+      "words_mean": 22.885858585858585,
+      "implicit_pair_counts": {
+        "IA & EO (neg)": 254,
+        "EA & IO (neg)": 216,
+        "EA & EO (valid)": 259,
+        "EA & IO (valid)": 92,
+        "IA & IO (valid)": 23,
+        "EA & EO (neg)": 82,
+        "IA & EO (valid)": 64
+      },
+      "pair_stats": {
+        "null_null_saltate": 303
+      }
+    },
+    "test": {
+      "n_sentences": 816,
+      "n_quadruples": 1156,
+      "n_candidates": 2509,
+      "n_valid_pairs": 1150,
+      "n_negative_pairs": 1359,
+      "neg_per_valid": 1.1817391304347826,
+      "n_multi_category_pairs": 6,
+      "quads_lost_single_category": 6,
+      "pct_quads_lost_single_category": 0.5190311418685121,
+      "n_pairs_ambiguous_text": 22,
+      "n_sentences_without_candidates": 0,
+      "max_candidates_per_sentence": 27,
+      "mean_candidates_per_sentence": 3.0747549019607843,
+      "words_max": 68,
+      "words_mean": 22.59585492227979,
+      "implicit_pair_counts": {
+        "IA & EO (neg)": 609,
+        "EA & IO (neg)": 552,
+        "EA & EO (valid)": 668,
+        "EA & IO (valid)": 252,
+        "IA & EO (valid)": 166,
+        "IA & IO (valid)": 64,
+        "EA & EO (neg)": 198
+      },
+      "pair_stats": {
+        "null_null_saltate": 752
+      }
+    }
+  },
+  "post_checks": {
+    "train": {
+      "n_rows": 9247,
+      "n_problems": 0,
+      "first_problems": [],
+      "gliner2_input_example_validator": {
+        "status": "ok",
+        "n_ok": 9247,
+        "n_fail": 0,
+        "first_error": null
+      }
+    },
+    "dev": {
+      "n_rows": 990,
+      "n_problems": 0,
+      "first_problems": [],
+      "gliner2_input_example_validator": {
+        "status": "ok",
+        "n_ok": 990,
+        "n_fail": 0,
+        "first_error": null
+      }
+    },
+    "test": {
+      "n_rows": 2509,
+      "n_problems": 0,
+      "first_problems": [],
+      "gliner2_input_example_validator": {
+        "status": "ok",
+        "n_ok": 2509,
+        "n_fail": 0,
+        "first_error": null
+      }
+    }
+  },
+  "files_sha256": {
+    "dev.jsonl": "5e4a9766330a86a2cdd8d008ae3b71493128980bab61741f1fb3fe093ae8843b",
+    "dev_pairs.jsonl": "28c933c48f685ec5dc754ad878302e30087145f5e2f36613740ae1c615d89c55",
+    "test.jsonl": "7691b49fb44413554324164d999ea2217cc236e942b3511275d72c9258374b5a",
+    "test_pairs.jsonl": "86c97f0d9f4ce99088ed3d86ef734a93d8ad1e1ccae475899c69ffae027b6dd1",
+    "train.jsonl": "9bdb22db65d96361f0c61ea1a4542211513323cb10267076cd044c89a463a6b6",
+    "train_pairs.jsonl": "f18880fa60a6182e0860cde279dcfa58406fdea86590c39d4da001bc01fa92a4"
+  }
+}
