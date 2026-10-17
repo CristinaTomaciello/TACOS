@@ -1,0 +1,14 @@
+{
+  "domain": "restaurant",
+  "model_name": "fastino/GLiNER2.5-Decide",
+  "seed": 42,
+  "python": "3.10.12 (main, Aug 31 2026, 10:18:17) [GCC 11.4.0]",
+  "platform": "Linux-5.4.0-216-generic-x86_64-with-glibc2.35",
+  "torch": "2.11.0+cu128",
+  "cuda_available": true,
+  "cuda_version": "12.8",
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "gpu_total_gb": 25.306529792,
+  "gliner2_version": "2.0.0"
+}

@@ -1,0 +1,114 @@
+{
+  "dev/gold_pairs": {
+    "evaluator_ACOS": {
+      "precision": 0.8167330677290837,
+      "recall": 0.7884615384615384,
+      "f1": 0.802348336594912,
+      "tp": 205,
+      "n_pred": 251,
+      "n_gold": 260
+    },
+    "own_ACOS": {
+      "precision": 0.8167330677290837,
+      "recall": 0.7884615384615384,
+      "f1": 0.802348336594912,
+      "tp": 205,
+      "n_pred": 251,
+      "n_gold": 260
+    },
+    "abs_diff": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "evaluator_keys": [
+      "AO",
+      "ACO",
+      "ACOS"
+    ]
+  },
+  "dev/all_candidates": {
+    "evaluator_ACOS": {
+      "precision": 0.3338735818476499,
+      "recall": 0.7923076923076923,
+      "f1": 0.46978335233751417,
+      "tp": 206,
+      "n_pred": 617,
+      "n_gold": 260
+    },
+    "own_ACOS": {
+      "precision": 0.3338735818476499,
+      "recall": 0.7923076923076923,
+      "f1": 0.46978335233751417,
+      "tp": 206,
+      "n_pred": 617,
+      "n_gold": 260
+    },
+    "abs_diff": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "evaluator_keys": [
+      "AO",
+      "ACO",
+      "ACOS"
+    ]
+  },
+  "test/gold_pairs": {
+    "evaluator_ACOS": {
+      "precision": 0.8348214285714286,
+      "recall": 0.8165938864628821,
+      "f1": 0.82560706401766,
+      "tp": 748,
+      "n_pred": 896,
+      "n_gold": 916
+    },
+    "own_ACOS": {
+      "precision": 0.8348214285714286,
+      "recall": 0.8165938864628821,
+      "f1": 0.82560706401766,
+      "tp": 748,
+      "n_pred": 896,
+      "n_gold": 916
+    },
+    "abs_diff": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "evaluator_keys": [
+      "AO",
+      "ACO",
+      "ACOS"
+    ]
+  },
+  "test/all_candidates": {
+    "evaluator_ACOS": {
+      "precision": 0.32678025338575795,
+      "recall": 0.8165938864628821,
+      "f1": 0.46677067082683305,
+      "tp": 748,
+      "n_pred": 2289,
+      "n_gold": 916
+    },
+    "own_ACOS": {
+      "precision": 0.32678025338575795,
+      "recall": 0.8165938864628821,
+      "f1": 0.46677067082683305,
+      "tp": 748,
+      "n_pred": 2289,
+      "n_gold": 916
+    },
+    "abs_diff": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "evaluator_keys": [
+      "AO",
+      "ACO",
+      "ACOS"
+    ]
+  }
+}

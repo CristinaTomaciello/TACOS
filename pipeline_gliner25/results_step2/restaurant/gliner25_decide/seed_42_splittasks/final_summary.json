@@ -1,0 +1,663 @@
+{
+  "stage": 2,
+  "model_family": "GLiNER2.5-Decide",
+  "domain": "restaurant",
+  "model_name": "fastino/GLiNER2.5-Decide",
+  "seed": 42,
+  "tasks": {
+    "linked": [
+      "yes",
+      "no"
+    ],
+    "category": [
+      "AMBIENCE#GENERAL",
+      "DRINKS#PRICES",
+      "DRINKS#QUALITY",
+      "DRINKS#STYLE_OPTIONS",
+      "FOOD#GENERAL",
+      "FOOD#PRICES",
+      "FOOD#QUALITY",
+      "FOOD#STYLE_OPTIONS",
+      "LOCATION#GENERAL",
+      "RESTAURANT#GENERAL",
+      "RESTAURANT#MISCELLANEOUS",
+      "RESTAURANT#PRICES",
+      "SERVICE#GENERAL"
+    ],
+    "sentiment": [
+      "negative",
+      "neutral",
+      "positive"
+    ]
+  },
+  "markers": {
+    "aspect": [
+      "ASP_B",
+      "ASP_E"
+    ],
+    "opinion": [
+      "OPI_B",
+      "OPI_E"
+    ]
+  },
+  "multi_label_policy": "most_frequent_train",
+  "input_prefix": "[ASP-NULL] [OPI-NULL] ",
+  "protocol": {
+    "train_split_for_weight_updates": "train",
+    "checkpoint_selection_split": "dev",
+    "checkpoint_selection_metric": "dev_acos_gold_f1",
+    "threshold_selection_split": "dev",
+    "threshold_selection_metric": "ACOS F1 tutti i candidati",
+    "test_used_for_training": false,
+    "test_used_for_checkpoint_selection": false,
+    "test_used_for_threshold_selection": false,
+    "test_evaluated_once": true
+  },
+  "data_stats": {
+    "train": {
+      "rows": 6362,
+      "valid_pairs": 2424,
+      "negative_pairs": 3938,
+      "sentences": 1530,
+      "quadruples": 2482
+    },
+    "dev": {
+      "rows": 622,
+      "valid_pairs": 251,
+      "negative_pairs": 371,
+      "sentences": 171,
+      "quadruples": 260,
+      "gold_quads_unique": 260,
+      "gold_quads_covered_by_candidates": 260,
+      "gold_quads_lost_single_category": 0
+    },
+    "test": {
+      "rows": 2305,
+      "valid_pairs": 896,
+      "negative_pairs": 1409,
+      "sentences": 583,
+      "quadruples": 916,
+      "gold_quads_unique": 916,
+      "gold_quads_covered_by_candidates": 916,
+      "gold_quads_lost_single_category": 0
+    }
+  },
+  "effective_config": {
+    "bs": 8,
+    "acc": 2,
+    "gc": false,
+    "max_len": 256
+  },
+  "oom_report": {
+    "ran": true,
+    "attempts": [
+      {
+        "name": "baseline",
+        "bs": 8,
+        "acc": 2,
+        "gc": false,
+        "max_len": 256,
+        "status": "ok",
+        "peak_gb": 19.309003776,
+        "limit_gb": 22.7758768128,
+        "seconds": 7.59891414642334
+      }
+    ],
+    "chosen": {
+      "name": "baseline",
+      "bs": 8,
+      "acc": 2,
+      "gc": false,
+      "max_len": 256
+    }
+  },
+  "best_checkpoint": "/workspace/pipeline_gliner25/results_step2/restaurant/gliner25_decide/seed_42_splittasks/training/best",
+  "best_checkpoint_info": {
+    "checkpoint_path": "/workspace/pipeline_gliner25/results_step2/restaurant/gliner25_decide/seed_42_splittasks/training/best",
+    "metric_for_best": "dev_acos_gold_f1",
+    "greater_is_better": true,
+    "best_metric_value": 0.7984344422700588,
+    "total_epochs_run": 13,
+    "total_steps": 7137,
+    "total_time_seconds": 3595.491858482361,
+    "dev_acos_gold_f1_by_epoch": [
+      [
+        1,
+        0.7005870841487281
+      ],
+      [
+        2,
+        0.7397260273972603
+      ],
+      [
+        3,
+        0.767123287671233
+      ],
+      [
+        4,
+        0.7749510763209393
+      ],
+      [
+        5,
+        0.7827788649706457
+      ],
+      [
+        6,
+        0.7710371819960862
+      ],
+      [
+        7,
+        0.7827788649706457
+      ],
+      [
+        8,
+        0.7749510763209393
+      ],
+      [
+        9,
+        0.7984344422700588
+      ],
+      [
+        10,
+        0.7984344422700588
+      ],
+      [
+        11,
+        0.7984344422700588
+      ],
+      [
+        12,
+        0.7984344422700588
+      ],
+      [
+        13,
+        0.7945205479452053
+      ]
+    ],
+    "per_task_by_epoch": {
+      "dev_linked_f1": [
+        [
+          1,
+          0.7594936708860761
+        ],
+        [
+          2,
+          0.8736616702355461
+        ],
+        [
+          3,
+          0.8972746331236897
+        ],
+        [
+          4,
+          0.9182389937106917
+        ],
+        [
+          5,
+          0.9139344262295083
+        ],
+        [
+          6,
+          0.9315068493150686
+        ],
+        [
+          7,
+          0.9189189189189189
+        ],
+        [
+          8,
+          0.9208333333333333
+        ],
+        [
+          9,
+          0.9224652087475149
+        ],
+        [
+          10,
+          0.9233870967741935
+        ],
+        [
+          11,
+          0.9215291750503019
+        ],
+        [
+          12,
+          0.9306122448979591
+        ],
+        [
+          13,
+          0.9306122448979591
+        ]
+      ],
+      "dev_category_acc": [
+        [
+          1,
+          0.7370517928286853
+        ],
+        [
+          2,
+          0.7808764940239044
+        ],
+        [
+          3,
+          0.8087649402390438
+        ],
+        [
+          4,
+          0.8366533864541833
+        ],
+        [
+          5,
+          0.8167330677290837
+        ],
+        [
+          6,
+          0.8047808764940239
+        ],
+        [
+          7,
+          0.8286852589641435
+        ],
+        [
+          8,
+          0.8127490039840638
+        ],
+        [
+          9,
+          0.8247011952191236
+        ],
+        [
+          10,
+          0.8406374501992032
+        ],
+        [
+          11,
+          0.8366533864541833
+        ],
+        [
+          12,
+          0.8406374501992032
+        ],
+        [
+          13,
+          0.8406374501992032
+        ]
+      ],
+      "dev_sentiment_acc": [
+        [
+          1,
+          0.9243027888446215
+        ],
+        [
+          2,
+          0.9243027888446215
+        ],
+        [
+          3,
+          0.9322709163346613
+        ],
+        [
+          4,
+          0.9083665338645418
+        ],
+        [
+          5,
+          0.9362549800796812
+        ],
+        [
+          6,
+          0.9322709163346613
+        ],
+        [
+          7,
+          0.9282868525896414
+        ],
+        [
+          8,
+          0.9322709163346613
+        ],
+        [
+          9,
+          0.9442231075697212
+        ],
+        [
+          10,
+          0.9322709163346613
+        ],
+        [
+          11,
+          0.9322709163346613
+        ],
+        [
+          12,
+          0.9322709163346613
+        ],
+        [
+          13,
+          0.9282868525896414
+        ]
+      ],
+      "dev_acos_all_f1": [
+        [
+          1,
+          0.5636743215031315
+        ],
+        [
+          2,
+          0.6568421052631579
+        ],
+        [
+          3,
+          0.709278350515464
+        ],
+        [
+          4,
+          0.7242798353909465
+        ],
+        [
+          5,
+          0.7258064516129032
+        ],
+        [
+          6,
+          0.7269230769230769
+        ],
+        [
+          7,
+          0.726530612244898
+        ],
+        [
+          8,
+          0.7198364008179959
+        ],
+        [
+          9,
+          0.7475538160469668
+        ],
+        [
+          10,
+          0.7445544554455445
+        ],
+        [
+          11,
+          0.7391304347826086
+        ],
+        [
+          12,
+          0.7535070140280561
+        ],
+        [
+          13,
+          0.7454909819639279
+        ]
+      ],
+      "eval_loss": [
+        [
+          1,
+          9.123552589491009
+        ],
+        [
+          2,
+          7.778012006700208
+        ],
+        [
+          3,
+          5.999366248415952
+        ],
+        [
+          4,
+          5.898310138149695
+        ],
+        [
+          5,
+          7.310701113600094
+        ],
+        [
+          6,
+          8.656594780313158
+        ],
+        [
+          7,
+          11.62752786905264
+        ],
+        [
+          8,
+          11.567604988735383
+        ],
+        [
+          9,
+          15.914304784527552
+        ],
+        [
+          10,
+          14.669338453116561
+        ],
+        [
+          11,
+          15.70011785113316
+        ],
+        [
+          12,
+          15.641123586004491
+        ],
+        [
+          13,
+          15.795168135067208
+        ]
+      ]
+    },
+    "best_epoch": 9,
+    "best_value_in_history": 0.7984344422700588
+  },
+  "dev_selection": {
+    "selection_split": "dev",
+    "selection_metric": "ACOS F1 su tutti i candidati (filtro linked)",
+    "tie_break_1": "closest_to_0.5",
+    "tie_break_2": "higher_threshold",
+    "selected_threshold": 0.9,
+    "selected_row": {
+      "threshold": 0.9,
+      "linked_precision": 0.928,
+      "linked_recall": 0.9243027888446215,
+      "linked_f1": 0.9261477045908183,
+      "acos_all_precision": 0.7670682730923695,
+      "acos_all_recall": 0.7346153846153847,
+      "acos_all_f1": 0.75049115913556,
+      "n_pred": 249,
+      "n_gold": 260
+    },
+    "test_used_for_selection": false,
+    "checkpoint_selection_metric": "dev_acos_gold_f1"
+  },
+  "dev_metrics": {
+    "threshold": 0.9,
+    "linked": {
+      "precision": 0.928,
+      "recall": 0.9243027888446215,
+      "f1": 0.9261477045908183,
+      "tp": 232,
+      "n_pred": 250,
+      "n_gold": 251
+    },
+    "category_acc": 0.8247011952191236,
+    "category_acc_any": 0.8326693227091634,
+    "sentiment_acc": 0.9442231075697212,
+    "sentiment_acc_any": 0.9442231075697212,
+    "acos_gold": {
+      "precision": 0.8127490039840638,
+      "recall": 0.7846153846153846,
+      "f1": 0.7984344422700588,
+      "tp": 204,
+      "n_pred": 251,
+      "n_gold": 260
+    },
+    "acos_all": {
+      "precision": 0.7670682730923695,
+      "recall": 0.7346153846153847,
+      "f1": 0.75049115913556,
+      "tp": 191,
+      "n_pred": 249,
+      "n_gold": 260
+    }
+  },
+  "dev_mean_p_yes": {
+    "valid": 0.9262551589316106,
+    "negative": 0.05284106136974941
+  },
+  "split_stats": {
+    "train_examples": 8786,
+    "dev_examples": 873
+  },
+  "run_tag": "splittasks",
+  "test": {
+    "checkpoint": "/workspace/pipeline_gliner25/results_step2/restaurant/gliner25_decide/seed_42_splittasks/training/best",
+    "threshold": 0.9,
+    "threshold_source": "DEV ACOS F1 (tutti i candidati)",
+    "metrics": {
+      "threshold": 0.9,
+      "linked": {
+        "precision": 0.9048697621744054,
+        "recall": 0.8917410714285714,
+        "f1": 0.8982574480044969,
+        "tp": 799,
+        "n_pred": 883,
+        "n_gold": 896
+      },
+      "category_acc": 0.890625,
+      "category_acc_any": 0.8962053571428571,
+      "sentiment_acc": 0.921875,
+      "sentiment_acc_any": 0.921875,
+      "acos_gold": {
+        "precision": 0.8325892857142857,
+        "recall": 0.8144104803493449,
+        "f1": 0.8233995584988962,
+        "tp": 746,
+        "n_pred": 896,
+        "n_gold": 916
+      },
+      "acos_all": {
+        "precision": 0.7587768969422424,
+        "recall": 0.7314410480349345,
+        "f1": 0.7448582545858811,
+        "tp": 670,
+        "n_pred": 883,
+        "n_gold": 916
+      }
+    }
+  },
+  "crosscheck_evaluator": {
+    "dev/gold_pairs": {
+      "evaluator_ACOS": {
+        "precision": 0.8127490039840638,
+        "recall": 0.7846153846153846,
+        "f1": 0.7984344422700588,
+        "tp": 204,
+        "n_pred": 251,
+        "n_gold": 260
+      },
+      "own_ACOS": {
+        "precision": 0.8127490039840638,
+        "recall": 0.7846153846153846,
+        "f1": 0.7984344422700588,
+        "tp": 204,
+        "n_pred": 251,
+        "n_gold": 260
+      },
+      "abs_diff": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "evaluator_keys": [
+        "AO",
+        "ACO",
+        "ACOS"
+      ]
+    },
+    "dev/all_candidates": {
+      "evaluator_ACOS": {
+        "precision": 0.7670682730923695,
+        "recall": 0.7346153846153847,
+        "f1": 0.75049115913556,
+        "tp": 191,
+        "n_pred": 249,
+        "n_gold": 260
+      },
+      "own_ACOS": {
+        "precision": 0.7670682730923695,
+        "recall": 0.7346153846153847,
+        "f1": 0.75049115913556,
+        "tp": 191,
+        "n_pred": 249,
+        "n_gold": 260
+      },
+      "abs_diff": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "evaluator_keys": [
+        "AO",
+        "ACO",
+        "ACOS"
+      ]
+    },
+    "test/gold_pairs": {
+      "evaluator_ACOS": {
+        "precision": 0.8325892857142857,
+        "recall": 0.8144104803493449,
+        "f1": 0.8233995584988962,
+        "tp": 746,
+        "n_pred": 896,
+        "n_gold": 916
+      },
+      "own_ACOS": {
+        "precision": 0.8325892857142857,
+        "recall": 0.8144104803493449,
+        "f1": 0.8233995584988962,
+        "tp": 746,
+        "n_pred": 896,
+        "n_gold": 916
+      },
+      "abs_diff": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "evaluator_keys": [
+        "AO",
+        "ACO",
+        "ACOS"
+      ]
+    },
+    "test/all_candidates": {
+      "evaluator_ACOS": {
+        "precision": 0.7587768969422424,
+        "recall": 0.7314410480349345,
+        "f1": 0.7448582545858811,
+        "tp": 670,
+        "n_pred": 883,
+        "n_gold": 916
+      },
+      "own_ACOS": {
+        "precision": 0.7587768969422424,
+        "recall": 0.7314410480349345,
+        "f1": 0.7448582545858811,
+        "tp": 670,
+        "n_pred": 883,
+        "n_gold": 916
+      },
+      "abs_diff": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "evaluator_keys": [
+        "AO",
+        "ACO",
+        "ACOS"
+      ]
+    }
+  },
+  "wandb_run_id": "vbeni0ob"
+}

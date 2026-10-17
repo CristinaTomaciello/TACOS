@@ -1,0 +1,36 @@
+{
+  "checkpoint": "/workspace/pipeline_gliner25/results_step2/restaurant/gliner25_decide/seed_42_splittasks/training/best",
+  "threshold": 0.9,
+  "threshold_source": "DEV ACOS F1 (tutti i candidati)",
+  "metrics": {
+    "threshold": 0.9,
+    "linked": {
+      "precision": 0.9048697621744054,
+      "recall": 0.8917410714285714,
+      "f1": 0.8982574480044969,
+      "tp": 799,
+      "n_pred": 883,
+      "n_gold": 896
+    },
+    "category_acc": 0.890625,
+    "category_acc_any": 0.8962053571428571,
+    "sentiment_acc": 0.921875,
+    "sentiment_acc_any": 0.921875,
+    "acos_gold": {
+      "precision": 0.8325892857142857,
+      "recall": 0.8144104803493449,
+      "f1": 0.8233995584988962,
+      "tp": 746,
+      "n_pred": 896,
+      "n_gold": 916
+    },
+    "acos_all": {
+      "precision": 0.7587768969422424,
+      "recall": 0.7314410480349345,
+      "f1": 0.7448582545858811,
+      "tp": 670,
+      "n_pred": 883,
+      "n_gold": 916
+    }
+  }
+}

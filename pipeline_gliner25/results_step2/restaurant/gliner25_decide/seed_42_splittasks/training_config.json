@@ -1,0 +1,79 @@
+{
+  "training_config": {
+    "output_dir": "/workspace/pipeline_gliner25/results_step2/restaurant/gliner25_decide/seed_42_splittasks/training",
+    "experiment_name": "gliner25_decide_step2_restaurant_seed42",
+    "num_epochs": 15,
+    "batch_size": 8,
+    "gradient_accumulation_steps": 2,
+    "encoder_lr": 5e-06,
+    "task_lr": 0.0001,
+    "weight_decay": 0.01,
+    "max_grad_norm": 0.5,
+    "scheduler_type": "linear",
+    "warmup_ratio": 0.1,
+    "fp16": false,
+    "bf16": false,
+    "eval_strategy": "epoch",
+    "save_total_limit": 3,
+    "save_best": true,
+    "metric_for_best": "dev_acos_gold_f1",
+    "greater_is_better": true,
+    "logging_steps": 50,
+    "logging_first_step": true,
+    "report_to_wandb": true,
+    "wandb_project": "BigData-TextMining-ACOS",
+    "wandb_entity": "cristinatextmining",
+    "wandb_run_name": "FT_GLiNER25Decide_Step2_Restaurant_linked-cat-sent_V2_bs16_lr5e-06-0.0001_seed42",
+    "wandb_tags": [
+      "finetuning",
+      "gliner2.5-decide",
+      "stage2",
+      "classification",
+      "V2",
+      "splittasks",
+      "restaurant"
+    ],
+    "wandb_notes": "Stage 2 della pipeline a due stage: full fine-tuning GLiNER2.5-Decide su coppie aspetto-opinione marcate nel testo (task linked/category/sentiment; categoria singola). Checkpoint selezionato su F1 ACOS delle coppie gold del DEV; soglia di linked scelta sul DEV; TEST valutato una sola volta.",
+    "early_stopping": true,
+    "early_stopping_patience": 4,
+    "seed": 42,
+    "deterministic": false,
+    "gradient_checkpointing": false,
+    "validate_data": true,
+    "num_workers": 2,
+    "pin_memory": true,
+    "use_lora": false,
+    "max_len": 256
+  },
+  "dropped_keys": [],
+  "effective": {
+    "bs": 8,
+    "acc": 2,
+    "gc": false,
+    "max_len": 256
+  },
+  "effective_batch_size": 16,
+  "oom_report": {
+    "ran": true,
+    "attempts": [
+      {
+        "name": "baseline",
+        "bs": 8,
+        "acc": 2,
+        "gc": false,
+        "max_len": 256,
+        "status": "ok",
+        "peak_gb": 19.309003776,
+        "limit_gb": 22.7758768128,
+        "seconds": 7.59891414642334
+      }
+    ],
+    "chosen": {
+      "name": "baseline",
+      "bs": 8,
+      "acc": 2,
+      "gc": false,
+      "max_len": 256
+    }
+  }
+}
