@@ -1,7 +1,7 @@
 #!/bin/bash
 #SBATCH -N 1
 #SBATCH --gpus=nvidia_geforce_rtx_3090:1
-#SBATCH --exclude=deeplearn2
+#SBATCH --exclude=deeplearn2, moro232
 
 PHYS_DIR="/home/tomaciello/project"
 echo "Nodo: $(hostname) | GPU: $CUDA_VISIBLE_DEVICES | Inizio: $(date)"
