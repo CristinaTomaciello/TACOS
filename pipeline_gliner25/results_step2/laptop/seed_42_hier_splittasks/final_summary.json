@@ -1,0 +1,1000 @@
+{
+  "stage": 2,
+  "model_family": "GLiNER2.5-Decide",
+  "notebook": "07_stage2_decide_training_laptop_hier",
+  "variant": "hierarchical (entity + attribute)",
+  "inference": "C: migliore combinazione ammessa per P(entita') x P(attributo); A (diagnostica): argmax separati",
+  "allowed_combinations": {
+    "BATTERY": [
+      "DESIGN_FEATURES",
+      "GENERAL",
+      "OPERATION_PERFORMANCE",
+      "QUALITY"
+    ],
+    "COMPANY": [
+      "DESIGN_FEATURES",
+      "GENERAL",
+      "OPERATION_PERFORMANCE",
+      "PRICE",
+      "QUALITY"
+    ],
+    "CPU": [
+      "DESIGN_FEATURES",
+      "GENERAL",
+      "OPERATION_PERFORMANCE",
+      "PRICE",
+      "QUALITY"
+    ],
+    "DISPLAY": [
+      "DESIGN_FEATURES",
+      "GENERAL",
+      "OPERATION_PERFORMANCE",
+      "PRICE",
+      "QUALITY",
+      "USABILITY"
+    ],
+    "FANS&COOLING": [
+      "DESIGN_FEATURES",
+      "GENERAL",
+      "OPERATION_PERFORMANCE",
+      "QUALITY"
+    ],
+    "GRAPHICS": [
+      "DESIGN_FEATURES",
+      "GENERAL",
+      "OPERATION_PERFORMANCE",
+      "USABILITY"
+    ],
+    "HARDWARE": [
+      "DESIGN_FEATURES",
+      "GENERAL",
+      "OPERATION_PERFORMANCE",
+      "PRICE",
+      "QUALITY",
+      "USABILITY"
+    ],
+    "HARD_DISC": [
+      "DESIGN_FEATURES",
+      "GENERAL",
+      "OPERATION_PERFORMANCE",
+      "PRICE",
+      "QUALITY",
+      "USABILITY"
+    ],
+    "KEYBOARD": [
+      "DESIGN_FEATURES",
+      "GENERAL",
+      "OPERATION_PERFORMANCE",
+      "PORTABILITY",
+      "PRICE",
+      "QUALITY",
+      "USABILITY"
+    ],
+    "LAPTOP": [
+      "CONNECTIVITY",
+      "DESIGN_FEATURES",
+      "GENERAL",
+      "MISCELLANEOUS",
+      "OPERATION_PERFORMANCE",
+      "PORTABILITY",
+      "PRICE",
+      "QUALITY",
+      "USABILITY"
+    ],
+    "MEMORY": [
+      "DESIGN_FEATURES",
+      "GENERAL",
+      "OPERATION_PERFORMANCE",
+      "QUALITY",
+      "USABILITY"
+    ],
+    "MOTHERBOARD": [
+      "OPERATION_PERFORMANCE",
+      "QUALITY"
+    ],
+    "MOUSE": [
+      "GENERAL"
+    ],
+    "MULTIMEDIA_DEVICES": [
+      "CONNECTIVITY",
+      "DESIGN_FEATURES",
+      "GENERAL",
+      "OPERATION_PERFORMANCE",
+      "PRICE",
+      "QUALITY",
+      "USABILITY"
+    ],
+    "OPTICAL_DRIVES": [
+      "DESIGN_FEATURES",
+      "GENERAL",
+      "OPERATION_PERFORMANCE",
+      "USABILITY"
+    ],
+    "OS": [
+      "DESIGN_FEATURES",
+      "GENERAL",
+      "MISCELLANEOUS",
+      "OPERATION_PERFORMANCE",
+      "QUALITY",
+      "USABILITY"
+    ],
+    "Out_Of_Scope": [
+      "GENERAL",
+      "OPERATION_PERFORMANCE",
+      "USABILITY"
+    ],
+    "PORTS": [
+      "CONNECTIVITY",
+      "DESIGN_FEATURES",
+      "GENERAL",
+      "OPERATION_PERFORMANCE",
+      "PORTABILITY",
+      "QUALITY",
+      "USABILITY"
+    ],
+    "POWER_SUPPLY": [
+      "CONNECTIVITY",
+      "DESIGN_FEATURES",
+      "GENERAL",
+      "OPERATION_PERFORMANCE",
+      "QUALITY"
+    ],
+    "SHIPPING": [
+      "GENERAL",
+      "OPERATION_PERFORMANCE",
+      "PRICE",
+      "QUALITY"
+    ],
+    "SOFTWARE": [
+      "DESIGN_FEATURES",
+      "GENERAL",
+      "OPERATION_PERFORMANCE",
+      "PORTABILITY",
+      "PRICE",
+      "QUALITY",
+      "USABILITY"
+    ],
+    "SUPPORT": [
+      "DESIGN_FEATURES",
+      "GENERAL",
+      "OPERATION_PERFORMANCE",
+      "PRICE",
+      "QUALITY"
+    ],
+    "WARRANTY": [
+      "GENERAL",
+      "QUALITY"
+    ]
+  },
+  "domain": "laptop",
+  "model_name": "fastino/GLiNER2.5-Decide",
+  "seed": 42,
+  "tasks": {
+    "linked": [
+      "yes",
+      "no"
+    ],
+    "entity": "23 labels",
+    "attribute": [
+      "CONNECTIVITY",
+      "DESIGN_FEATURES",
+      "GENERAL",
+      "MISCELLANEOUS",
+      "OPERATION_PERFORMANCE",
+      "PORTABILITY",
+      "PRICE",
+      "QUALITY",
+      "USABILITY"
+    ],
+    "sentiment": [
+      "negative",
+      "neutral",
+      "positive"
+    ]
+  },
+  "markers": {
+    "aspect": [
+      "ASP_B",
+      "ASP_E"
+    ],
+    "opinion": [
+      "OPI_B",
+      "OPI_E"
+    ]
+  },
+  "multi_label_policy": "most_frequent_train",
+  "input_prefix": "[ASP-NULL] [OPI-NULL] ",
+  "protocol": {
+    "train_split_for_weight_updates": "train",
+    "checkpoint_selection_split": "dev",
+    "checkpoint_selection_metric": "dev_acos_gold_f1",
+    "threshold_selection_split": "dev",
+    "threshold_selection_metric": "ACOS F1 tutti i candidati",
+    "test_used_for_training": false,
+    "test_used_for_checkpoint_selection": false,
+    "test_used_for_threshold_selection": false,
+    "test_evaluated_once": true
+  },
+  "data_stats": {
+    "train": {
+      "rows": 9247,
+      "valid_pairs": 4138,
+      "negative_pairs": 5109
+    },
+    "dev": {
+      "rows": 990,
+      "valid_pairs": 438,
+      "negative_pairs": 552,
+      "gold_quads_unique": 439,
+      "gold_quads_covered_by_candidates": 439,
+      "gold_quads_category_unseen_in_train": 4
+    },
+    "test": {
+      "rows": 2509,
+      "valid_pairs": 1150,
+      "negative_pairs": 1359,
+      "gold_quads_unique": 1156,
+      "gold_quads_covered_by_candidates": 1156,
+      "gold_quads_category_unseen_in_train": 4
+    }
+  },
+  "effective_config": {
+    "bs": 4,
+    "acc": 4,
+    "gc": false,
+    "max_len": 256
+  },
+  "oom_report": {
+    "ran": false
+  },
+  "best_checkpoint": "/workspace/pipeline_gliner25/results_step2/laptop/seed_42_hier_splittasks/training/best",
+  "best_checkpoint_info": {
+    "checkpoint_path": "/workspace/pipeline_gliner25/results_step2/laptop/seed_42_hier_splittasks/training/best",
+    "metric_for_best": "dev_acos_gold_f1",
+    "greater_is_better": true,
+    "best_metric_value": 0.636259977194983,
+    "total_epochs_run": 12,
+    "total_steps": 10044,
+    "total_time_seconds": 7423.600681304932,
+    "dev_acos_gold_f1_by_epoch": [
+      [
+        1,
+        0.5541619156214367
+      ],
+      [
+        2,
+        0.5769669327251996
+      ],
+      [
+        3,
+        0.5997719498289623
+      ],
+      [
+        4,
+        0.5952109464082097
+      ],
+      [
+        5,
+        0.6225769669327252
+      ],
+      [
+        6,
+        0.6248574686431014
+      ],
+      [
+        7,
+        0.6225769669327252
+      ],
+      [
+        8,
+        0.636259977194983
+      ],
+      [
+        9,
+        0.6202964652223489
+      ],
+      [
+        10,
+        0.6202964652223489
+      ],
+      [
+        11,
+        0.636259977194983
+      ],
+      [
+        12,
+        0.6248574686431014
+      ]
+    ],
+    "per_task_by_epoch": {
+      "dev_linked_f1": [
+        [
+          1,
+          0.6027820710973724
+        ],
+        [
+          2,
+          0.8380952380952381
+        ],
+        [
+          3,
+          0.8748538011695907
+        ],
+        [
+          4,
+          0.9148694665153235
+        ],
+        [
+          5,
+          0.9100998890122086
+        ],
+        [
+          6,
+          0.9042316258351893
+        ],
+        [
+          7,
+          0.9035294117647059
+        ],
+        [
+          8,
+          0.9177288528389339
+        ],
+        [
+          9,
+          0.9069493521790342
+        ],
+        [
+          10,
+          0.9122807017543859
+        ],
+        [
+          11,
+          0.8997668997668998
+        ],
+        [
+          12,
+          0.9050925925925926
+        ]
+      ],
+      "dev_category_acc": [
+        [
+          1,
+          0.591324200913242
+        ],
+        [
+          2,
+          0.6118721461187214
+        ],
+        [
+          3,
+          0.632420091324201
+        ],
+        [
+          4,
+          0.6278538812785388
+        ],
+        [
+          5,
+          0.6598173515981736
+        ],
+        [
+          6,
+          0.6621004566210046
+        ],
+        [
+          7,
+          0.6643835616438356
+        ],
+        [
+          8,
+          0.6689497716894978
+        ],
+        [
+          9,
+          0.6598173515981736
+        ],
+        [
+          10,
+          0.6529680365296804
+        ],
+        [
+          11,
+          0.6689497716894978
+        ],
+        [
+          12,
+          0.6621004566210046
+        ]
+      ],
+      "dev_entity_acc": [
+        [
+          1,
+          0.867579908675799
+        ],
+        [
+          2,
+          0.8744292237442922
+        ],
+        [
+          3,
+          0.8767123287671232
+        ],
+        [
+          4,
+          0.8744292237442922
+        ],
+        [
+          5,
+          0.8812785388127854
+        ],
+        [
+          6,
+          0.8949771689497716
+        ],
+        [
+          7,
+          0.8949771689497716
+        ],
+        [
+          8,
+          0.906392694063927
+        ],
+        [
+          9,
+          0.8949771689497716
+        ],
+        [
+          10,
+          0.8789954337899544
+        ],
+        [
+          11,
+          0.8949771689497716
+        ],
+        [
+          12,
+          0.8904109589041096
+        ]
+      ],
+      "dev_attribute_acc": [
+        [
+          1,
+          0.6735159817351598
+        ],
+        [
+          2,
+          0.7031963470319634
+        ],
+        [
+          3,
+          0.7009132420091324
+        ],
+        [
+          4,
+          0.7077625570776256
+        ],
+        [
+          5,
+          0.728310502283105
+        ],
+        [
+          6,
+          0.7214611872146118
+        ],
+        [
+          7,
+          0.726027397260274
+        ],
+        [
+          8,
+          0.723744292237443
+        ],
+        [
+          9,
+          0.7214611872146118
+        ],
+        [
+          10,
+          0.723744292237443
+        ],
+        [
+          11,
+          0.730593607305936
+        ],
+        [
+          12,
+          0.723744292237443
+        ]
+      ],
+      "dev_sentiment_acc": [
+        [
+          1,
+          0.9178082191780822
+        ],
+        [
+          2,
+          0.9292237442922374
+        ],
+        [
+          3,
+          0.9360730593607306
+        ],
+        [
+          4,
+          0.9315068493150684
+        ],
+        [
+          5,
+          0.9292237442922374
+        ],
+        [
+          6,
+          0.9315068493150684
+        ],
+        [
+          7,
+          0.9292237442922374
+        ],
+        [
+          8,
+          0.9315068493150684
+        ],
+        [
+          9,
+          0.9269406392694064
+        ],
+        [
+          10,
+          0.9292237442922374
+        ],
+        [
+          11,
+          0.9337899543378996
+        ],
+        [
+          12,
+          0.9292237442922374
+        ]
+      ],
+      "dev_acos_all_f1": [
+        [
+          1,
+          0.3518518518518519
+        ],
+        [
+          2,
+          0.4946492271105826
+        ],
+        [
+          3,
+          0.5490654205607477
+        ],
+        [
+          4,
+          0.5623582766439909
+        ],
+        [
+          5,
+          0.5875831485587583
+        ],
+        [
+          6,
+          0.5917686318131256
+        ],
+        [
+          7,
+          0.5992949471210341
+        ],
+        [
+          8,
+          0.6180555555555556
+        ],
+        [
+          9,
+          0.6
+        ],
+        [
+          10,
+          0.5911214953271028
+        ],
+        [
+          11,
+          0.6030267753201397
+        ],
+        [
+          12,
+          0.5942196531791908
+        ]
+      ],
+      "dev_acos_gold_f1_unconstrained": [
+        [
+          1,
+          0.5496009122006842
+        ],
+        [
+          2,
+          0.5792474344355759
+        ],
+        [
+          3,
+          0.5997719498289623
+        ],
+        [
+          4,
+          0.597491448118586
+        ],
+        [
+          5,
+          0.6248574686431014
+        ],
+        [
+          6,
+          0.6271379703534777
+        ],
+        [
+          7,
+          0.6248574686431014
+        ],
+        [
+          8,
+          0.6385404789053591
+        ],
+        [
+          9,
+          0.6225769669327252
+        ],
+        [
+          10,
+          0.6225769669327252
+        ],
+        [
+          11,
+          0.6385404789053591
+        ],
+        [
+          12,
+          0.6271379703534777
+        ]
+      ],
+      "dev_unconstrained_invalid_rate": [
+        [
+          1,
+          0.00684931506849315
+        ],
+        [
+          2,
+          0.00228310502283105
+        ],
+        [
+          3,
+          0.00684931506849315
+        ],
+        [
+          4,
+          0.00228310502283105
+        ],
+        [
+          5,
+          0.0045662100456621
+        ],
+        [
+          6,
+          0.00228310502283105
+        ],
+        [
+          7,
+          0.00228310502283105
+        ],
+        [
+          8,
+          0.00228310502283105
+        ],
+        [
+          9,
+          0.00228310502283105
+        ],
+        [
+          10,
+          0.00228310502283105
+        ],
+        [
+          11,
+          0.00228310502283105
+        ],
+        [
+          12,
+          0.00228310502283105
+        ]
+      ],
+      "eval_loss": [
+        [
+          1,
+          13.04299452584549
+        ],
+        [
+          2,
+          9.88925754574424
+        ],
+        [
+          3,
+          8.81534228278272
+        ],
+        [
+          4,
+          8.772592999498938
+        ],
+        [
+          5,
+          10.386456377325612
+        ],
+        [
+          6,
+          10.044285211982674
+        ],
+        [
+          7,
+          9.667965665709373
+        ],
+        [
+          8,
+          10.25956481992782
+        ],
+        [
+          9,
+          12.115657729455712
+        ],
+        [
+          10,
+          13.167804789687793
+        ],
+        [
+          11,
+          16.39872840019047
+        ],
+        [
+          12,
+          15.969101300762249
+        ]
+      ]
+    },
+    "best_epoch": 8,
+    "best_value_in_history": 0.636259977194983
+  },
+  "dev_selection": {
+    "selection_split": "dev",
+    "selection_metric": "ACOS F1 su tutti i candidati (filtro linked)",
+    "tie_break_1": "closest_to_0.5",
+    "tie_break_2": "higher_threshold",
+    "selected_threshold": 0.5,
+    "selected_row": {
+      "threshold": 0.5,
+      "linked_precision": 0.9317647058823529,
+      "linked_recall": 0.9041095890410958,
+      "linked_f1": 0.9177288528389339,
+      "acos_all_precision": 0.6282352941176471,
+      "acos_all_recall": 0.6082004555808656,
+      "acos_all_f1": 0.6180555555555556,
+      "n_pred": 425,
+      "n_gold": 439
+    },
+    "test_used_for_selection": false,
+    "checkpoint_selection_metric": "dev_acos_gold_f1"
+  },
+  "dev_metrics": {
+    "threshold": 0.5,
+    "linked": {
+      "precision": 0.9317647058823529,
+      "recall": 0.9041095890410958,
+      "f1": 0.9177288528389339,
+      "tp": 396,
+      "n_pred": 425,
+      "n_gold": 438
+    },
+    "category_acc": 0.6689497716894978,
+    "category_acc_any": 0.6689497716894978,
+    "entity_acc": 0.906392694063927,
+    "attribute_acc": 0.723744292237443,
+    "sentiment_acc": 0.9315068493150684,
+    "sentiment_acc_any": 0.9315068493150684,
+    "category_acc_unconstrained": 0.6712328767123288,
+    "unconstrained_invalid_rate": 0.00228310502283105,
+    "acos_gold": {
+      "precision": 0.636986301369863,
+      "recall": 0.6355353075170843,
+      "f1": 0.636259977194983,
+      "tp": 279,
+      "n_pred": 438,
+      "n_gold": 439
+    },
+    "acos_gold_unconstrained": {
+      "precision": 0.639269406392694,
+      "recall": 0.6378132118451025,
+      "f1": 0.6385404789053591,
+      "tp": 280,
+      "n_pred": 438,
+      "n_gold": 439
+    },
+    "acos_all": {
+      "precision": 0.6282352941176471,
+      "recall": 0.6082004555808656,
+      "f1": 0.6180555555555556,
+      "tp": 267,
+      "n_pred": 425,
+      "n_gold": 439
+    }
+  },
+  "dev_mean_p_yes": {
+    "valid": 0.9007971895067659,
+    "negative": 0.0540872643823209
+  },
+  "split_stats": {
+    "train_examples": 13385,
+    "dev_examples": 1428,
+    "dir": "/workspace/pipeline_gliner25/data/laptop/step2_decide_hier/data_splittasks"
+  },
+  "run_tag": "hier_splittasks",
+  "test": {
+    "checkpoint": "/workspace/pipeline_gliner25/results_step2/laptop/seed_42_hier_splittasks/training/best",
+    "threshold": 0.5,
+    "threshold_source": "DEV ACOS F1 (tutti i candidati)",
+    "metrics": {
+      "threshold": 0.5,
+      "linked": {
+        "precision": 0.9191643960036331,
+        "recall": 0.88,
+        "f1": 0.8991559306974678,
+        "tp": 1012,
+        "n_pred": 1101,
+        "n_gold": 1150
+      },
+      "category_acc": 0.6304347826086957,
+      "category_acc_any": 0.6330434782608696,
+      "entity_acc": 0.8930434782608696,
+      "attribute_acc": 0.7,
+      "sentiment_acc": 0.9130434782608695,
+      "sentiment_acc_any": 0.9130434782608695,
+      "category_acc_unconstrained": 0.6295652173913043,
+      "unconstrained_invalid_rate": 0.0034782608695652175,
+      "acos_gold": {
+        "precision": 0.58,
+        "recall": 0.5769896193771626,
+        "f1": 0.5784908933217692,
+        "tp": 667,
+        "n_pred": 1150,
+        "n_gold": 1156
+      },
+      "acos_gold_unconstrained": {
+        "precision": 0.5791304347826087,
+        "recall": 0.5761245674740484,
+        "f1": 0.5776235906331311,
+        "tp": 666,
+        "n_pred": 1150,
+        "n_gold": 1156
+      },
+      "acos_all": {
+        "precision": 0.5495004541326067,
+        "recall": 0.523356401384083,
+        "f1": 0.5361098803721754,
+        "tp": 605,
+        "n_pred": 1101,
+        "n_gold": 1156
+      }
+    }
+  },
+  "crosscheck_evaluator": {
+    "dev/gold_pairs": {
+      "evaluator_ACOS": {
+        "precision": 0.636986301369863,
+        "recall": 0.6355353075170843,
+        "f1": 0.636259977194983,
+        "tp": 279,
+        "n_pred": 438,
+        "n_gold": 439
+      },
+      "own_ACOS": {
+        "precision": 0.636986301369863,
+        "recall": 0.6355353075170843,
+        "f1": 0.636259977194983,
+        "tp": 279,
+        "n_pred": 438,
+        "n_gold": 439
+      },
+      "abs_diff": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "evaluator_keys": [
+        "AO",
+        "ACO",
+        "ACOS"
+      ]
+    },
+    "dev/all_candidates": {
+      "evaluator_ACOS": {
+        "precision": 0.6282352941176471,
+        "recall": 0.6082004555808656,
+        "f1": 0.6180555555555556,
+        "tp": 267,
+        "n_pred": 425,
+        "n_gold": 439
+      },
+      "own_ACOS": {
+        "precision": 0.6282352941176471,
+        "recall": 0.6082004555808656,
+        "f1": 0.6180555555555556,
+        "tp": 267,
+        "n_pred": 425,
+        "n_gold": 439
+      },
+      "abs_diff": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "evaluator_keys": [
+        "AO",
+        "ACO",
+        "ACOS"
+      ]
+    },
+    "test/gold_pairs": {
+      "evaluator_ACOS": {
+        "precision": 0.58,
+        "recall": 0.5769896193771626,
+        "f1": 0.5784908933217692,
+        "tp": 667,
+        "n_pred": 1150,
+        "n_gold": 1156
+      },
+      "own_ACOS": {
+        "precision": 0.58,
+        "recall": 0.5769896193771626,
+        "f1": 0.5784908933217692,
+        "tp": 667,
+        "n_pred": 1150,
+        "n_gold": 1156
+      },
+      "abs_diff": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "evaluator_keys": [
+        "AO",
+        "ACO",
+        "ACOS"
+      ]
+    },
+    "test/all_candidates": {
+      "evaluator_ACOS": {
+        "precision": 0.5495004541326067,
+        "recall": 0.523356401384083,
+        "f1": 0.5361098803721754,
+        "tp": 605,
+        "n_pred": 1101,
+        "n_gold": 1156
+      },
+      "own_ACOS": {
+        "precision": 0.5495004541326067,
+        "recall": 0.523356401384083,
+        "f1": 0.5361098803721754,
+        "tp": 605,
+        "n_pred": 1101,
+        "n_gold": 1156
+      },
+      "abs_diff": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "evaluator_keys": [
+        "AO",
+        "ACO",
+        "ACOS"
+      ]
+    }
+  },
+  "wandb_run_id": "e5it4gr3"
+}

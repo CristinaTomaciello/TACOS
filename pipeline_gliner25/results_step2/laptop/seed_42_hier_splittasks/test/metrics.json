@@ -1,0 +1,48 @@
+{
+  "checkpoint": "/workspace/pipeline_gliner25/results_step2/laptop/seed_42_hier_splittasks/training/best",
+  "threshold": 0.5,
+  "threshold_source": "DEV ACOS F1 (tutti i candidati)",
+  "metrics": {
+    "threshold": 0.5,
+    "linked": {
+      "precision": 0.9191643960036331,
+      "recall": 0.88,
+      "f1": 0.8991559306974678,
+      "tp": 1012,
+      "n_pred": 1101,
+      "n_gold": 1150
+    },
+    "category_acc": 0.6304347826086957,
+    "category_acc_any": 0.6330434782608696,
+    "entity_acc": 0.8930434782608696,
+    "attribute_acc": 0.7,
+    "sentiment_acc": 0.9130434782608695,
+    "sentiment_acc_any": 0.9130434782608695,
+    "category_acc_unconstrained": 0.6295652173913043,
+    "unconstrained_invalid_rate": 0.0034782608695652175,
+    "acos_gold": {
+      "precision": 0.58,
+      "recall": 0.5769896193771626,
+      "f1": 0.5784908933217692,
+      "tp": 667,
+      "n_pred": 1150,
+      "n_gold": 1156
+    },
+    "acos_gold_unconstrained": {
+      "precision": 0.5791304347826087,
+      "recall": 0.5761245674740484,
+      "f1": 0.5776235906331311,
+      "tp": 666,
+      "n_pred": 1150,
+      "n_gold": 1156
+    },
+    "acos_all": {
+      "precision": 0.5495004541326067,
+      "recall": 0.523356401384083,
+      "f1": 0.5361098803721754,
+      "tp": 605,
+      "n_pred": 1101,
+      "n_gold": 1156
+    }
+  }
+}

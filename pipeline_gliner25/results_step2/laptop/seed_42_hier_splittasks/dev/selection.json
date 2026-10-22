@@ -1,0 +1,20 @@
+{
+  "selection_split": "dev",
+  "selection_metric": "ACOS F1 su tutti i candidati (filtro linked)",
+  "tie_break_1": "closest_to_0.5",
+  "tie_break_2": "higher_threshold",
+  "selected_threshold": 0.5,
+  "selected_row": {
+    "threshold": 0.5,
+    "linked_precision": 0.9317647058823529,
+    "linked_recall": 0.9041095890410958,
+    "linked_f1": 0.9177288528389339,
+    "acos_all_precision": 0.6282352941176471,
+    "acos_all_recall": 0.6082004555808656,
+    "acos_all_f1": 0.6180555555555556,
+    "n_pred": 425,
+    "n_gold": 439
+  },
+  "test_used_for_selection": false,
+  "checkpoint_selection_metric": "dev_acos_gold_f1"
+}
