@@ -1,0 +1,89 @@
+{
+  "variant": "hier_desc",
+  "created": "2026-10-27T19:07:14",
+  "source_dir": "/content/drive/MyDrive/tesi_colab/pipeline_gliner25/data/laptop/step2_decide_hier",
+  "output_dir": "/content/drive/MyDrive/tesi_colab/pipeline_gliner25/data/laptop/step2_decide_hier_desc",
+  "described_tasks": [
+    "attribute"
+  ],
+  "descriptions": {
+    "attribute": {
+      "GENERAL": "opinion about the entity as a whole, not focused on any specific attribute",
+      "PRICE": "opinion about the price (cheap or expensive) of the entity or of the services provided by the manufacturer",
+      "QUALITY": "build and materials quality, durability, broken components, noise, overheating, general feel, security, screen picture quality (colors, resolution, clarity), quality of service or shipping",
+      "OPERATION_PERFORMANCE": "operation, speed, power, stability and responsiveness, freezing or crashing, battery life",
+      "USABILITY": "ease or convenience of use, learning, installing, handling, operating or setting up; upgradeability, compatibility, ergonomics",
+      "DESIGN_FEATURES": "design and appearance (shape, color, look), size, weight, ergonomics, placement of components, software design, extra or missing features or components, warranty duration and terms",
+      "PORTABILITY": "ease of carrying the laptop or of using it in a limited space",
+      "CONNECTIVITY": "ability or ease of connecting via ports, HDMI, USB, Bluetooth or to peripherals; wireless and internet connection",
+      "MISCELLANEOUS": "attributes not covered by the other labels, e.g. suitability for specific uses or recommendations for specific purposes"
+    }
+  },
+  "descriptions_source": "SemEval ABSA laptops annotation guidelines (semeval2015_absa_laptops_annotationguidelines.pdf; same category scheme as SemEval-2016 Task 5 and ACOS-Laptop), summarised",
+  "unchanged": "esempi, ordine, gold, coppie, marcatori e prefisso identici alla sorgente",
+  "files": [
+    {
+      "file": "data_splittasks/dev.jsonl",
+      "azione": "training + descrizioni",
+      "righe": 1428,
+      "elementi_attribute": 438
+    },
+    {
+      "file": "data_splittasks/test.jsonl",
+      "azione": "training + descrizioni",
+      "righe": 3659,
+      "elementi_attribute": 1150
+    },
+    {
+      "file": "data_splittasks/train.jsonl",
+      "azione": "training + descrizioni",
+      "righe": 13385,
+      "elementi_attribute": 4138
+    },
+    {
+      "file": "dev.jsonl",
+      "azione": "training + descrizioni",
+      "righe": 990,
+      "elementi_attribute": 438
+    },
+    {
+      "file": "dev_pairs.jsonl",
+      "azione": "copiato identico",
+      "righe": 990
+    },
+    {
+      "file": "schema_step2.json",
+      "azione": "schema + label_descriptions"
+    },
+    {
+      "file": "step2_manifest.json",
+      "azione": "manifest + info variante"
+    },
+    {
+      "file": "test.jsonl",
+      "azione": "training + descrizioni",
+      "righe": 2509,
+      "elementi_attribute": 1150
+    },
+    {
+      "file": "test_pairs.jsonl",
+      "azione": "copiato identico",
+      "righe": 2509
+    },
+    {
+      "file": "train.jsonl",
+      "azione": "training + descrizioni",
+      "righe": 9247,
+      "elementi_attribute": 4138
+    },
+    {
+      "file": "train_pairs.jsonl",
+      "azione": "copiato identico",
+      "righe": 9247
+    },
+    {
+      "file": "unseen_in_train.csv",
+      "azione": "copiato identico"
+    }
+  ]
+}

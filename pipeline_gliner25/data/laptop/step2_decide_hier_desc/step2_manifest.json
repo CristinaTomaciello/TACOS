@@ -1,0 +1,172 @@
+{
+  "created_utc": "2026-10-22T10:17:37.467607+00:00",
+  "domain": "laptop",
+  "variant": "hier_desc",
+  "source_dir": "/content/drive/MyDrive/tesi_colab/pipeline_gliner25/data/laptop/step2_decide",
+  "source_files_sha256": {
+    "dev.jsonl": "5e4a9766330a86a2cdd8d008ae3b71493128980bab61741f1fb3fe093ae8843b",
+    "dev_pairs.jsonl": "28c933c48f685ec5dc754ad878302e30087145f5e2f36613740ae1c615d89c55",
+    "test.jsonl": "7691b49fb44413554324164d999ea2217cc236e942b3511275d72c9258374b5a",
+    "test_pairs.jsonl": "86c97f0d9f4ce99088ed3d86ef734a93d8ad1e1ccae475899c69ffae027b6dd1",
+    "train.jsonl": "9bdb22db65d96361f0c61ea1a4542211513323cb10267076cd044c89a463a6b6",
+    "train_pairs.jsonl": "f18880fa60a6182e0860cde279dcfa58406fdea86590c39d4da001bc01fa92a4"
+  },
+  "n_entities": 23,
+  "n_attributes": 9,
+  "n_categories": 121,
+  "n_allowed_combinations": 114,
+  "unseen_in_train": {
+    "dev": {
+      "n_quadruples": 439,
+      "n_valid_pairs": 438,
+      "quadruples_category_unseen": 4,
+      "quadruples_category_unseen_pct": 0.9111617312072893,
+      "quadruples_entity_unseen": 0,
+      "quadruples_entity_unseen_pct": 0.0,
+      "quadruples_attribute_unseen": 0,
+      "quadruples_attribute_unseen_pct": 0.0,
+      "quadruples_new_combination_of_seen_parts": 4,
+      "quadruples_new_combination_of_seen_parts_pct": 0.9111617312072893,
+      "pairs_category_unseen": 4,
+      "pairs_category_unseen_pct": 0.91324200913242,
+      "pairs_entity_unseen": 0,
+      "pairs_entity_unseen_pct": 0.0,
+      "pairs_attribute_unseen": 0,
+      "pairs_attribute_unseen_pct": 0.0,
+      "pairs_new_combination_of_seen_parts": 4,
+      "pairs_new_combination_of_seen_parts_pct": 0.91324200913242,
+      "unseen_categories": {
+        "MOUSE#DESIGN_FEATURES": 2,
+        "OS#PRICE": 1,
+        "HARD_DISC#MISCELLANEOUS": 1
+      },
+      "n_distinct_categories": 71,
+      "n_distinct_unseen_categories": 3
+    },
+    "test": {
+      "n_quadruples": 1156,
+      "n_valid_pairs": 1150,
+      "quadruples_category_unseen": 4,
+      "quadruples_category_unseen_pct": 0.3460207612456747,
+      "quadruples_entity_unseen": 0,
+      "quadruples_entity_unseen_pct": 0.0,
+      "quadruples_attribute_unseen": 0,
+      "quadruples_attribute_unseen_pct": 0.0,
+      "quadruples_new_combination_of_seen_parts": 4,
+      "quadruples_new_combination_of_seen_parts_pct": 0.3460207612456747,
+      "pairs_category_unseen": 4,
+      "pairs_category_unseen_pct": 0.34782608695652173,
+      "pairs_entity_unseen": 0,
+      "pairs_entity_unseen_pct": 0.0,
+      "pairs_attribute_unseen": 0,
+      "pairs_attribute_unseen_pct": 0.0,
+      "pairs_new_combination_of_seen_parts": 4,
+      "pairs_new_combination_of_seen_parts_pct": 0.34782608695652173,
+      "unseen_categories": {
+        "MOTHERBOARD#GENERAL": 1,
+        "KEYBOARD#MISCELLANEOUS": 1,
+        "MOUSE#USABILITY": 1,
+        "Out_Of_Scope#DESIGN_FEATURES": 1
+      },
+      "n_distinct_categories": 81,
+      "n_distinct_unseen_categories": 4
+    }
+  },
+  "label_stats": {
+    "flat": {
+      "n_labels": 124,
+      "chars": 2494,
+      "words_estimate": 374
+    },
+    "hierarchical": {
+      "n_labels": 35,
+      "chars": 314,
+      "words_estimate": 37
+    },
+    "reduction_factor_chars": 7.942675159235669
+  },
+  "splits": {
+    "train": {
+      "n_rows": 9247,
+      "n_valid_pairs": 4138,
+      "n_split_examples": 13385,
+      "n_split_linked_only": 9247,
+      "n_split_entity_attribute_sentiment": 4138
+    },
+    "dev": {
+      "n_rows": 990,
+      "n_valid_pairs": 438,
+      "n_split_examples": 1428,
+      "n_split_linked_only": 990,
+      "n_split_entity_attribute_sentiment": 438
+    },
+    "test": {
+      "n_rows": 2509,
+      "n_valid_pairs": 1150,
+      "n_split_examples": 3659,
+      "n_split_linked_only": 2509,
+      "n_split_entity_attribute_sentiment": 1150
+    }
+  },
+  "post_checks": {
+    "train": {
+      "n_rows": 9247,
+      "n_split_examples": 13385,
+      "n_problems": 0,
+      "first_problems": [],
+      "gliner2_validator_rows": {
+        "status": "skipped",
+        "reason": "ModuleNotFoundError(\"No module named 'gliner2'\")"
+      },
+      "gliner2_validator_splittasks": {
+        "status": "skipped",
+        "reason": "ModuleNotFoundError(\"No module named 'gliner2'\")"
+      }
+    },
+    "dev": {
+      "n_rows": 990,
+      "n_split_examples": 1428,
+      "n_problems": 0,
+      "first_problems": [],
+      "gliner2_validator_rows": {
+        "status": "skipped",
+        "reason": "ModuleNotFoundError(\"No module named 'gliner2'\")"
+      },
+      "gliner2_validator_splittasks": {
+        "status": "skipped",
+        "reason": "ModuleNotFoundError(\"No module named 'gliner2'\")"
+      }
+    },
+    "test": {
+      "n_rows": 2509,
+      "n_split_examples": 3659,
+      "n_problems": 0,
+      "first_problems": [],
+      "gliner2_validator_rows": {
+        "status": "skipped",
+        "reason": "ModuleNotFoundError(\"No module named 'gliner2'\")"
+      },
+      "gliner2_validator_splittasks": {
+        "status": "skipped",
+        "reason": "ModuleNotFoundError(\"No module named 'gliner2'\")"
+      }
+    }
+  },
+  "files_sha256": {
+    "dev.jsonl": "a210cd1e18b9e70fcf10155c209c811093989feb7079c0bda59edc4744d135ba",
+    "dev_pairs.jsonl": "be34083ca495530be61152fe70b49644cbd45d5c87252f5d644381032b920af9",
+    "test.jsonl": "45b6280a053233a342f0a61de5a6e78905d1c485b693f7d801e207a22106428d",
+    "test_pairs.jsonl": "fefdd8056e9ce069415dd49ab75e27ea8f0986f0ce49306e1ba755d792a41e8f",
+    "train.jsonl": "d581fbbcfcf0962e0d72f135fa6e9992fc35d66008e09c4ec71b4191a603796b",
+    "train_pairs.jsonl": "02094951a9daa43a08784d41f0462800acc28ecc27384895d717905bf4ab5eff"
+  },
+  "files_sha256_split_tasks": {
+    "dev.jsonl": "31bff5b310a9a84af9a5294f8e76100755eeb28fe668262835c044cf8de634fd",
+    "test.jsonl": "94311f344ccc96e179979cf7674f3c9f59485d548f0c4f295bb2b11dcf680661",
+    "train.jsonl": "3fe09c868c44ebca59c5896e6037fce1017bab1fd22b568d546fe7fd01a62e42"
+  },
+  "derived_from": "/content/drive/MyDrive/tesi_colab/pipeline_gliner25/data/laptop/step2_decide_hier",
+  "label_descriptions_tasks": [
+    "attribute"
+  ]
+}
