@@ -1,0 +1,877 @@
+modello,sent_id,aspect,opinion,cat,ent,att,sent,pred
+hier,259,,solid,False,True,False,True,LAPTOP#DESIGN_FEATURES
+hier,116,chromebook,loved,True,True,True,True,LAPTOP#GENERAL
+hier,242,laptop,convenient,False,True,False,True,LAPTOP#PORTABILITY
+hier,42,computer,happy,False,True,False,True,LAPTOP#GENERAL
+hier,304,chromebook,perfectly,True,True,True,True,LAPTOP#OPERATION_PERFORMANCE
+hier,258,screen,adequate,True,True,True,False,DISPLAY#GENERAL
+hier,155,,excellent,False,True,False,True,SHIPPING#QUALITY
+hier,217,,,True,True,True,True,LAPTOP#OPERATION_PERFORMANCE
+hier,282,computer,,True,True,True,True,LAPTOP#GENERAL
+hier,54,budget laptop,,False,True,False,True,LAPTOP#PRICE
+hier,28,fan,concerns,True,True,True,True,FANS&COOLING#OPERATION_PERFORMANCE
+hier,105,,perfect,True,True,True,True,LAPTOP#GENERAL
+hier,22,external speakers,decent,False,True,False,True,MULTIMEDIA_DEVICES#OPERATION_PERFORMANCE
+hier,96,mouse keypad,big,False,False,True,True,KEYBOARD#DESIGN_FEATURES
+hier,106,windows 10,,True,True,True,True,OS#GENERAL
+hier,101,look,love,True,True,True,True,LAPTOP#DESIGN_FEATURES
+hier,80,battery life,incredible,True,True,True,True,BATTERY#OPERATION_PERFORMANCE
+hier,244,materials,substantial,False,True,False,True,LAPTOP#DESIGN_FEATURES
+hier,45,laptop,,False,True,False,True,LAPTOP#DESIGN_FEATURES
+hier,301,battery life,outstanding,True,True,True,True,BATTERY#GENERAL
+hier,255,hdmi port,defective,False,True,False,True,PORTS#GENERAL
+hier,90,,love,True,True,True,True,LAPTOP#GENERAL
+hier,213,brand new laptop,headache,True,True,True,True,LAPTOP#GENERAL
+hier,23,screen,good,True,True,True,True,DISPLAY#GENERAL
+hier,38,,nice,True,True,True,True,LAPTOP#DESIGN_FEATURES
+hier,75,,loved,True,True,True,True,LAPTOP#GENERAL
+hier,17,,,True,True,True,True,LAPTOP#OPERATION_PERFORMANCE
+hier,1,device,,True,True,True,True,LAPTOP#GENERAL
+hier,50,screen,,True,True,True,False,DISPLAY#DESIGN_FEATURES
+hier,283,ram,good,True,True,True,True,MEMORY#OPERATION_PERFORMANCE
+hier,170,computer,unusable,False,True,False,True,LAPTOP#OPERATION_PERFORMANCE
+hier,276,intel i5,fancy,True,True,True,True,CPU#GENERAL
+hier,74,,great,True,True,True,True,LAPTOP#OPERATION_PERFORMANCE
+hier,93,drive,nice,True,True,True,True,HARD_DISC#GENERAL
+hier,6,screen,crazy,True,True,True,True,DISPLAY#OPERATION_PERFORMANCE
+hier,181,asus model,,False,True,False,True,LAPTOP#DESIGN_FEATURES
+hier,173,,nice,False,False,True,True,LAPTOP#GENERAL
+hier,132,radeon graphics card,good,True,True,True,True,GRAPHICS#GENERAL
+hier,248,,easy,False,True,False,True,LAPTOP#USABILITY
+hier,277,asus,,True,True,True,True,COMPANY#DESIGN_FEATURES
+hier,302,chromebook,best,True,True,True,True,LAPTOP#GENERAL
+hier,192,charge,,False,True,False,True,POWER_SUPPLY#OPERATION_PERFORMANCE
+hier,238,,light,True,True,True,True,LAPTOP#DESIGN_FEATURES
+hier,204,games / video apps,awfully,True,True,True,True,SOFTWARE#OPERATION_PERFORMANCE
+hier,81,linux,light,True,True,True,True,OS#DESIGN_FEATURES
+hier,203,mouse pad,terrible,True,True,True,True,KEYBOARD#GENERAL
+hier,210,wifi,,False,False,True,True,PORTS#OPERATION_PERFORMANCE
+hier,179,keyboard,,True,True,True,True,KEYBOARD#GENERAL
+hier,176,printer,,False,False,False,True,LAPTOP#GENERAL
+hier,115,,,True,True,True,True,LAPTOP#OPERATION_PERFORMANCE
+hier,98,battery,' t like,True,True,True,True,BATTERY#OPERATION_PERFORMANCE
+hier,166,screen,,True,True,True,False,DISPLAY#OPERATION_PERFORMANCE
+hier,180,screen,good,True,True,True,True,DISPLAY#GENERAL
+hier,219,laptop,* not * recommend,True,True,True,True,LAPTOP#GENERAL
+hier,232,,sturdy,False,True,False,True,LAPTOP#DESIGN_FEATURES
+hier,119,samsung product,poorly,True,True,True,True,LAPTOP#OPERATION_PERFORMANCE
+hier,46,laptop,happy,False,True,False,True,LAPTOP#OPERATION_PERFORMANCE
+hier,111,display ' s life,,False,True,False,True,DISPLAY#QUALITY
+hier,284,,big,True,True,True,True,LAPTOP#DESIGN_FEATURES
+hier,234,components,good,True,True,True,True,LAPTOP#GENERAL
+hier,63,chromebook,,False,True,False,True,LAPTOP#OPERATION_PERFORMANCE
+hier,202,product,decent,True,True,True,True,LAPTOP#GENERAL
+hier,144,display,great,True,True,True,True,DISPLAY#GENERAL
+hier,232,,attractive,True,True,True,True,LAPTOP#GENERAL
+hier,280,device,gorgeous,True,True,True,True,LAPTOP#DESIGN_FEATURES
+hier,312,speakers,,True,True,True,False,MULTIMEDIA_DEVICES#OPERATION_PERFORMANCE
+hier,124,machine,,True,True,True,False,LAPTOP#GENERAL
+hier,238,screen resolution,great,True,True,True,True,DISPLAY#GENERAL
+hier,36,,crazy,True,True,True,True,LAPTOP#OPERATION_PERFORMANCE
+hier,158,device,impressed,True,True,True,True,LAPTOP#GENERAL
+hier,243,internal hard drive,fast,True,True,True,True,HARD_DISC#OPERATION_PERFORMANCE
+hier,293,backlit keyboard,love,True,True,True,True,KEYBOARD#GENERAL
+hier,117,,limited,False,True,False,True,LAPTOP#PRICE
+hier,86,screen resolution,love,False,True,False,True,DISPLAY#GENERAL
+hier,55,,,True,True,True,True,LAPTOP#PRICE
+hier,157,model,portable,True,True,True,True,LAPTOP#PORTABILITY
+hier,102,microsoft program,,True,True,True,True,SOFTWARE#GENERAL
+hier,220,laptop,worst,True,True,True,True,LAPTOP#GENERAL
+hier,272,,,True,True,True,True,LAPTOP#OPERATION_PERFORMANCE
+hier,174,graphics card,weak,False,True,False,True,GRAPHICS#GENERAL
+hier,31,processor,,False,True,False,True,CPU#OPERATION_PERFORMANCE
+hier,171,design,timeless,True,True,True,True,LAPTOP#DESIGN_FEATURES
+hier,148,touchbar,gimmicky,True,True,True,False,KEYBOARD#GENERAL
+hier,156,laptop,,True,True,True,False,LAPTOP#DESIGN_FEATURES
+hier,229,keyboard,not that good,False,True,False,False,KEYBOARD#DESIGN_FEATURES
+hier,14,it,good,False,True,False,True,LAPTOP#OPERATION_PERFORMANCE
+hier,61,,well,False,True,False,True,LAPTOP#OPERATION_PERFORMANCE
+hier,249,screen,dull,False,True,False,True,DISPLAY#DESIGN_FEATURES
+hier,280,device,aesthetic,True,True,True,True,LAPTOP#DESIGN_FEATURES
+hier,71,computer,,True,True,True,True,LAPTOP#GENERAL
+hier,254,system,,True,True,True,True,OS#OPERATION_PERFORMANCE
+hier,289,,great,True,True,True,True,LAPTOP#DESIGN_FEATURES
+hier,316,design,light - weight,True,True,True,True,LAPTOP#DESIGN_FEATURES
+hier,257,laptop,fast,True,True,True,True,LAPTOP#OPERATION_PERFORMANCE
+hier,239,,fast,True,True,True,True,POWER_SUPPLY#OPERATION_PERFORMANCE
+hier,298,setup,easy,True,True,True,True,LAPTOP#USABILITY
+hier,316,design,like,True,True,True,True,LAPTOP#DESIGN_FEATURES
+hier,285,hardware,,True,True,True,True,HARDWARE#OPERATION_PERFORMANCE
+hier,11,apps,,False,True,False,True,SOFTWARE#OPERATION_PERFORMANCE
+hier,26,bezels,thin,True,True,True,True,LAPTOP#DESIGN_FEATURES
+hier,311,screen,love,True,True,True,True,DISPLAY#GENERAL
+hier,56,hd / ssd,love,False,False,False,True,HARD_DISC#USABILITY
+hier,133,ports,,True,True,True,True,PORTS#GENERAL
+hier,2,,,True,True,True,True,LAPTOP#GENERAL
+hier,22,external speakers,,False,True,False,True,MULTIMEDIA_DEVICES#OPERATION_PERFORMANCE
+hier,235,amazon seller,disadvantage,False,True,False,True,SHIPPING#GENERAL
+hier,281,device,fair,True,True,True,False,LAPTOP#PRICE
+hier,144,os,nice,True,True,True,True,OS#GENERAL
+hier,56,ram slots,easy,False,True,False,True,MEMORY#USABILITY
+hier,224,laptop,dead,True,True,True,True,LAPTOP#GENERAL
+hier,270,lid,nice,True,True,True,True,LAPTOP#DESIGN_FEATURES
+hier,29,machines,amazing,True,True,True,True,LAPTOP#GENERAL
+hier,214,build quality,good,True,True,True,True,LAPTOP#QUALITY
+hier,77,set up,easy,True,True,True,True,LAPTOP#USABILITY
+hier,169,,well,True,True,True,True,LAPTOP#OPERATION_PERFORMANCE
+hier,197,metal corner tip,,True,True,True,True,HARDWARE#QUALITY
+hier,130,macbook pro,pleased,True,True,True,True,LAPTOP#GENERAL
+hier,323,asus product,happy,True,True,True,True,LAPTOP#GENERAL
+hier,44,optical drive,,False,True,False,True,OPTICAL_DRIVES#OPERATION_PERFORMANCE
+hier,277,physical design,,True,True,True,True,LAPTOP#DESIGN_FEATURES
+hier,238,,well,True,True,True,True,LAPTOP#OPERATION_PERFORMANCE
+hier,92,,love,True,True,True,True,LAPTOP#GENERAL
+hier,162,printer,not bad,False,False,False,True,LAPTOP#USABILITY
+hier,300,laptop,premium,True,True,True,True,LAPTOP#DESIGN_FEATURES
+hier,41,acer,winner,True,True,True,True,LAPTOP#GENERAL
+hier,104,camera,,False,False,False,True,MULTIMEDIA_DEVICES#GENERAL
+hier,307,track pad,least favorite,False,False,True,True,KEYBOARD#GENERAL
+hier,84,,complaint,True,True,True,True,LAPTOP#OPERATION_PERFORMANCE
+hier,222,overall material the laptop,cheap,True,True,True,True,LAPTOP#DESIGN_FEATURES
+hier,233,laptop,good,True,True,True,True,LAPTOP#GENERAL
+hier,53,backlit keyboard,awesome,False,True,False,True,KEYBOARD#GENERAL
+hier,319,laptop,best,True,True,True,True,LAPTOP#GENERAL
+hier,310,mouse pad,responsive,True,True,True,True,KEYBOARD#OPERATION_PERFORMANCE
+hier,122,device,exaggerating,False,True,False,True,LAPTOP#OPERATION_PERFORMANCE
+hier,304,,lighter,True,True,True,True,LAPTOP#DESIGN_FEATURES
+hier,114,,skeptical,True,True,True,True,LAPTOP#GENERAL
+hier,251,laptop,,False,False,False,True,LAPTOP#GENERAL
+hier,320,chromebook,great,False,True,False,True,LAPTOP#DESIGN_FEATURES
+hier,206,battery,,True,True,True,True,BATTERY#OPERATION_PERFORMANCE
+hier,209,,well,True,True,True,True,LAPTOP#OPERATION_PERFORMANCE
+hier,25,screen,amazing,True,True,True,True,DISPLAY#GENERAL
+hier,112,android,,False,False,False,True,SOFTWARE#USABILITY
+hier,256,build,solid,True,True,True,True,LAPTOP#QUALITY
+hier,189,computer,,True,True,True,True,LAPTOP#GENERAL
+hier,10,,,False,False,True,True,LAPTOP#OPERATION_PERFORMANCE
+hier,190,speakers,,True,True,True,True,MULTIMEDIA_DEVICES#DESIGN_FEATURES
+hier,169,android apps,favorite,True,True,True,True,SOFTWARE#OPERATION_PERFORMANCE
+hier,37,computer,,True,True,True,True,LAPTOP#GENERAL
+hier,186,unit,,False,True,False,True,LAPTOP#GENERAL
+hier,173,osx,unique,True,True,True,True,OS#GENERAL
+hier,178,bluetooth,fussy,False,False,True,True,PORTS#OPERATION_PERFORMANCE
+hier,309,chromebook,love,True,True,True,True,LAPTOP#GENERAL
+hier,188,,like,False,False,False,True,LAPTOP#DESIGN_FEATURES
+hier,7,trackpad,,True,True,True,True,KEYBOARD#GENERAL
+hier,112,android,fun,False,False,False,True,SOFTWARE#USABILITY
+hier,314,product,happy,False,True,False,True,LAPTOP#PRICE
+hier,321,,perfectly,True,True,True,True,LAPTOP#OPERATION_PERFORMANCE
+hier,123,machines,cheap,True,True,True,True,LAPTOP#PRICE
+hier,145,,perfect,True,True,True,True,LAPTOP#GENERAL
+hier,318,,recommended,True,True,True,True,LAPTOP#GENERAL
+hier,296,,great,True,True,True,True,LAPTOP#OPERATION_PERFORMANCE
+hier,11,play store,,True,True,True,True,SOFTWARE#GENERAL
+hier,178,,,False,True,False,True,LAPTOP#OPERATION_PERFORMANCE
+hier,80,battery life,,False,False,True,True,BATTERY#OPERATION_PERFORMANCE
+hier,29,asus,loved,True,True,True,True,COMPANY#GENERAL
+hier,72,chromebook,inexpensive,True,True,True,True,LAPTOP#PRICE
+hier,104,keyboard,,True,True,True,True,KEYBOARD#DESIGN_FEATURES
+hier,135,screen,,False,True,False,False,DISPLAY#DESIGN_FEATURES
+hier,205,machine,fine,True,True,True,True,LAPTOP#DESIGN_FEATURES
+hier,91,computers specs,,True,True,True,True,LAPTOP#PRICE
+hier,7,keyboard keys,,True,True,True,True,KEYBOARD#GENERAL
+hier,291,chromebook,love,True,True,True,True,LAPTOP#GENERAL
+hier,136,macbook pro computers,expensive,True,True,True,True,LAPTOP#PRICE
+hier,242,laptop,light,True,True,True,True,LAPTOP#DESIGN_FEATURES
+hier,121,toshiba,better,True,True,True,True,LAPTOP#OPERATION_PERFORMANCE
+hier,167,,good,True,True,True,True,LAPTOP#GENERAL
+hier,250,chromebook,well,True,True,True,True,LAPTOP#OPERATION_PERFORMANCE
+hier,108,,,True,True,True,True,LAPTOP#GENERAL
+hier,253,acer chromebook,,False,True,False,True,LAPTOP#GENERAL
+hier,311,keyboard,love,True,True,True,True,KEYBOARD#GENERAL
+hier,67,,loves,True,True,True,True,LAPTOP#GENERAL
+hier,172,,,True,True,True,True,POWER_SUPPLY#OPERATION_PERFORMANCE
+hier,267,laptop,disappointed,True,True,True,True,LAPTOP#OPERATION_PERFORMANCE
+hier,18,screen,dim,False,True,False,True,DISPLAY#DESIGN_FEATURES
+hier,89,laptop,best,True,True,True,True,LAPTOP#PRICE
+hier,195,screen,,False,True,False,True,DISPLAY#OPERATION_PERFORMANCE
+hier,289,,sturdy,True,True,True,True,LAPTOP#DESIGN_FEATURES
+hier,33,,nice,False,True,False,True,LAPTOP#DESIGN_FEATURES
+hier,49,graphics card,dedicated,True,True,True,False,GRAPHICS#GENERAL
+hier,228,laptop,thin,True,True,True,True,LAPTOP#DESIGN_FEATURES
+hier,315,screen,nice,True,True,True,True,DISPLAY#GENERAL
+hier,306,construction,great,True,True,True,True,LAPTOP#DESIGN_FEATURES
+hier,138,retina display,love,True,True,True,True,DISPLAY#GENERAL
+hier,193,chromebook,,False,True,False,False,LAPTOP#OPERATION_PERFORMANCE
+hier,43,backlight kb,nice,True,True,True,True,KEYBOARD#OPERATION_PERFORMANCE
+hier,8,keyboard,stiff,False,True,False,True,KEYBOARD#OPERATION_PERFORMANCE
+hier,76,,,False,True,False,True,DISPLAY#DESIGN_FEATURES
+hier,48,8th generation i5 cpu,like,True,True,True,True,CPU#GENERAL
+hier,85,laptop,excellent,True,True,True,True,LAPTOP#GENERAL
+hier,66,,great,False,True,False,True,LAPTOP#OPERATION_PERFORMANCE
+hier,247,my laptop,love,True,True,True,True,LAPTOP#DESIGN_FEATURES
+hier,297,machine,worst,False,True,False,True,LAPTOP#GENERAL
+hier,40,ram,,True,True,True,True,MEMORY#GENERAL
+hier,110,,good,True,True,True,True,LAPTOP#PRICE
+hier,120,acer,thankfully,False,False,True,True,LAPTOP#GENERAL
+hier,276,hard drive,incompetent,False,True,False,True,HARD_DISC#GENERAL
+hier,284,,heavy,True,True,True,True,LAPTOP#DESIGN_FEATURES
+hier,171,screen,respectable,True,True,True,True,DISPLAY#GENERAL
+hier,20,machine,,True,True,True,True,LAPTOP#GENERAL
+hier,83,hdd,low,True,True,True,False,HARD_DISC#OPERATION_PERFORMANCE
+hier,109,,enjoying,True,True,True,True,LAPTOP#GENERAL
+hier,60,battery life,fast,True,True,True,True,BATTERY#OPERATION_PERFORMANCE
+hier,177,usb port,,True,True,True,True,PORTS#OPERATION_PERFORMANCE
+hier,69,,loves,True,True,True,True,LAPTOP#GENERAL
+hier,172,,disappointed,False,True,False,True,LAPTOP#OPERATION_PERFORMANCE
+hier,214,laptop,great,True,True,True,True,LAPTOP#GENERAL
+hier,21,laptop,good,True,True,True,True,LAPTOP#PRICE
+hier,85,laptop,good,True,True,True,True,LAPTOP#OPERATION_PERFORMANCE
+hier,107,navigates,well,False,False,False,True,LAPTOP#OPERATION_PERFORMANCE
+hier,62,spacebar,finicky,False,True,False,True,KEYBOARD#OPERATION_PERFORMANCE
+hier,59,boots,,True,True,True,True,LAPTOP#OPERATION_PERFORMANCE
+hier,241,8th gen i5 cpu,amazing,True,True,True,True,CPU#GENERAL
+hier,89,laptop,thin,True,True,True,True,LAPTOP#DESIGN_FEATURES
+hier,8,keyboard,unresponsive,False,True,False,True,KEYBOARD#OPERATION_PERFORMANCE
+hier,226,laptop,crashed,True,True,True,True,LAPTOP#OPERATION_PERFORMANCE
+hier,237,laptop,loving,True,True,True,True,LAPTOP#GENERAL
+hier,79,laptop,love,True,True,True,True,LAPTOP#GENERAL
+hier,128,,pleasantly,True,True,True,True,LAPTOP#GENERAL
+hier,143,laptop,love,True,True,True,True,LAPTOP#GENERAL
+hier,211,factory default driver,unstable,True,True,True,True,SOFTWARE#OPERATION_PERFORMANCE
+hier,60,battery life,excellent,True,True,True,True,BATTERY#OPERATION_PERFORMANCE
+hier,153,charging connector,,False,False,False,True,PORTS#OPERATION_PERFORMANCE
+hier,270,lid,sleek,True,True,True,True,LAPTOP#DESIGN_FEATURES
+hier,24,keyboard,good,True,True,True,True,KEYBOARD#PORTABILITY
+hier,252,,,True,True,True,True,LAPTOP#OPERATION_PERFORMANCE
+hier,260,product,reasonable,True,True,True,True,LAPTOP#PRICE
+hier,281,device,great,True,True,True,True,LAPTOP#GENERAL
+hier,103,home pc laptop,well,True,True,True,True,LAPTOP#OPERATION_PERFORMANCE
+hier,278,task tray area,,False,False,True,True,KEYBOARD#DESIGN_FEATURES
+hier,149,computer,great,True,True,True,True,LAPTOP#GENERAL
+hier,245,this,nice,False,False,True,True,KEYBOARD#GENERAL
+hier,279,chromeos,convenient,True,True,True,True,OS#DESIGN_FEATURES
+hier,160,,responsive,False,False,True,True,LAPTOP#OPERATION_PERFORMANCE
+hier,51,,,False,True,False,True,LAPTOP#OPERATION_PERFORMANCE
+hier,39,,,False,False,True,True,LAPTOP#OPERATION_PERFORMANCE
+hier,43,keys,nice,False,True,False,True,KEYBOARD#GENERAL
+hier,276,ram,worth nothing,True,True,True,True,MEMORY#GENERAL
+hier,82,lenovo ideapad 320,,True,True,True,True,LAPTOP#GENERAL
+hier,184,headphone jack,,True,True,True,True,MULTIMEDIA_DEVICES#OPERATION_PERFORMANCE
+hier,99,,fine,True,True,True,True,LAPTOP#OPERATION_PERFORMANCE
+hier,126,chromebook,negligible,False,True,False,True,LAPTOP#GENERAL
+hier,33,,pros,False,True,False,True,LAPTOP#DESIGN_FEATURES
+hier,175,intel iris,sucks,False,False,False,True,DISPLAY#GENERAL
+hier,264,laptop,,True,True,True,False,LAPTOP#OPERATION_PERFORMANCE
+hier,94,keyboard,nice,True,True,True,True,KEYBOARD#GENERAL
+hier,209,software,easy,True,True,True,True,SOFTWARE#USABILITY
+hier,145,touchpad,,False,True,False,False,KEYBOARD#USABILITY
+hier,256,package,nice,False,False,False,True,SHIPPING#GENERAL
+hier,161,hard drive,drawback,True,True,True,True,HARD_DISC#DESIGN_FEATURES
+hier,287,,,True,True,True,True,LAPTOP#GENERAL
+hier,53,picture clarity,amazing,False,True,False,True,DISPLAY#OPERATION_PERFORMANCE
+hier,298,setup,fast,False,True,False,True,LAPTOP#OPERATION_PERFORMANCE
+hier,131,ports,new,False,True,False,True,PORTS#DESIGN_FEATURES
+hier,263,ram,,False,False,False,True,MEMORY#OPERATION_PERFORMANCE
+hier,35,asus support,disgusted,False,True,False,True,SUPPORT#GENERAL
+hier,30,asus,recommend,False,False,False,True,LAPTOP#PRICE
+hier,317,machine,lean,True,True,True,True,LAPTOP#DESIGN_FEATURES
+hier,47,laptop,best,True,True,True,True,LAPTOP#PRICE
+hier,208,,uncomfortable,False,True,False,True,LAPTOP#QUALITY
+hier,100,,good,True,True,True,True,LAPTOP#OPERATION_PERFORMANCE
+hier,216,contrast,better,True,True,True,True,DISPLAY#OPERATION_PERFORMANCE
+hier,121,screen,nicer,True,True,True,True,DISPLAY#GENERAL
+hier,88,,good,True,True,True,True,LAPTOP#QUALITY
+hier,70,laptop,functional,True,True,True,True,LAPTOP#OPERATION_PERFORMANCE
+hier,12,support,,True,True,True,True,SUPPORT#GENERAL
+hier,152,,good,True,True,True,True,LAPTOP#PRICE
+hier,311,trackpad,love,True,True,True,True,KEYBOARD#GENERAL
+hier,118,apps,awful,False,True,False,True,SOFTWARE#USABILITY
+hier,15,battery,,True,True,True,False,BATTERY#OPERATION_PERFORMANCE
+hier,207,,,True,True,True,True,LAPTOP#OPERATION_PERFORMANCE
+hier,139,laptop,happy,True,True,True,True,LAPTOP#GENERAL
+hier,310,,lightweight,True,True,True,True,LAPTOP#DESIGN_FEATURES
+hier,33,,lightweight,False,True,False,True,LAPTOP#DESIGN_FEATURES
+hier,127,power cord,annoying,True,True,True,True,POWER_SUPPLY#DESIGN_FEATURES
+hier,247,my laptop,light,True,True,True,True,LAPTOP#DESIGN_FEATURES
+hier,274,machine,unusable,True,True,True,True,LAPTOP#OPERATION_PERFORMANCE
+hier,223,computer,disapoint,True,True,True,True,LAPTOP#GENERAL
+hier,231,battery charger,lightweight,True,True,True,True,POWER_SUPPLY#DESIGN_FEATURES
+hier,155,,happily,True,True,True,True,LAPTOP#GENERAL
+hier,34,computer,loud,False,True,False,True,LAPTOP#OPERATION_PERFORMANCE
+hier,150,battery life,,False,True,False,True,BATTERY#GENERAL
+hier,271,one of the keys,flimsy,True,True,True,True,KEYBOARD#QUALITY
+hier,187,native chrome os media player,frustrated,True,True,True,True,SOFTWARE#OPERATION_PERFORMANCE
+hier,312,speakers,clear,True,True,True,True,MULTIMEDIA_DEVICES#OPERATION_PERFORMANCE
+hier,277,c302ca ' s internals,,True,True,True,True,LAPTOP#DESIGN_FEATURES
+hier,215,screen,beautiful,False,True,False,True,DISPLAY#DESIGN_FEATURES
+hier,121,build quality,less impressive,True,True,True,True,LAPTOP#QUALITY
+hier,104,number pad,,False,True,False,False,KEYBOARD#GENERAL
+hier,152,shipping,quick,True,True,True,True,SHIPPING#GENERAL
+hier,313,build quality,good,True,True,True,True,LAPTOP#QUALITY
+hier,146,retina screen,amazing,False,True,False,True,DISPLAY#GENERAL
+hier,286,chromebook,impressive,True,True,True,True,LAPTOP#GENERAL
+hier,179,,loved,True,True,True,True,LAPTOP#GENERAL
+hier,4,track pad,disappointment,False,False,True,True,KEYBOARD#GENERAL
+hier,151,mac,nice,True,True,True,True,LAPTOP#GENERAL
+hier,89,laptop,light,True,True,True,True,LAPTOP#DESIGN_FEATURES
+hier,230,battery life,,False,True,False,False,BATTERY#OPERATION_PERFORMANCE
+hier,144,build,neat,True,True,True,True,LAPTOP#DESIGN_FEATURES
+hier,173,,,False,True,False,True,LAPTOP#PRICE
+hier,51,laptop,fast,True,True,True,True,LAPTOP#OPERATION_PERFORMANCE
+hier,308,screen,nice,True,True,True,True,DISPLAY#GENERAL
+hier,78,chromebook,no defects,False,False,True,True,LAPTOP#QUALITY
+hier,269,keyboard,not good,True,True,True,True,KEYBOARD#GENERAL
+hier,182,customer service,great,True,True,True,True,SUPPORT#GENERAL
+hier,45,ports,excited,True,True,True,True,PORTS#GENERAL
+hier,212,mouse pad,touchy,False,False,True,False,KEYBOARD#OPERATION_PERFORMANCE
+hier,295,volume through bluetooth,tolerable,True,True,True,True,MULTIMEDIA_DEVICES#OPERATION_PERFORMANCE
+hier,154,mac,awesome,True,True,True,True,LAPTOP#GENERAL
+hier,35,asus support,disheartened,False,True,False,True,SUPPORT#GENERAL
+hier,0,unit,pretty,True,True,True,True,LAPTOP#DESIGN_FEATURES
+hier,218,pc,,True,True,True,True,LAPTOP#GENERAL
+hier,305,battery life,solid,False,True,False,True,BATTERY#QUALITY
+hier,196,device,well,False,True,False,True,LAPTOP#OPERATION_PERFORMANCE
+hier,322,chromebook,nice,True,True,True,True,LAPTOP#GENERAL
+hier,104,screen,great,True,True,True,True,DISPLAY#DESIGN_FEATURES
+hier,194,machine,decent,True,True,True,True,LAPTOP#GENERAL
+hier,21,battery,,True,True,True,True,BATTERY#OPERATION_PERFORMANCE
+hier,134,screen,,False,True,False,True,DISPLAY#DESIGN_FEATURES
+hier,106,laptop,happy,True,True,True,True,LAPTOP#GENERAL
+hier,97,laptop,,True,True,True,True,LAPTOP#GENERAL
+hier,125,processor,best,True,True,True,True,CPU#PRICE
+hier,78,chromebook,well,True,True,True,True,SHIPPING#QUALITY
+hier,303,,expensive,True,True,True,True,LAPTOP#PRICE
+hier,325,usb ports,cons,False,True,False,True,PORTS#GENERAL
+hier,57,acer,,False,False,True,False,COMPANY#GENERAL
+hier,210,wifi adapter,,False,False,True,True,PORTS#OPERATION_PERFORMANCE
+hier,65,google echo system,great,False,False,True,True,OS#GENERAL
+hier,129,,,False,True,False,True,OS#USABILITY
+hier,244,vivo,,False,True,False,True,LAPTOP#OPERATION_PERFORMANCE
+hier,208,,dangerous,True,True,True,True,LAPTOP#DESIGN_FEATURES
+hier,265,laptop,,True,True,True,True,LAPTOP#OPERATION_PERFORMANCE
+hier,238,,sleek,True,True,True,True,LAPTOP#DESIGN_FEATURES
+hier,216,monitor screen,ok,False,True,False,True,DISPLAY#GENERAL
+hier,285,quality,excellent,True,True,True,True,LAPTOP#QUALITY
+hier,165,r11,interesting,False,True,False,True,LAPTOP#GENERAL
+hier,13,,,True,True,True,True,LAPTOP#GENERAL
+hier,123,machines,,False,True,False,True,LAPTOP#GENERAL
+hier,201,keyboard,comfortable,False,True,False,True,KEYBOARD#OPERATION_PERFORMANCE
+hier,0,unit,stylish,True,True,True,True,LAPTOP#DESIGN_FEATURES
+hier,240,laptop,amazing,True,True,True,True,LAPTOP#GENERAL
+hier,246,,great,True,True,True,True,LAPTOP#OPERATION_PERFORMANCE
+hier,200,policy,,False,True,False,True,SUPPORT#GENERAL
+hier,228,laptop,small,True,True,True,True,LAPTOP#DESIGN_FEATURES
+hier,9,chromebook r 11,,False,True,False,False,LAPTOP#GENERAL
+hier,312,speakers,loud,True,True,True,True,MULTIMEDIA_DEVICES#OPERATION_PERFORMANCE
+hier,142,product,great,True,True,True,True,LAPTOP#GENERAL
+hier,81,os,light,True,True,True,True,OS#DESIGN_FEATURES
+hier,273,,,True,True,True,True,LAPTOP#GENERAL
+hier,324,tablet transition,loved,False,True,False,True,LAPTOP#GENERAL
+hier,236,screen,amazing,True,True,True,True,DISPLAY#DESIGN_FEATURES
+hier,147,hardware,well,True,True,True,True,HARDWARE#DESIGN_FEATURES
+hier,27,system,good,False,False,True,True,LAPTOP#PRICE
+hier,130,macbook pro,hesitant,False,True,False,False,LAPTOP#PRICE
+hier,96,mouse keypad,complaint,False,False,True,True,KEYBOARD#DESIGN_FEATURES
+hier,164,,slow,True,True,True,True,LAPTOP#OPERATION_PERFORMANCE
+hier,16,asus customer support,cumbersome,True,True,True,True,SUPPORT#GENERAL
+hier,316,spec,well,True,True,True,True,LAPTOP#DESIGN_FEATURES
+hier,221,laptop,,False,True,False,True,LAPTOP#GENERAL
+hier,32,,,False,True,False,True,LAPTOP#OPERATION_PERFORMANCE
+hier,183,touchscreen,decent,True,True,True,True,DISPLAY#GENERAL
+hier,183,factor,slim,True,True,True,True,LAPTOP#DESIGN_FEATURES
+hier,316,design,slim,True,True,True,True,LAPTOP#DESIGN_FEATURES
+hier,137,brand,,True,True,True,False,COMPANY#GENERAL
+hier,227,laptop,worst,True,True,True,True,LAPTOP#GENERAL
+hier,119,samsung product,expensive,True,True,True,True,LAPTOP#PRICE
+hier,203,build,decent,True,True,True,True,LAPTOP#DESIGN_FEATURES
+hier,288,screen,amazing,False,True,False,True,DISPLAY#USABILITY
+hier,275,item,,True,True,True,False,SHIPPING#GENERAL
+hier,68,chromebook,great,True,True,True,True,LAPTOP#GENERAL
+hier,191,,,False,False,False,True,LAPTOP#OPERATION_PERFORMANCE
+hier,168,google apps,,True,True,True,True,SOFTWARE#USABILITY
+hier,140,dent,disappointing,False,True,False,True,LAPTOP#QUALITY
+hier,68,chromebook,reasonable,True,True,True,True,LAPTOP#PRICE
+hier,310,set up,easy,False,True,False,True,LAPTOP#USABILITY
+hier,173,hardware,high,False,False,True,False,HARDWARE#PRICE
+hier,261,computer,annoying,True,True,True,True,LAPTOP#GENERAL
+hier,24,keyboard,decent,False,True,False,True,KEYBOARD#GENERAL
+hier,285,software,,False,True,False,True,SOFTWARE#QUALITY
+hier,268,laptop,,False,True,False,True,LAPTOP#DESIGN_FEATURES
+hier,290,c302,,False,False,False,False,LAPTOP#OPERATION_PERFORMANCE
+hier,3,version,least favorite,True,True,True,True,LAPTOP#GENERAL
+hier,163,mylaptop,great,False,True,False,True,LAPTOP#OPERATION_PERFORMANCE
+hier,64,,love,True,True,True,True,LAPTOP#GENERAL
+hier,199,computer,hard,True,True,True,True,LAPTOP#USABILITY
+hier,320,chromebook,better,True,True,True,True,LAPTOP#OPERATION_PERFORMANCE
+hier,58,bluetooth,,False,False,True,True,PORTS#CONNECTIVITY
+hier,95,kindles,loved,True,True,True,True,LAPTOP#GENERAL
+hier,292,sound,fine,False,True,False,True,MULTIMEDIA_DEVICES#GENERAL
+hier,104,screen,big,True,True,True,True,DISPLAY#DESIGN_FEATURES
+hier,27,ssd,recommend,True,True,True,True,HARD_DISC#PRICE
+hier,70,laptop,perfect,True,True,True,True,LAPTOP#OPERATION_PERFORMANCE
+hier,92,,good,True,True,True,True,LAPTOP#GENERAL
+hier,294,android app,warm,False,False,False,True,SOFTWARE#OPERATION_PERFORMANCE
+hier,231,battery charger,tiny,True,True,True,True,POWER_SUPPLY#DESIGN_FEATURES
+hier,116,chromebook,sad,True,True,True,True,LAPTOP#GENERAL
+hier,216,contrast,poor,True,True,True,True,DISPLAY#OPERATION_PERFORMANCE
+hier,266,wall power adapter charger,,True,True,True,True,POWER_SUPPLY#OPERATION_PERFORMANCE
+hier,52,hard drive size,small,False,True,False,False,HARD_DISC#DESIGN_FEATURES
+hier,211,factory default driver,difficult,False,True,False,True,SOFTWARE#USABILITY
+hier,233,5400 rpm hdd,,False,True,False,False,HARD_DISC#OPERATION_PERFORMANCE
+hier,113,google,,True,True,True,True,COMPANY#GENERAL
+hier,321,,tight,False,True,False,True,LAPTOP#DESIGN_FEATURES
+hier,87,product,good,True,True,True,True,LAPTOP#GENERAL
+hier,128,,good,True,True,True,True,LAPTOP#GENERAL
+hier,194,machine,,True,True,True,True,LAPTOP#OPERATION_PERFORMANCE
+hier,143,battery,,True,True,True,True,BATTERY#GENERAL
+hier,198,chromebook,disappointed,True,True,True,True,LAPTOP#GENERAL
+hier,191,warranty support,terrible,False,False,True,True,SUPPORT#GENERAL
+hier,315,,fast,True,True,True,True,LAPTOP#OPERATION_PERFORMANCE
+hier,262,manufacturer,not helpful,False,False,True,True,COMPANY#GENERAL
+hier,141,,perfectly,True,True,True,True,LAPTOP#OPERATION_PERFORMANCE
+hier,63,battery life,impressive,True,True,True,True,BATTERY#OPERATION_PERFORMANCE
+hier,304,construction,good,True,True,True,True,LAPTOP#DESIGN_FEATURES
+hier,73,set up,,False,True,False,False,LAPTOP#DESIGN_FEATURES
+hier,19,vivobook,dead,False,True,False,True,LAPTOP#GENERAL
+hier,159,product,happy,True,True,True,True,LAPTOP#GENERAL
+hier,317,machine,mean,True,True,True,True,LAPTOP#DESIGN_FEATURES
+hier,144,build,sleek,True,True,True,True,LAPTOP#DESIGN_FEATURES
+hier,292,speakers,fine,False,True,False,True,MULTIMEDIA_DEVICES#GENERAL
+hier,299,,,True,True,True,True,LAPTOP#OPERATION_PERFORMANCE
+hier,244,materials,instead of cheap,True,True,True,True,LAPTOP#QUALITY
+hier,257,laptop,good,False,True,False,True,LAPTOP#OPERATION_PERFORMANCE
+hier,225,,not a very stable,False,True,False,True,LAPTOP#QUALITY
+hier,283,ram,better,True,True,True,True,MEMORY#OPERATION_PERFORMANCE
+hier,5,chromebook,,True,True,True,True,LAPTOP#GENERAL
+hier,125,processor,,False,True,False,False,CPU#PRICE
+hier,95,kindles,,True,True,True,True,LAPTOP#GENERAL
+hier,185,speakers,annoyingly,True,True,True,True,MULTIMEDIA_DEVICES#OPERATION_PERFORMANCE
+hier_desc,259,,solid,False,True,False,True,LAPTOP#DESIGN_FEATURES
+hier_desc,116,chromebook,loved,True,True,True,True,LAPTOP#GENERAL
+hier_desc,242,laptop,convenient,True,True,True,True,LAPTOP#USABILITY
+hier_desc,42,computer,happy,False,True,False,True,LAPTOP#GENERAL
+hier_desc,304,chromebook,perfectly,True,True,True,True,LAPTOP#OPERATION_PERFORMANCE
+hier_desc,258,screen,adequate,True,True,True,False,DISPLAY#GENERAL
+hier_desc,155,,excellent,False,True,False,True,SHIPPING#QUALITY
+hier_desc,217,,,True,True,True,True,LAPTOP#OPERATION_PERFORMANCE
+hier_desc,282,computer,,True,True,True,True,LAPTOP#GENERAL
+hier_desc,54,budget laptop,,False,True,False,True,LAPTOP#PRICE
+hier_desc,28,fan,concerns,True,True,True,True,FANS&COOLING#OPERATION_PERFORMANCE
+hier_desc,105,,perfect,True,True,True,True,LAPTOP#GENERAL
+hier_desc,22,external speakers,decent,False,True,False,True,MULTIMEDIA_DEVICES#OPERATION_PERFORMANCE
+hier_desc,96,mouse keypad,big,False,False,True,True,KEYBOARD#DESIGN_FEATURES
+hier_desc,106,windows 10,,True,True,True,True,OS#GENERAL
+hier_desc,101,look,love,True,True,True,True,LAPTOP#DESIGN_FEATURES
+hier_desc,80,battery life,incredible,True,True,True,True,BATTERY#OPERATION_PERFORMANCE
+hier_desc,244,materials,substantial,True,True,True,True,LAPTOP#QUALITY
+hier_desc,45,laptop,,False,True,False,True,LAPTOP#DESIGN_FEATURES
+hier_desc,301,battery life,outstanding,True,True,True,True,BATTERY#GENERAL
+hier_desc,255,hdmi port,defective,True,True,True,True,PORTS#OPERATION_PERFORMANCE
+hier_desc,90,,love,True,True,True,True,LAPTOP#GENERAL
+hier_desc,213,brand new laptop,headache,False,True,False,True,LAPTOP#OPERATION_PERFORMANCE
+hier_desc,23,screen,good,True,True,True,True,DISPLAY#GENERAL
+hier_desc,38,,nice,True,True,True,True,LAPTOP#DESIGN_FEATURES
+hier_desc,75,,loved,True,True,True,True,LAPTOP#GENERAL
+hier_desc,17,,,True,True,True,True,LAPTOP#OPERATION_PERFORMANCE
+hier_desc,1,device,,True,True,True,True,LAPTOP#GENERAL
+hier_desc,50,screen,,True,True,True,True,DISPLAY#DESIGN_FEATURES
+hier_desc,283,ram,good,True,True,True,True,MEMORY#OPERATION_PERFORMANCE
+hier_desc,170,computer,unusable,False,True,False,True,LAPTOP#OPERATION_PERFORMANCE
+hier_desc,276,intel i5,fancy,True,True,True,True,CPU#GENERAL
+hier_desc,74,,great,True,True,True,True,LAPTOP#OPERATION_PERFORMANCE
+hier_desc,93,drive,nice,True,True,True,True,HARD_DISC#GENERAL
+hier_desc,6,screen,crazy,True,True,True,True,DISPLAY#OPERATION_PERFORMANCE
+hier_desc,181,asus model,,False,True,False,True,LAPTOP#DESIGN_FEATURES
+hier_desc,173,,nice,False,False,False,True,LAPTOP#DESIGN_FEATURES
+hier_desc,132,radeon graphics card,good,True,True,True,True,GRAPHICS#GENERAL
+hier_desc,248,,easy,False,True,False,True,LAPTOP#USABILITY
+hier_desc,277,asus,,True,True,True,True,COMPANY#DESIGN_FEATURES
+hier_desc,302,chromebook,best,True,True,True,True,LAPTOP#GENERAL
+hier_desc,192,charge,,False,True,False,True,POWER_SUPPLY#OPERATION_PERFORMANCE
+hier_desc,238,,light,True,True,True,True,LAPTOP#DESIGN_FEATURES
+hier_desc,204,games / video apps,awfully,True,True,True,True,SOFTWARE#OPERATION_PERFORMANCE
+hier_desc,81,linux,light,True,True,True,True,OS#DESIGN_FEATURES
+hier_desc,203,mouse pad,terrible,True,True,True,True,KEYBOARD#GENERAL
+hier_desc,210,wifi,,False,False,True,True,PORTS#OPERATION_PERFORMANCE
+hier_desc,179,keyboard,,True,True,True,True,KEYBOARD#GENERAL
+hier_desc,176,printer,,False,False,False,True,LAPTOP#GENERAL
+hier_desc,115,,,True,True,True,True,LAPTOP#OPERATION_PERFORMANCE
+hier_desc,98,battery,' t like,True,True,True,True,BATTERY#OPERATION_PERFORMANCE
+hier_desc,166,screen,,True,True,True,True,DISPLAY#OPERATION_PERFORMANCE
+hier_desc,180,screen,good,True,True,True,True,DISPLAY#GENERAL
+hier_desc,219,laptop,* not * recommend,True,True,True,True,LAPTOP#GENERAL
+hier_desc,232,,sturdy,False,True,False,True,LAPTOP#DESIGN_FEATURES
+hier_desc,119,samsung product,poorly,False,True,False,True,LAPTOP#PRICE
+hier_desc,46,laptop,happy,False,True,False,True,LAPTOP#OPERATION_PERFORMANCE
+hier_desc,111,display ' s life,,False,True,False,True,DISPLAY#OPERATION_PERFORMANCE
+hier_desc,284,,big,True,True,True,True,LAPTOP#DESIGN_FEATURES
+hier_desc,234,components,good,True,True,True,True,LAPTOP#GENERAL
+hier_desc,63,chromebook,,False,True,False,True,LAPTOP#OPERATION_PERFORMANCE
+hier_desc,202,product,decent,True,True,True,True,LAPTOP#GENERAL
+hier_desc,144,display,great,True,True,True,True,DISPLAY#GENERAL
+hier_desc,232,,attractive,True,True,True,True,LAPTOP#GENERAL
+hier_desc,280,device,gorgeous,True,True,True,True,LAPTOP#DESIGN_FEATURES
+hier_desc,312,speakers,,True,True,True,False,MULTIMEDIA_DEVICES#OPERATION_PERFORMANCE
+hier_desc,124,machine,,True,True,True,False,LAPTOP#GENERAL
+hier_desc,238,screen resolution,great,True,True,True,True,DISPLAY#GENERAL
+hier_desc,36,,crazy,True,True,True,True,LAPTOP#OPERATION_PERFORMANCE
+hier_desc,158,device,impressed,True,True,True,True,LAPTOP#GENERAL
+hier_desc,243,internal hard drive,fast,True,True,True,True,HARD_DISC#OPERATION_PERFORMANCE
+hier_desc,293,backlit keyboard,love,True,True,True,True,KEYBOARD#GENERAL
+hier_desc,117,,limited,False,True,False,True,LAPTOP#PRICE
+hier_desc,86,screen resolution,love,False,True,False,True,DISPLAY#GENERAL
+hier_desc,55,,,True,True,True,True,LAPTOP#PRICE
+hier_desc,157,model,portable,True,True,True,True,LAPTOP#PORTABILITY
+hier_desc,102,microsoft program,,True,True,True,True,SOFTWARE#GENERAL
+hier_desc,220,laptop,worst,True,True,True,True,LAPTOP#GENERAL
+hier_desc,272,,,True,True,True,True,LAPTOP#OPERATION_PERFORMANCE
+hier_desc,174,graphics card,weak,False,True,False,True,GRAPHICS#GENERAL
+hier_desc,31,processor,,False,True,False,True,CPU#OPERATION_PERFORMANCE
+hier_desc,171,design,timeless,True,True,True,True,LAPTOP#DESIGN_FEATURES
+hier_desc,148,touchbar,gimmicky,True,True,True,False,KEYBOARD#GENERAL
+hier_desc,156,laptop,,True,True,True,False,LAPTOP#DESIGN_FEATURES
+hier_desc,229,keyboard,not that good,False,True,False,True,KEYBOARD#DESIGN_FEATURES
+hier_desc,14,it,good,False,True,False,True,LAPTOP#OPERATION_PERFORMANCE
+hier_desc,61,,well,False,True,False,True,LAPTOP#OPERATION_PERFORMANCE
+hier_desc,249,screen,dull,False,True,False,True,DISPLAY#OPERATION_PERFORMANCE
+hier_desc,280,device,aesthetic,True,True,True,True,LAPTOP#DESIGN_FEATURES
+hier_desc,71,computer,,True,True,True,True,LAPTOP#GENERAL
+hier_desc,254,system,,True,True,True,True,OS#OPERATION_PERFORMANCE
+hier_desc,289,,great,True,True,True,True,LAPTOP#DESIGN_FEATURES
+hier_desc,316,design,light - weight,True,True,True,True,LAPTOP#DESIGN_FEATURES
+hier_desc,257,laptop,fast,True,True,True,True,LAPTOP#OPERATION_PERFORMANCE
+hier_desc,239,,fast,True,True,True,True,POWER_SUPPLY#OPERATION_PERFORMANCE
+hier_desc,298,setup,easy,True,True,True,True,LAPTOP#USABILITY
+hier_desc,316,design,like,True,True,True,True,LAPTOP#DESIGN_FEATURES
+hier_desc,285,hardware,,True,True,True,True,HARDWARE#OPERATION_PERFORMANCE
+hier_desc,11,apps,,False,True,False,True,SOFTWARE#OPERATION_PERFORMANCE
+hier_desc,26,bezels,thin,True,True,True,True,LAPTOP#DESIGN_FEATURES
+hier_desc,311,screen,love,True,True,True,True,DISPLAY#GENERAL
+hier_desc,56,hd / ssd,love,False,False,False,True,HARD_DISC#USABILITY
+hier_desc,133,ports,,True,True,True,True,PORTS#GENERAL
+hier_desc,2,,,True,True,True,True,LAPTOP#GENERAL
+hier_desc,22,external speakers,,False,True,False,True,MULTIMEDIA_DEVICES#OPERATION_PERFORMANCE
+hier_desc,235,amazon seller,disadvantage,False,True,False,True,SHIPPING#GENERAL
+hier_desc,281,device,fair,True,True,True,False,LAPTOP#PRICE
+hier_desc,144,os,nice,True,True,True,True,OS#GENERAL
+hier_desc,56,ram slots,easy,False,True,False,True,MEMORY#USABILITY
+hier_desc,224,laptop,dead,True,True,True,True,LAPTOP#GENERAL
+hier_desc,270,lid,nice,True,True,True,True,LAPTOP#DESIGN_FEATURES
+hier_desc,29,machines,amazing,False,False,True,True,COMPANY#GENERAL
+hier_desc,214,build quality,good,True,True,True,True,LAPTOP#QUALITY
+hier_desc,77,set up,easy,True,True,True,True,LAPTOP#USABILITY
+hier_desc,169,,well,True,True,True,True,LAPTOP#OPERATION_PERFORMANCE
+hier_desc,197,metal corner tip,,True,True,True,True,HARDWARE#QUALITY
+hier_desc,130,macbook pro,pleased,True,True,True,True,LAPTOP#GENERAL
+hier_desc,323,asus product,happy,True,True,True,True,LAPTOP#GENERAL
+hier_desc,44,optical drive,,False,True,False,True,OPTICAL_DRIVES#OPERATION_PERFORMANCE
+hier_desc,277,physical design,,True,True,True,True,LAPTOP#DESIGN_FEATURES
+hier_desc,238,,well,True,True,True,True,LAPTOP#OPERATION_PERFORMANCE
+hier_desc,92,,love,True,True,True,True,LAPTOP#GENERAL
+hier_desc,162,printer,not bad,False,False,False,True,LAPTOP#USABILITY
+hier_desc,300,laptop,premium,True,True,True,True,LAPTOP#DESIGN_FEATURES
+hier_desc,41,acer,winner,False,False,True,True,COMPANY#GENERAL
+hier_desc,104,camera,,False,False,False,False,MULTIMEDIA_DEVICES#GENERAL
+hier_desc,307,track pad,least favorite,False,False,True,True,KEYBOARD#GENERAL
+hier_desc,84,,complaint,True,True,True,True,LAPTOP#OPERATION_PERFORMANCE
+hier_desc,222,overall material the laptop,cheap,True,True,True,False,LAPTOP#DESIGN_FEATURES
+hier_desc,233,laptop,good,True,True,True,True,LAPTOP#GENERAL
+hier_desc,53,backlit keyboard,awesome,False,True,False,True,KEYBOARD#GENERAL
+hier_desc,319,laptop,best,True,True,True,True,LAPTOP#GENERAL
+hier_desc,310,mouse pad,responsive,False,False,True,True,HARDWARE#OPERATION_PERFORMANCE
+hier_desc,122,device,exaggerating,False,True,False,True,LAPTOP#OPERATION_PERFORMANCE
+hier_desc,304,,lighter,True,True,True,True,LAPTOP#DESIGN_FEATURES
+hier_desc,114,,skeptical,True,True,True,True,LAPTOP#GENERAL
+hier_desc,251,laptop,,False,True,False,True,SHIPPING#GENERAL
+hier_desc,320,chromebook,great,False,True,False,True,LAPTOP#DESIGN_FEATURES
+hier_desc,206,battery,,True,True,True,True,BATTERY#OPERATION_PERFORMANCE
+hier_desc,209,,well,True,True,True,True,LAPTOP#OPERATION_PERFORMANCE
+hier_desc,25,screen,amazing,True,True,True,True,DISPLAY#GENERAL
+hier_desc,112,android,,False,False,False,True,SOFTWARE#USABILITY
+hier_desc,256,build,solid,True,True,True,True,LAPTOP#QUALITY
+hier_desc,189,computer,,True,True,True,True,LAPTOP#GENERAL
+hier_desc,10,,,False,False,True,True,LAPTOP#OPERATION_PERFORMANCE
+hier_desc,190,speakers,,True,True,True,True,MULTIMEDIA_DEVICES#DESIGN_FEATURES
+hier_desc,169,android apps,favorite,True,True,True,True,SOFTWARE#OPERATION_PERFORMANCE
+hier_desc,37,computer,,True,True,True,True,LAPTOP#GENERAL
+hier_desc,186,unit,,False,True,False,True,LAPTOP#GENERAL
+hier_desc,173,osx,unique,False,True,False,True,OS#OPERATION_PERFORMANCE
+hier_desc,178,bluetooth,fussy,False,False,True,True,PORTS#OPERATION_PERFORMANCE
+hier_desc,309,chromebook,love,True,True,True,True,LAPTOP#GENERAL
+hier_desc,188,,like,False,False,False,True,LAPTOP#DESIGN_FEATURES
+hier_desc,7,trackpad,,True,True,True,True,KEYBOARD#GENERAL
+hier_desc,112,android,fun,False,False,False,True,SOFTWARE#OPERATION_PERFORMANCE
+hier_desc,314,product,happy,False,True,False,True,LAPTOP#PRICE
+hier_desc,321,,perfectly,True,True,True,True,LAPTOP#OPERATION_PERFORMANCE
+hier_desc,123,machines,cheap,True,True,True,True,LAPTOP#PRICE
+hier_desc,145,,perfect,True,True,True,True,LAPTOP#GENERAL
+hier_desc,318,,recommended,True,True,True,True,LAPTOP#GENERAL
+hier_desc,296,,great,True,True,True,True,LAPTOP#OPERATION_PERFORMANCE
+hier_desc,11,play store,,True,True,True,True,SOFTWARE#GENERAL
+hier_desc,178,,,False,True,False,True,LAPTOP#OPERATION_PERFORMANCE
+hier_desc,80,battery life,,False,False,True,True,BATTERY#OPERATION_PERFORMANCE
+hier_desc,29,asus,loved,True,True,True,True,COMPANY#GENERAL
+hier_desc,72,chromebook,inexpensive,True,True,True,True,LAPTOP#PRICE
+hier_desc,104,keyboard,,True,True,True,True,KEYBOARD#DESIGN_FEATURES
+hier_desc,135,screen,,False,True,False,False,DISPLAY#DESIGN_FEATURES
+hier_desc,205,machine,fine,True,True,True,True,LAPTOP#DESIGN_FEATURES
+hier_desc,91,computers specs,,True,True,True,True,LAPTOP#PRICE
+hier_desc,7,keyboard keys,,True,True,True,True,KEYBOARD#GENERAL
+hier_desc,291,chromebook,love,True,True,True,True,LAPTOP#GENERAL
+hier_desc,136,macbook pro computers,expensive,True,True,True,True,LAPTOP#PRICE
+hier_desc,242,laptop,light,True,True,True,True,LAPTOP#DESIGN_FEATURES
+hier_desc,121,toshiba,better,True,True,True,True,LAPTOP#OPERATION_PERFORMANCE
+hier_desc,167,,good,True,True,True,True,LAPTOP#GENERAL
+hier_desc,250,chromebook,well,True,True,True,True,LAPTOP#OPERATION_PERFORMANCE
+hier_desc,108,,,True,True,True,True,LAPTOP#GENERAL
+hier_desc,253,acer chromebook,,False,True,False,True,LAPTOP#GENERAL
+hier_desc,311,keyboard,love,True,True,True,True,KEYBOARD#GENERAL
+hier_desc,67,,loves,True,True,True,True,LAPTOP#GENERAL
+hier_desc,172,,,True,True,True,True,POWER_SUPPLY#OPERATION_PERFORMANCE
+hier_desc,267,laptop,disappointed,True,True,True,True,LAPTOP#OPERATION_PERFORMANCE
+hier_desc,18,screen,dim,True,True,True,True,DISPLAY#OPERATION_PERFORMANCE
+hier_desc,89,laptop,best,True,True,True,True,LAPTOP#PRICE
+hier_desc,195,screen,,False,True,False,True,DISPLAY#OPERATION_PERFORMANCE
+hier_desc,289,,sturdy,True,True,True,True,LAPTOP#DESIGN_FEATURES
+hier_desc,33,,nice,False,True,False,True,LAPTOP#DESIGN_FEATURES
+hier_desc,49,graphics card,dedicated,True,True,True,False,GRAPHICS#GENERAL
+hier_desc,228,laptop,thin,True,True,True,True,LAPTOP#DESIGN_FEATURES
+hier_desc,315,screen,nice,True,True,True,True,DISPLAY#GENERAL
+hier_desc,306,construction,great,True,True,True,True,LAPTOP#DESIGN_FEATURES
+hier_desc,138,retina display,love,True,True,True,True,DISPLAY#GENERAL
+hier_desc,193,chromebook,,False,True,False,False,LAPTOP#CONNECTIVITY
+hier_desc,43,backlight kb,nice,True,True,True,True,KEYBOARD#OPERATION_PERFORMANCE
+hier_desc,8,keyboard,stiff,False,True,False,True,KEYBOARD#OPERATION_PERFORMANCE
+hier_desc,76,,,True,True,True,True,DISPLAY#OPERATION_PERFORMANCE
+hier_desc,48,8th generation i5 cpu,like,True,True,True,True,CPU#GENERAL
+hier_desc,85,laptop,excellent,True,True,True,True,LAPTOP#GENERAL
+hier_desc,66,,great,False,True,False,True,LAPTOP#OPERATION_PERFORMANCE
+hier_desc,247,my laptop,love,True,True,True,True,LAPTOP#DESIGN_FEATURES
+hier_desc,297,machine,worst,False,True,False,True,LAPTOP#GENERAL
+hier_desc,40,ram,,True,True,True,True,MEMORY#GENERAL
+hier_desc,110,,good,True,True,True,True,LAPTOP#PRICE
+hier_desc,120,acer,thankfully,True,True,True,True,COMPANY#GENERAL
+hier_desc,276,hard drive,incompetent,False,True,False,True,HARD_DISC#GENERAL
+hier_desc,284,,heavy,True,True,True,True,LAPTOP#DESIGN_FEATURES
+hier_desc,171,screen,respectable,True,True,True,True,DISPLAY#GENERAL
+hier_desc,20,machine,,True,True,True,True,LAPTOP#GENERAL
+hier_desc,83,hdd,low,True,True,True,True,HARD_DISC#OPERATION_PERFORMANCE
+hier_desc,109,,enjoying,True,True,True,True,LAPTOP#GENERAL
+hier_desc,60,battery life,fast,True,True,True,True,BATTERY#OPERATION_PERFORMANCE
+hier_desc,177,usb port,,True,True,True,True,PORTS#OPERATION_PERFORMANCE
+hier_desc,69,,loves,True,True,True,True,LAPTOP#GENERAL
+hier_desc,172,,disappointed,False,False,False,True,POWER_SUPPLY#OPERATION_PERFORMANCE
+hier_desc,214,laptop,great,True,True,True,True,LAPTOP#GENERAL
+hier_desc,21,laptop,good,True,True,True,True,LAPTOP#PRICE
+hier_desc,85,laptop,good,True,True,True,True,LAPTOP#OPERATION_PERFORMANCE
+hier_desc,107,navigates,well,False,False,False,True,LAPTOP#OPERATION_PERFORMANCE
+hier_desc,62,spacebar,finicky,False,True,False,True,KEYBOARD#OPERATION_PERFORMANCE
+hier_desc,59,boots,,True,True,True,True,LAPTOP#OPERATION_PERFORMANCE
+hier_desc,241,8th gen i5 cpu,amazing,True,True,True,True,CPU#GENERAL
+hier_desc,89,laptop,thin,True,True,True,True,LAPTOP#DESIGN_FEATURES
+hier_desc,8,keyboard,unresponsive,False,True,False,True,KEYBOARD#OPERATION_PERFORMANCE
+hier_desc,226,laptop,crashed,True,True,True,True,LAPTOP#OPERATION_PERFORMANCE
+hier_desc,237,laptop,loving,True,True,True,True,LAPTOP#GENERAL
+hier_desc,79,laptop,love,True,True,True,True,LAPTOP#GENERAL
+hier_desc,128,,pleasantly,True,True,True,True,LAPTOP#GENERAL
+hier_desc,143,laptop,love,True,True,True,True,LAPTOP#GENERAL
+hier_desc,211,factory default driver,unstable,False,True,False,True,SOFTWARE#USABILITY
+hier_desc,60,battery life,excellent,True,True,True,True,BATTERY#OPERATION_PERFORMANCE
+hier_desc,153,charging connector,,False,False,False,True,PORTS#OPERATION_PERFORMANCE
+hier_desc,270,lid,sleek,True,True,True,True,LAPTOP#DESIGN_FEATURES
+hier_desc,24,keyboard,good,False,True,False,True,KEYBOARD#OPERATION_PERFORMANCE
+hier_desc,252,,,True,True,True,True,LAPTOP#OPERATION_PERFORMANCE
+hier_desc,260,product,reasonable,True,True,True,True,LAPTOP#PRICE
+hier_desc,281,device,great,True,True,True,True,LAPTOP#GENERAL
+hier_desc,103,home pc laptop,well,True,True,True,True,LAPTOP#OPERATION_PERFORMANCE
+hier_desc,278,task tray area,,False,False,True,True,KEYBOARD#DESIGN_FEATURES
+hier_desc,149,computer,great,True,True,True,True,LAPTOP#GENERAL
+hier_desc,245,this,nice,True,True,True,True,LAPTOP#GENERAL
+hier_desc,279,chromeos,convenient,False,True,False,True,OS#USABILITY
+hier_desc,160,,responsive,False,False,True,True,LAPTOP#OPERATION_PERFORMANCE
+hier_desc,51,,,True,True,True,True,LAPTOP#PRICE
+hier_desc,39,,,False,False,True,True,LAPTOP#OPERATION_PERFORMANCE
+hier_desc,43,keys,nice,False,True,False,True,KEYBOARD#DESIGN_FEATURES
+hier_desc,276,ram,worth nothing,True,True,True,True,MEMORY#GENERAL
+hier_desc,82,lenovo ideapad 320,,True,True,True,True,LAPTOP#GENERAL
+hier_desc,184,headphone jack,,True,True,True,True,MULTIMEDIA_DEVICES#OPERATION_PERFORMANCE
+hier_desc,99,,fine,True,True,True,True,LAPTOP#OPERATION_PERFORMANCE
+hier_desc,126,chromebook,negligible,False,True,False,True,LAPTOP#OPERATION_PERFORMANCE
+hier_desc,33,,pros,False,True,False,True,LAPTOP#DESIGN_FEATURES
+hier_desc,175,intel iris,sucks,False,False,False,True,MULTIMEDIA_DEVICES#GENERAL
+hier_desc,264,laptop,,True,True,True,False,LAPTOP#OPERATION_PERFORMANCE
+hier_desc,94,keyboard,nice,True,True,True,True,KEYBOARD#GENERAL
+hier_desc,209,software,easy,True,True,True,True,SOFTWARE#USABILITY
+hier_desc,145,touchpad,,False,True,False,False,KEYBOARD#USABILITY
+hier_desc,256,package,nice,False,False,False,True,SHIPPING#GENERAL
+hier_desc,161,hard drive,drawback,True,True,True,True,HARD_DISC#DESIGN_FEATURES
+hier_desc,287,,,True,True,True,True,LAPTOP#GENERAL
+hier_desc,53,picture clarity,amazing,True,True,True,True,DISPLAY#QUALITY
+hier_desc,298,setup,fast,False,True,False,True,LAPTOP#OPERATION_PERFORMANCE
+hier_desc,131,ports,new,False,True,False,True,PORTS#DESIGN_FEATURES
+hier_desc,263,ram,,False,False,False,True,MEMORY#OPERATION_PERFORMANCE
+hier_desc,35,asus support,disgusted,False,True,False,True,SUPPORT#GENERAL
+hier_desc,30,asus,recommend,False,False,False,True,LAPTOP#PRICE
+hier_desc,317,machine,lean,True,True,True,True,LAPTOP#DESIGN_FEATURES
+hier_desc,47,laptop,best,True,True,True,True,LAPTOP#PRICE
+hier_desc,208,,uncomfortable,False,True,False,True,LAPTOP#OPERATION_PERFORMANCE
+hier_desc,100,,good,True,True,True,True,LAPTOP#OPERATION_PERFORMANCE
+hier_desc,216,contrast,better,True,True,True,True,DISPLAY#OPERATION_PERFORMANCE
+hier_desc,121,screen,nicer,True,True,True,True,DISPLAY#GENERAL
+hier_desc,88,,good,True,True,True,True,LAPTOP#QUALITY
+hier_desc,70,laptop,functional,True,True,True,True,LAPTOP#OPERATION_PERFORMANCE
+hier_desc,12,support,,True,True,True,True,SUPPORT#GENERAL
+hier_desc,152,,good,True,True,True,True,LAPTOP#PRICE
+hier_desc,311,trackpad,love,True,True,True,True,KEYBOARD#GENERAL
+hier_desc,118,apps,awful,False,True,False,True,SOFTWARE#USABILITY
+hier_desc,15,battery,,True,True,True,True,BATTERY#OPERATION_PERFORMANCE
+hier_desc,207,,,True,True,True,True,LAPTOP#OPERATION_PERFORMANCE
+hier_desc,139,laptop,happy,True,True,True,True,LAPTOP#GENERAL
+hier_desc,310,,lightweight,True,True,True,True,LAPTOP#DESIGN_FEATURES
+hier_desc,33,,lightweight,False,True,False,True,LAPTOP#DESIGN_FEATURES
+hier_desc,127,power cord,annoying,True,True,True,True,POWER_SUPPLY#DESIGN_FEATURES
+hier_desc,247,my laptop,light,True,True,True,True,LAPTOP#DESIGN_FEATURES
+hier_desc,274,machine,unusable,True,True,True,True,LAPTOP#OPERATION_PERFORMANCE
+hier_desc,223,computer,disapoint,True,True,True,True,LAPTOP#GENERAL
+hier_desc,231,battery charger,lightweight,True,True,True,True,POWER_SUPPLY#DESIGN_FEATURES
+hier_desc,155,,happily,True,True,True,True,LAPTOP#GENERAL
+hier_desc,34,computer,loud,False,True,False,True,LAPTOP#OPERATION_PERFORMANCE
+hier_desc,150,battery life,,True,True,True,True,BATTERY#OPERATION_PERFORMANCE
+hier_desc,271,one of the keys,flimsy,True,True,True,True,KEYBOARD#QUALITY
+hier_desc,187,native chrome os media player,frustrated,True,True,True,True,SOFTWARE#OPERATION_PERFORMANCE
+hier_desc,312,speakers,clear,True,True,True,True,MULTIMEDIA_DEVICES#OPERATION_PERFORMANCE
+hier_desc,277,c302ca ' s internals,,True,True,True,True,LAPTOP#DESIGN_FEATURES
+hier_desc,215,screen,beautiful,True,True,True,True,DISPLAY#GENERAL
+hier_desc,121,build quality,less impressive,True,True,True,True,LAPTOP#QUALITY
+hier_desc,104,number pad,,False,True,False,False,KEYBOARD#GENERAL
+hier_desc,152,shipping,quick,True,True,True,True,SHIPPING#GENERAL
+hier_desc,313,build quality,good,True,True,True,True,LAPTOP#QUALITY
+hier_desc,146,retina screen,amazing,False,True,False,True,DISPLAY#GENERAL
+hier_desc,286,chromebook,impressive,True,True,True,True,LAPTOP#GENERAL
+hier_desc,179,,loved,True,True,True,True,LAPTOP#GENERAL
+hier_desc,4,track pad,disappointment,False,False,True,True,KEYBOARD#GENERAL
+hier_desc,151,mac,nice,True,True,True,True,LAPTOP#GENERAL
+hier_desc,89,laptop,light,True,True,True,True,LAPTOP#DESIGN_FEATURES
+hier_desc,230,battery life,,False,True,False,False,BATTERY#OPERATION_PERFORMANCE
+hier_desc,144,build,neat,True,True,True,True,LAPTOP#DESIGN_FEATURES
+hier_desc,173,,,False,False,False,True,COMPANY#PRICE
+hier_desc,51,laptop,fast,True,True,True,True,LAPTOP#OPERATION_PERFORMANCE
+hier_desc,308,screen,nice,True,True,True,True,DISPLAY#GENERAL
+hier_desc,78,chromebook,no defects,True,True,True,True,SHIPPING#QUALITY
+hier_desc,269,keyboard,not good,True,True,True,True,KEYBOARD#GENERAL
+hier_desc,182,customer service,great,True,True,True,True,SUPPORT#GENERAL
+hier_desc,45,ports,excited,False,True,False,True,PORTS#DESIGN_FEATURES
+hier_desc,212,mouse pad,touchy,False,False,True,False,KEYBOARD#OPERATION_PERFORMANCE
+hier_desc,295,volume through bluetooth,tolerable,True,True,True,True,MULTIMEDIA_DEVICES#OPERATION_PERFORMANCE
+hier_desc,154,mac,awesome,True,True,True,True,LAPTOP#GENERAL
+hier_desc,35,asus support,disheartened,False,True,False,True,SUPPORT#GENERAL
+hier_desc,0,unit,pretty,False,True,False,True,LAPTOP#GENERAL
+hier_desc,218,pc,,True,True,True,True,LAPTOP#GENERAL
+hier_desc,305,battery life,solid,False,True,False,True,BATTERY#QUALITY
+hier_desc,196,device,well,False,True,False,True,LAPTOP#OPERATION_PERFORMANCE
+hier_desc,322,chromebook,nice,True,True,True,True,LAPTOP#GENERAL
+hier_desc,104,screen,great,False,True,False,True,DISPLAY#GENERAL
+hier_desc,194,machine,decent,True,True,True,True,LAPTOP#GENERAL
+hier_desc,21,battery,,True,True,True,True,BATTERY#OPERATION_PERFORMANCE
+hier_desc,134,screen,,False,True,False,True,DISPLAY#DESIGN_FEATURES
+hier_desc,106,laptop,happy,True,True,True,True,LAPTOP#GENERAL
+hier_desc,97,laptop,,True,True,True,False,LAPTOP#GENERAL
+hier_desc,125,processor,best,True,True,True,True,CPU#PRICE
+hier_desc,78,chromebook,well,True,True,True,True,SHIPPING#QUALITY
+hier_desc,303,,expensive,True,True,True,True,LAPTOP#PRICE
+hier_desc,325,usb ports,cons,False,True,False,True,PORTS#GENERAL
+hier_desc,57,acer,,False,False,True,False,COMPANY#GENERAL
+hier_desc,210,wifi adapter,,False,False,False,False,PORTS#CONNECTIVITY
+hier_desc,65,google echo system,great,True,True,True,True,SOFTWARE#GENERAL
+hier_desc,129,,,False,True,False,True,OS#USABILITY
+hier_desc,244,vivo,,False,True,False,True,LAPTOP#DESIGN_FEATURES
+hier_desc,208,,dangerous,False,True,False,True,LAPTOP#OPERATION_PERFORMANCE
+hier_desc,265,laptop,,True,True,True,True,LAPTOP#OPERATION_PERFORMANCE
+hier_desc,238,,sleek,True,True,True,True,LAPTOP#DESIGN_FEATURES
+hier_desc,216,monitor screen,ok,False,True,False,True,DISPLAY#GENERAL
+hier_desc,285,quality,excellent,True,True,True,True,LAPTOP#QUALITY
+hier_desc,165,r11,interesting,False,True,False,True,LAPTOP#GENERAL
+hier_desc,13,,,True,True,True,True,LAPTOP#GENERAL
+hier_desc,123,machines,,False,True,False,True,LAPTOP#GENERAL
+hier_desc,201,keyboard,comfortable,False,True,False,True,KEYBOARD#OPERATION_PERFORMANCE
+hier_desc,0,unit,stylish,True,True,True,True,LAPTOP#DESIGN_FEATURES
+hier_desc,240,laptop,amazing,True,True,True,True,LAPTOP#GENERAL
+hier_desc,246,,great,True,True,True,True,LAPTOP#OPERATION_PERFORMANCE
+hier_desc,200,policy,,False,True,False,True,SUPPORT#GENERAL
+hier_desc,228,laptop,small,True,True,True,True,LAPTOP#DESIGN_FEATURES
+hier_desc,9,chromebook r 11,,False,True,False,False,LAPTOP#GENERAL
+hier_desc,312,speakers,loud,True,True,True,True,MULTIMEDIA_DEVICES#OPERATION_PERFORMANCE
+hier_desc,142,product,great,True,True,True,True,LAPTOP#GENERAL
+hier_desc,81,os,light,True,True,True,True,OS#DESIGN_FEATURES
+hier_desc,273,,,True,True,True,True,LAPTOP#GENERAL
+hier_desc,324,tablet transition,loved,False,True,False,True,LAPTOP#GENERAL
+hier_desc,236,screen,amazing,True,True,True,True,DISPLAY#DESIGN_FEATURES
+hier_desc,147,hardware,well,True,True,True,True,HARDWARE#DESIGN_FEATURES
+hier_desc,27,system,good,False,False,True,True,LAPTOP#PRICE
+hier_desc,130,macbook pro,hesitant,True,True,True,False,LAPTOP#GENERAL
+hier_desc,96,mouse keypad,complaint,False,False,True,True,KEYBOARD#DESIGN_FEATURES
+hier_desc,164,,slow,True,True,True,True,LAPTOP#OPERATION_PERFORMANCE
+hier_desc,16,asus customer support,cumbersome,True,True,True,True,SUPPORT#GENERAL
+hier_desc,316,spec,well,True,True,True,True,LAPTOP#DESIGN_FEATURES
+hier_desc,221,laptop,,False,True,False,True,LAPTOP#GENERAL
+hier_desc,32,,,False,True,False,True,LAPTOP#OPERATION_PERFORMANCE
+hier_desc,183,touchscreen,decent,True,True,True,True,DISPLAY#GENERAL
+hier_desc,183,factor,slim,True,True,True,True,LAPTOP#DESIGN_FEATURES
+hier_desc,316,design,slim,True,True,True,True,LAPTOP#DESIGN_FEATURES
+hier_desc,137,brand,,True,True,True,False,COMPANY#GENERAL
+hier_desc,227,laptop,worst,True,True,True,True,LAPTOP#GENERAL
+hier_desc,119,samsung product,expensive,True,True,True,True,LAPTOP#PRICE
+hier_desc,203,build,decent,False,True,False,True,LAPTOP#QUALITY
+hier_desc,288,screen,amazing,False,True,False,True,DISPLAY#USABILITY
+hier_desc,275,item,,True,True,True,False,SHIPPING#GENERAL
+hier_desc,68,chromebook,great,True,True,True,True,LAPTOP#GENERAL
+hier_desc,191,,,False,False,True,True,LAPTOP#GENERAL
+hier_desc,168,google apps,,True,True,True,True,SOFTWARE#USABILITY
+hier_desc,140,dent,disappointing,False,True,False,True,LAPTOP#QUALITY
+hier_desc,68,chromebook,reasonable,True,True,True,True,LAPTOP#PRICE
+hier_desc,310,set up,easy,False,True,False,True,LAPTOP#USABILITY
+hier_desc,173,hardware,high,False,False,True,False,HARDWARE#PRICE
+hier_desc,261,computer,annoying,True,True,True,True,LAPTOP#GENERAL
+hier_desc,24,keyboard,decent,False,True,False,True,KEYBOARD#GENERAL
+hier_desc,285,software,,True,True,True,True,SOFTWARE#OPERATION_PERFORMANCE
+hier_desc,268,laptop,,False,True,False,True,LAPTOP#DESIGN_FEATURES
+hier_desc,290,c302,,False,False,False,False,LAPTOP#USABILITY
+hier_desc,3,version,least favorite,True,True,True,True,LAPTOP#GENERAL
+hier_desc,163,mylaptop,great,False,True,False,True,LAPTOP#OPERATION_PERFORMANCE
+hier_desc,64,,love,True,True,True,True,LAPTOP#GENERAL
+hier_desc,199,computer,hard,True,True,True,True,LAPTOP#USABILITY
+hier_desc,320,chromebook,better,True,True,True,True,LAPTOP#OPERATION_PERFORMANCE
+hier_desc,58,bluetooth,,False,False,True,True,PORTS#CONNECTIVITY
+hier_desc,95,kindles,loved,True,True,True,True,LAPTOP#GENERAL
+hier_desc,292,sound,fine,True,True,True,True,MULTIMEDIA_DEVICES#OPERATION_PERFORMANCE
+hier_desc,104,screen,big,True,True,True,True,DISPLAY#DESIGN_FEATURES
+hier_desc,27,ssd,recommend,True,True,True,True,HARD_DISC#PRICE
+hier_desc,70,laptop,perfect,False,True,False,True,LAPTOP#GENERAL
+hier_desc,92,,good,True,True,True,True,LAPTOP#GENERAL
+hier_desc,294,android app,warm,False,False,False,True,SOFTWARE#OPERATION_PERFORMANCE
+hier_desc,231,battery charger,tiny,True,True,True,True,POWER_SUPPLY#DESIGN_FEATURES
+hier_desc,116,chromebook,sad,True,True,True,True,LAPTOP#GENERAL
+hier_desc,216,contrast,poor,True,True,True,True,DISPLAY#OPERATION_PERFORMANCE
+hier_desc,266,wall power adapter charger,,True,True,True,True,POWER_SUPPLY#OPERATION_PERFORMANCE
+hier_desc,52,hard drive size,small,False,True,False,False,HARD_DISC#DESIGN_FEATURES
+hier_desc,211,factory default driver,difficult,False,False,False,True,OS#USABILITY
+hier_desc,233,5400 rpm hdd,,True,True,True,False,HARD_DISC#GENERAL
+hier_desc,113,google,,True,True,True,True,COMPANY#GENERAL
+hier_desc,321,,tight,False,True,False,True,LAPTOP#DESIGN_FEATURES
+hier_desc,87,product,good,True,True,True,True,LAPTOP#GENERAL
+hier_desc,128,,good,True,True,True,True,LAPTOP#GENERAL
+hier_desc,194,machine,,True,True,True,True,LAPTOP#OPERATION_PERFORMANCE
+hier_desc,143,battery,,True,True,True,True,BATTERY#GENERAL
+hier_desc,198,chromebook,disappointed,True,True,True,True,LAPTOP#GENERAL
+hier_desc,191,warranty support,terrible,True,True,True,True,WARRANTY#GENERAL
+hier_desc,315,,fast,True,True,True,True,LAPTOP#OPERATION_PERFORMANCE
+hier_desc,262,manufacturer,not helpful,False,False,True,True,COMPANY#GENERAL
+hier_desc,141,,perfectly,True,True,True,True,LAPTOP#OPERATION_PERFORMANCE
+hier_desc,63,battery life,impressive,True,True,True,True,BATTERY#OPERATION_PERFORMANCE
+hier_desc,304,construction,good,True,True,True,True,LAPTOP#DESIGN_FEATURES
+hier_desc,73,set up,,True,True,True,False,LAPTOP#USABILITY
+hier_desc,19,vivobook,dead,False,True,False,True,LAPTOP#GENERAL
+hier_desc,159,product,happy,True,True,True,True,LAPTOP#GENERAL
+hier_desc,317,machine,mean,True,True,True,True,LAPTOP#DESIGN_FEATURES
+hier_desc,144,build,sleek,True,True,True,True,LAPTOP#DESIGN_FEATURES
+hier_desc,292,speakers,fine,True,True,True,True,MULTIMEDIA_DEVICES#OPERATION_PERFORMANCE
+hier_desc,299,,,True,True,True,True,LAPTOP#OPERATION_PERFORMANCE
+hier_desc,244,materials,instead of cheap,True,True,True,True,LAPTOP#QUALITY
+hier_desc,257,laptop,good,False,True,False,True,LAPTOP#OPERATION_PERFORMANCE
+hier_desc,225,,not a very stable,False,True,False,True,LAPTOP#QUALITY
+hier_desc,283,ram,better,True,True,True,True,MEMORY#OPERATION_PERFORMANCE
+hier_desc,5,chromebook,,True,True,True,True,LAPTOP#GENERAL
+hier_desc,125,processor,,False,True,False,False,CPU#PRICE
+hier_desc,95,kindles,,True,True,True,True,LAPTOP#GENERAL
+hier_desc,185,speakers,annoyingly,True,True,True,True,MULTIMEDIA_DEVICES#OPERATION_PERFORMANCE

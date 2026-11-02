@@ -1,0 +1,130 @@
+{
+  "split": "dev",
+  "models": {
+    "hier": {
+      "modello": "gerarchico (07)",
+      "coppie": 438,
+      "categoria": 0.6689497716894978,
+      "entita'": 0.906392694063927,
+      "attributo": 0.723744292237443,
+      "sentiment": 0.9315068493150684,
+      "ACOS coppie gold F1": 0.636259977194983,
+      "ACOS tutti i candidati F1": 0.6180555555555556,
+      "soglia linked (DEV)": 0.5,
+      "run_dir": "/workspace/pipeline_gliner25/results_step2/laptop/seed_42_hier_splittasks"
+    },
+    "hier_desc": {
+      "modello": "gerarchico + descrizioni (08)",
+      "coppie": 438,
+      "categoria": 0.680365296803653,
+      "entita'": 0.906392694063927,
+      "attributo": 0.728310502283105,
+      "sentiment": 0.9337899543378996,
+      "ACOS coppie gold F1": 0.6453819840364882,
+      "ACOS tutti i candidati F1": 0.6215596330275229,
+      "soglia linked (DEV)": 0.2,
+      "run_dir": "/workspace/pipeline_gliner25/results_step2/laptop/seed_42_hier_desc_splittasks"
+    }
+  },
+  "status": "ok",
+  "tests": [
+    {
+      "confronto": "gerarchico + descrizioni (08) vs gerarchico (07)",
+      "livello": "categoria",
+      "coppie": 438,
+      "diff (primo - secondo)": 0.01141552511415525,
+      "giusto solo il primo": 20,
+      "giusto solo il secondo": 15,
+      "p McNemar": 0.49955983320251107,
+      "p Holm": 0.9991196664050221
+    },
+    {
+      "confronto": "gerarchico + descrizioni (08) vs gerarchico (07)",
+      "livello": "attributo",
+      "coppie": 438,
+      "diff (primo - secondo)": 0.0045662100456621,
+      "giusto solo il primo": 16,
+      "giusto solo il secondo": 14,
+      "p McNemar": 0.855535551905632,
+      "p Holm": 0.9991196664050221
+    }
+  ],
+  "by_type": [
+    {
+      "tipo": "IA & EO",
+      "modello": "gerarchico (07)",
+      "coppie": 64,
+      "categoria": 0.734375,
+      "attributo": 0.765625
+    },
+    {
+      "tipo": "EA & EO",
+      "modello": "gerarchico (07)",
+      "coppie": 259,
+      "categoria": 0.7065637065637066,
+      "attributo": 0.7606177606177607
+    },
+    {
+      "tipo": "IA & IO",
+      "modello": "gerarchico (07)",
+      "coppie": 23,
+      "categoria": 0.6086956521739131,
+      "attributo": 0.6956521739130435
+    },
+    {
+      "tipo": "EA & IO",
+      "modello": "gerarchico (07)",
+      "coppie": 92,
+      "categoria": 0.532608695652174,
+      "attributo": 0.5978260869565217
+    },
+    {
+      "tipo": "IA & EO",
+      "modello": "gerarchico + descrizioni (08)",
+      "coppie": 64,
+      "categoria": 0.71875,
+      "attributo": 0.734375
+    },
+    {
+      "tipo": "EA & EO",
+      "modello": "gerarchico + descrizioni (08)",
+      "coppie": 259,
+      "categoria": 0.7065637065637066,
+      "attributo": 0.752895752895753
+    },
+    {
+      "tipo": "IA & IO",
+      "modello": "gerarchico + descrizioni (08)",
+      "coppie": 23,
+      "categoria": 0.6956521739130435,
+      "attributo": 0.8260869565217391
+    },
+    {
+      "tipo": "EA & IO",
+      "modello": "gerarchico + descrizioni (08)",
+      "coppie": 92,
+      "categoria": 0.5760869565217391,
+      "attributo": 0.6304347826086957
+    }
+  ],
+  "ablation_no_desc_inference": {
+    "categoria_con": 0.680365296803653,
+    "categoria_senza": 0.6643835616438356,
+    "attributo_con": 0.728310502283105,
+    "attributo_senza": 0.728310502283105
+  },
+  "annotated": [
+    {
+      "modello": "gerarchico (07)",
+      "errori netti recuperati (su 39)": 0,
+      "gold discutibile -> ora gold (su 59)": 0,
+      "controlli ancora giusti (su 40)": 40
+    },
+    {
+      "modello": "gerarchico + descrizioni (08)",
+      "errori netti recuperati (su 39)": 8,
+      "gold discutibile -> ora gold (su 59)": 5,
+      "controlli ancora giusti (su 40)": 38
+    }
+  ]
+}

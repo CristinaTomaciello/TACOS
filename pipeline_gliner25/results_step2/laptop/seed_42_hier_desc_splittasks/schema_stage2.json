@@ -1,0 +1,98 @@
+{
+  "json_structures": [],
+  "classifications": [
+    {
+      "task": "linked",
+      "labels": [
+        "yes",
+        "no"
+      ],
+      "multi_label": false,
+      "cls_threshold": 0.5,
+      "true_label": [
+        "N/A"
+      ]
+    },
+    {
+      "task": "entity",
+      "labels": [
+        "BATTERY",
+        "COMPANY",
+        "CPU",
+        "DISPLAY",
+        "FANS&COOLING",
+        "GRAPHICS",
+        "HARDWARE",
+        "HARD_DISC",
+        "KEYBOARD",
+        "LAPTOP",
+        "MEMORY",
+        "MOTHERBOARD",
+        "MOUSE",
+        "MULTIMEDIA_DEVICES",
+        "OPTICAL_DRIVES",
+        "OS",
+        "Out_Of_Scope",
+        "PORTS",
+        "POWER_SUPPLY",
+        "SHIPPING",
+        "SOFTWARE",
+        "SUPPORT",
+        "WARRANTY"
+      ],
+      "multi_label": true,
+      "cls_threshold": 0.0,
+      "true_label": [
+        "N/A"
+      ]
+    },
+    {
+      "task": "attribute",
+      "labels": [
+        "CONNECTIVITY",
+        "DESIGN_FEATURES",
+        "GENERAL",
+        "MISCELLANEOUS",
+        "OPERATION_PERFORMANCE",
+        "PORTABILITY",
+        "PRICE",
+        "QUALITY",
+        "USABILITY"
+      ],
+      "multi_label": true,
+      "cls_threshold": 0.0,
+      "true_label": [
+        "N/A"
+      ],
+      "label_descriptions": {
+        "CONNECTIVITY": "ability or ease of connecting via ports, HDMI, USB, Bluetooth or to peripherals; wireless and internet connection",
+        "DESIGN_FEATURES": "design and appearance (shape, color, look), size, weight, ergonomics, placement of components, software design, extra or missing features or components, warranty duration and terms",
+        "GENERAL": "opinion about the entity as a whole, not focused on any specific attribute",
+        "MISCELLANEOUS": "attributes not covered by the other labels, e.g. suitability for specific uses or recommendations for specific purposes",
+        "OPERATION_PERFORMANCE": "operation, speed, power, stability and responsiveness, freezing or crashing, battery life",
+        "PORTABILITY": "ease of carrying the laptop or of using it in a limited space",
+        "PRICE": "opinion about the price (cheap or expensive) of the entity or of the services provided by the manufacturer",
+        "QUALITY": "build and materials quality, durability, broken components, noise, overheating, general feel, security, screen picture quality (colors, resolution, clarity), quality of service or shipping",
+        "USABILITY": "ease or convenience of use, learning, installing, handling, operating or setting up; upgradeability, compatibility, ergonomics"
+      }
+    },
+    {
+      "task": "sentiment",
+      "labels": [
+        "negative",
+        "neutral",
+        "positive"
+      ],
+      "multi_label": false,
+      "cls_threshold": 0.5,
+      "true_label": [
+        "N/A"
+      ]
+    }
+  ],
+  "entities": {},
+  "relations": [],
+  "json_descriptions": {},
+  "entity_descriptions": {},
+  "relation_descriptions": {}
+}

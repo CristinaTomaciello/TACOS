@@ -1,0 +1,321 @@
+id,tipo,giudizio,modello,pred,esito
+R001,errore,alternativa,gerarchico (07),LAPTOP#OPERATION_PERFORMANCE,alternativa
+R001,errore,alternativa,gerarchico + descrizioni (08),LAPTOP#OPERATION_PERFORMANCE,alternativa
+R002,errore,gold,gerarchico (07),LAPTOP#OPERATION_PERFORMANCE,alternativa
+R002,errore,gold,gerarchico + descrizioni (08),LAPTOP#OPERATION_PERFORMANCE,alternativa
+R003,errore,alternativa,gerarchico (07),LAPTOP#OPERATION_PERFORMANCE,alternativa
+R003,errore,alternativa,gerarchico + descrizioni (08),LAPTOP#OPERATION_PERFORMANCE,alternativa
+R004,controllo,gold,gerarchico (07),LAPTOP#DESIGN_FEATURES,gold
+R004,controllo,gold,gerarchico + descrizioni (08),LAPTOP#DESIGN_FEATURES,gold
+R005,errore,alternativa,gerarchico (07),LAPTOP#OPERATION_PERFORMANCE,alternativa
+R005,errore,alternativa,gerarchico + descrizioni (08),LAPTOP#OPERATION_PERFORMANCE,alternativa
+R006,errore,alternativa,gerarchico (07),LAPTOP#DESIGN_FEATURES,alternativa
+R006,errore,alternativa,gerarchico + descrizioni (08),LAPTOP#DESIGN_FEATURES,alternativa
+R007,errore,alternativa,gerarchico (07),LAPTOP#OPERATION_PERFORMANCE,alternativa
+R007,errore,alternativa,gerarchico + descrizioni (08),LAPTOP#OPERATION_PERFORMANCE,alternativa
+R008,errore,entrambe,gerarchico (07),CPU#PRICE,alternativa
+R008,errore,entrambe,gerarchico + descrizioni (08),CPU#PRICE,alternativa
+R009,errore,alternativa,gerarchico (07),SOFTWARE#USABILITY,alternativa
+R009,errore,alternativa,gerarchico + descrizioni (08),SOFTWARE#OPERATION_PERFORMANCE,altro
+R010,controllo,entrambe,gerarchico (07),LAPTOP#GENERAL,gold
+R010,controllo,entrambe,gerarchico + descrizioni (08),LAPTOP#GENERAL,gold
+R011,errore,alternativa,gerarchico (07),SOFTWARE#OPERATION_PERFORMANCE,alternativa
+R011,errore,alternativa,gerarchico + descrizioni (08),SOFTWARE#OPERATION_PERFORMANCE,alternativa
+R012,errore,alternativa,gerarchico (07),SOFTWARE#OPERATION_PERFORMANCE,alternativa
+R012,errore,alternativa,gerarchico + descrizioni (08),SOFTWARE#OPERATION_PERFORMANCE,alternativa
+R013,errore,gold,gerarchico (07),SOFTWARE#USABILITY,alternativa
+R013,errore,gold,gerarchico + descrizioni (08),SOFTWARE#USABILITY,alternativa
+R014,errore,alternativa,gerarchico (07),LAPTOP#DESIGN_FEATURES,alternativa
+R014,errore,alternativa,gerarchico + descrizioni (08),LAPTOP#DESIGN_FEATURES,alternativa
+R015,errore,alternativa,gerarchico (07),MULTIMEDIA_DEVICES#GENERAL,alternativa
+R015,errore,alternativa,gerarchico + descrizioni (08),MULTIMEDIA_DEVICES#OPERATION_PERFORMANCE,gold
+R016,errore,gold,gerarchico (07),LAPTOP#OPERATION_PERFORMANCE,alternativa
+R016,errore,gold,gerarchico + descrizioni (08),LAPTOP#OPERATION_PERFORMANCE,alternativa
+R017,errore,alternativa,gerarchico (07),DISPLAY#DESIGN_FEATURES,alternativa
+R017,errore,alternativa,gerarchico + descrizioni (08),DISPLAY#OPERATION_PERFORMANCE,gold
+R018,errore,gold,gerarchico (07),LAPTOP#DESIGN_FEATURES,alternativa
+R018,errore,gold,gerarchico + descrizioni (08),LAPTOP#DESIGN_FEATURES,alternativa
+R019,errore,alternativa,gerarchico (07),HARD_DISC#DESIGN_FEATURES,alternativa
+R019,errore,alternativa,gerarchico + descrizioni (08),HARD_DISC#DESIGN_FEATURES,alternativa
+R020,errore,alternativa,gerarchico (07),LAPTOP#OPERATION_PERFORMANCE,alternativa
+R020,errore,alternativa,gerarchico + descrizioni (08),POWER_SUPPLY#OPERATION_PERFORMANCE,alternativa
+R021,controllo,gold,gerarchico (07),LAPTOP#GENERAL,gold
+R021,controllo,gold,gerarchico + descrizioni (08),LAPTOP#GENERAL,gold
+R022,errore,alternativa,gerarchico (07),LAPTOP#DESIGN_FEATURES,alternativa
+R022,errore,alternativa,gerarchico + descrizioni (08),LAPTOP#DESIGN_FEATURES,alternativa
+R023,controllo,entrambe,gerarchico (07),MULTIMEDIA_DEVICES#OPERATION_PERFORMANCE,gold
+R023,controllo,entrambe,gerarchico + descrizioni (08),MULTIMEDIA_DEVICES#OPERATION_PERFORMANCE,gold
+R024,errore,alternativa,gerarchico (07),DISPLAY#GENERAL,alternativa
+R024,errore,alternativa,gerarchico + descrizioni (08),DISPLAY#GENERAL,alternativa
+R025,errore,alternativa,gerarchico (07),KEYBOARD#OPERATION_PERFORMANCE,alternativa
+R025,errore,alternativa,gerarchico + descrizioni (08),KEYBOARD#OPERATION_PERFORMANCE,alternativa
+R026,errore,gold,gerarchico (07),KEYBOARD#GENERAL,alternativa
+R026,errore,gold,gerarchico + descrizioni (08),KEYBOARD#GENERAL,alternativa
+R027,errore,alternativa,gerarchico (07),LAPTOP#GENERAL,alternativa
+R027,errore,alternativa,gerarchico + descrizioni (08),LAPTOP#GENERAL,alternativa
+R028,errore,alternativa,gerarchico (07),MEMORY#OPERATION_PERFORMANCE,alternativa
+R028,errore,alternativa,gerarchico + descrizioni (08),MEMORY#OPERATION_PERFORMANCE,alternativa
+R029,errore,alternativa,gerarchico (07),HARD_DISC#OPERATION_PERFORMANCE,alternativa
+R029,errore,alternativa,gerarchico + descrizioni (08),HARD_DISC#GENERAL,gold
+R030,controllo,gold,gerarchico (07),LAPTOP#OPERATION_PERFORMANCE,gold
+R030,controllo,gold,gerarchico + descrizioni (08),LAPTOP#OPERATION_PERFORMANCE,gold
+R031,errore,gold,gerarchico (07),DISPLAY#DESIGN_FEATURES,alternativa
+R031,errore,gold,gerarchico + descrizioni (08),DISPLAY#OPERATION_PERFORMANCE,gold
+R032,errore,alternativa,gerarchico (07),LAPTOP#OPERATION_PERFORMANCE,alternativa
+R032,errore,alternativa,gerarchico + descrizioni (08),LAPTOP#OPERATION_PERFORMANCE,alternativa
+R033,errore,alternativa,gerarchico (07),SUPPORT#GENERAL,alternativa
+R033,errore,alternativa,gerarchico + descrizioni (08),SUPPORT#GENERAL,alternativa
+R034,errore,gold,gerarchico (07),GRAPHICS#GENERAL,alternativa
+R034,errore,gold,gerarchico + descrizioni (08),GRAPHICS#GENERAL,alternativa
+R035,controllo,gold,gerarchico (07),SUPPORT#GENERAL,gold
+R035,controllo,gold,gerarchico + descrizioni (08),SUPPORT#GENERAL,gold
+R036,controllo,gold,gerarchico (07),LAPTOP#QUALITY,gold
+R036,controllo,gold,gerarchico + descrizioni (08),LAPTOP#QUALITY,gold
+R037,controllo,gold,gerarchico (07),LAPTOP#GENERAL,gold
+R037,controllo,gold,gerarchico + descrizioni (08),LAPTOP#GENERAL,gold
+R038,errore,alternativa,gerarchico (07),SOFTWARE#USABILITY,alternativa
+R038,errore,alternativa,gerarchico + descrizioni (08),OS#USABILITY,alternativa
+R039,errore,gold,gerarchico (07),BATTERY#GENERAL,alternativa
+R039,errore,gold,gerarchico + descrizioni (08),BATTERY#OPERATION_PERFORMANCE,gold
+R040,errore,alternativa,gerarchico (07),LAPTOP#USABILITY,alternativa
+R040,errore,alternativa,gerarchico + descrizioni (08),LAPTOP#USABILITY,alternativa
+R041,controllo,gold,gerarchico (07),LAPTOP#PRICE,gold
+R041,controllo,gold,gerarchico + descrizioni (08),LAPTOP#PRICE,gold
+R042,errore,alternativa,gerarchico (07),LAPTOP#OPERATION_PERFORMANCE,alternativa
+R042,errore,alternativa,gerarchico + descrizioni (08),LAPTOP#GENERAL,gold
+R043,controllo,entrambe,gerarchico (07),SUPPORT#GENERAL,gold
+R043,controllo,entrambe,gerarchico + descrizioni (08),SUPPORT#GENERAL,gold
+R044,errore,entrambe,gerarchico (07),LAPTOP#OPERATION_PERFORMANCE,alternativa
+R044,errore,entrambe,gerarchico + descrizioni (08),LAPTOP#PRICE,gold
+R045,errore,alternativa,gerarchico (07),KEYBOARD#GENERAL,alternativa
+R045,errore,alternativa,gerarchico + descrizioni (08),KEYBOARD#GENERAL,alternativa
+R046,errore,alternativa,gerarchico (07),LAPTOP#OPERATION_PERFORMANCE,alternativa
+R046,errore,alternativa,gerarchico + descrizioni (08),LAPTOP#OPERATION_PERFORMANCE,alternativa
+R047,errore,alternativa,gerarchico (07),MULTIMEDIA_DEVICES#GENERAL,alternativa
+R047,errore,alternativa,gerarchico + descrizioni (08),MULTIMEDIA_DEVICES#GENERAL,alternativa
+R048,errore,gold,gerarchico (07),DISPLAY#DESIGN_FEATURES,alternativa
+R048,errore,gold,gerarchico + descrizioni (08),DISPLAY#DESIGN_FEATURES,alternativa
+R049,errore,alternativa,gerarchico (07),PORTS#GENERAL,alternativa
+R049,errore,alternativa,gerarchico + descrizioni (08),PORTS#GENERAL,alternativa
+R050,errore,gold,gerarchico (07),HARD_DISC#GENERAL,alternativa
+R050,errore,gold,gerarchico + descrizioni (08),HARD_DISC#GENERAL,alternativa
+R051,errore,gold,gerarchico (07),MULTIMEDIA_DEVICES#GENERAL,alternativa
+R051,errore,gold,gerarchico + descrizioni (08),MULTIMEDIA_DEVICES#OPERATION_PERFORMANCE,gold
+R052,errore,entrambe,gerarchico (07),LAPTOP#GENERAL,alternativa
+R052,errore,entrambe,gerarchico + descrizioni (08),LAPTOP#GENERAL,alternativa
+R053,errore,entrambe,gerarchico (07),KEYBOARD#DESIGN_FEATURES,alternativa
+R053,errore,entrambe,gerarchico + descrizioni (08),KEYBOARD#DESIGN_FEATURES,alternativa
+R054,errore,alternativa,gerarchico (07),LAPTOP#QUALITY,alternativa
+R054,errore,alternativa,gerarchico + descrizioni (08),LAPTOP#QUALITY,alternativa
+R055,controllo,gold,gerarchico (07),LAPTOP#GENERAL,gold
+R055,controllo,gold,gerarchico + descrizioni (08),LAPTOP#GENERAL,gold
+R056,errore,alternativa,gerarchico (07),LAPTOP#GENERAL,alternativa
+R056,errore,alternativa,gerarchico + descrizioni (08),LAPTOP#GENERAL,alternativa
+R057,errore,gold,gerarchico (07),SUPPORT#GENERAL,alternativa
+R057,errore,gold,gerarchico + descrizioni (08),SUPPORT#GENERAL,alternativa
+R058,controllo,gold,gerarchico (07),LAPTOP#GENERAL,gold
+R058,controllo,gold,gerarchico + descrizioni (08),LAPTOP#GENERAL,gold
+R059,controllo,entrambe,gerarchico (07),MULTIMEDIA_DEVICES#OPERATION_PERFORMANCE,gold
+R059,controllo,entrambe,gerarchico + descrizioni (08),MULTIMEDIA_DEVICES#OPERATION_PERFORMANCE,gold
+R060,controllo,gold,gerarchico (07),LAPTOP#OPERATION_PERFORMANCE,gold
+R060,controllo,gold,gerarchico + descrizioni (08),LAPTOP#OPERATION_PERFORMANCE,gold
+R061,errore,gold,gerarchico (07),KEYBOARD#OPERATION_PERFORMANCE,alternativa
+R061,errore,gold,gerarchico + descrizioni (08),KEYBOARD#OPERATION_PERFORMANCE,alternativa
+R062,controllo,entrambe,gerarchico (07),LAPTOP#GENERAL,gold
+R062,controllo,entrambe,gerarchico + descrizioni (08),LAPTOP#GENERAL,gold
+R063,errore,alternativa,gerarchico (07),LAPTOP#PRICE,alternativa
+R063,errore,alternativa,gerarchico + descrizioni (08),LAPTOP#PRICE,alternativa
+R064,errore,entrambe,gerarchico (07),KEYBOARD#USABILITY,alternativa
+R064,errore,entrambe,gerarchico + descrizioni (08),KEYBOARD#USABILITY,alternativa
+R065,errore,entrambe,gerarchico (07),KEYBOARD#GENERAL,alternativa
+R065,errore,entrambe,gerarchico + descrizioni (08),KEYBOARD#GENERAL,alternativa
+R066,controllo,gold,gerarchico (07),PORTS#CONNECTIVITY,gold
+R066,controllo,gold,gerarchico + descrizioni (08),PORTS#CONNECTIVITY,gold
+R067,controllo,alternativa,gerarchico (07),BATTERY#OPERATION_PERFORMANCE,gold
+R067,controllo,alternativa,gerarchico + descrizioni (08),BATTERY#OPERATION_PERFORMANCE,gold
+R068,errore,alternativa,gerarchico (07),LAPTOP#USABILITY,alternativa
+R068,errore,alternativa,gerarchico + descrizioni (08),LAPTOP#USABILITY,alternativa
+R069,controllo,alternativa,gerarchico (07),DISPLAY#GENERAL,gold
+R069,controllo,alternativa,gerarchico + descrizioni (08),DISPLAY#GENERAL,gold
+R070,controllo,gold,gerarchico (07),LAPTOP#QUALITY,gold
+R070,controllo,gold,gerarchico + descrizioni (08),LAPTOP#QUALITY,gold
+R071,errore,gold,gerarchico (07),KEYBOARD#OPERATION_PERFORMANCE,alternativa
+R071,errore,gold,gerarchico + descrizioni (08),KEYBOARD#OPERATION_PERFORMANCE,alternativa
+R072,errore,gold,gerarchico (07),LAPTOP#DESIGN_FEATURES,alternativa
+R072,errore,gold,gerarchico + descrizioni (08),LAPTOP#DESIGN_FEATURES,alternativa
+R073,errore,alternativa,gerarchico (07),LAPTOP#OPERATION_PERFORMANCE,alternativa
+R073,errore,alternativa,gerarchico + descrizioni (08),LAPTOP#OPERATION_PERFORMANCE,alternativa
+R074,errore,entrambe,gerarchico (07),DISPLAY#GENERAL,alternativa
+R074,errore,entrambe,gerarchico + descrizioni (08),MULTIMEDIA_DEVICES#GENERAL,alternativa
+R075,controllo,gold,gerarchico (07),LAPTOP#PRICE,gold
+R075,controllo,gold,gerarchico + descrizioni (08),LAPTOP#PRICE,gold
+R076,errore,alternativa,gerarchico (07),LAPTOP#GENERAL,alternativa
+R076,errore,alternativa,gerarchico + descrizioni (08),LAPTOP#OPERATION_PERFORMANCE,altro
+R077,controllo,entrambe,gerarchico (07),MULTIMEDIA_DEVICES#OPERATION_PERFORMANCE,gold
+R077,controllo,entrambe,gerarchico + descrizioni (08),MULTIMEDIA_DEVICES#OPERATION_PERFORMANCE,gold
+R078,errore,alternativa,gerarchico (07),BATTERY#QUALITY,alternativa
+R078,errore,alternativa,gerarchico + descrizioni (08),BATTERY#QUALITY,alternativa
+R079,errore,gold,gerarchico (07),DISPLAY#OPERATION_PERFORMANCE,alternativa
+R079,errore,gold,gerarchico + descrizioni (08),DISPLAY#OPERATION_PERFORMANCE,alternativa
+R080,controllo,gold,gerarchico (07),OS#GENERAL,gold
+R080,controllo,gold,gerarchico + descrizioni (08),OS#GENERAL,gold
+R081,controllo,gold,gerarchico (07),LAPTOP#GENERAL,gold
+R081,controllo,gold,gerarchico + descrizioni (08),LAPTOP#GENERAL,gold
+R082,errore,alternativa,gerarchico (07),LAPTOP#QUALITY,alternativa
+R082,errore,alternativa,gerarchico + descrizioni (08),LAPTOP#OPERATION_PERFORMANCE,altro
+R083,errore,entrambe,gerarchico (07),KEYBOARD#GENERAL,alternativa
+R083,errore,entrambe,gerarchico + descrizioni (08),KEYBOARD#DESIGN_FEATURES,altro
+R084,errore,entrambe,gerarchico (07),LAPTOP#DESIGN_FEATURES,alternativa
+R084,errore,entrambe,gerarchico + descrizioni (08),LAPTOP#DESIGN_FEATURES,alternativa
+R085,errore,alternativa,gerarchico (07),LAPTOP#GENERAL,alternativa
+R085,errore,alternativa,gerarchico + descrizioni (08),LAPTOP#GENERAL,alternativa
+R086,controllo,alternativa,gerarchico (07),LAPTOP#GENERAL,gold
+R086,controllo,alternativa,gerarchico + descrizioni (08),LAPTOP#GENERAL,gold
+R087,errore,entrambe,gerarchico (07),DISPLAY#USABILITY,alternativa
+R087,errore,entrambe,gerarchico + descrizioni (08),DISPLAY#USABILITY,alternativa
+R088,errore,alternativa,gerarchico (07),LAPTOP#PRICE,alternativa
+R088,errore,alternativa,gerarchico + descrizioni (08),COMPANY#PRICE,alternativa
+R089,errore,gold,gerarchico (07),LAPTOP#OPERATION_PERFORMANCE,alternativa
+R089,errore,gold,gerarchico + descrizioni (08),LAPTOP#OPERATION_PERFORMANCE,alternativa
+R090,errore,alternativa,gerarchico (07),HARD_DISC#USABILITY,alternativa
+R090,errore,alternativa,gerarchico + descrizioni (08),HARD_DISC#USABILITY,alternativa
+R091,errore,alternativa,gerarchico (07),LAPTOP#GENERAL,alternativa
+R091,errore,alternativa,gerarchico + descrizioni (08),LAPTOP#GENERAL,alternativa
+R092,errore,entrambe,gerarchico (07),LAPTOP#PRICE,alternativa
+R092,errore,entrambe,gerarchico + descrizioni (08),LAPTOP#PRICE,alternativa
+R093,controllo,alternativa,gerarchico (07),LAPTOP#GENERAL,gold
+R093,controllo,alternativa,gerarchico + descrizioni (08),LAPTOP#GENERAL,gold
+R094,errore,gold,gerarchico (07),LAPTOP#QUALITY,alternativa
+R094,errore,gold,gerarchico + descrizioni (08),LAPTOP#QUALITY,alternativa
+R095,controllo,gold,gerarchico (07),PORTS#OPERATION_PERFORMANCE,gold
+R095,controllo,gold,gerarchico + descrizioni (08),PORTS#CONNECTIVITY,altro
+R096,errore,gold,gerarchico (07),LAPTOP#DESIGN_FEATURES,alternativa
+R096,errore,gold,gerarchico + descrizioni (08),LAPTOP#DESIGN_FEATURES,alternativa
+R097,controllo,entrambe,gerarchico (07),POWER_SUPPLY#DESIGN_FEATURES,gold
+R097,controllo,entrambe,gerarchico + descrizioni (08),POWER_SUPPLY#DESIGN_FEATURES,gold
+R098,controllo,entrambe,gerarchico (07),LAPTOP#GENERAL,gold
+R098,controllo,entrambe,gerarchico + descrizioni (08),COMPANY#GENERAL,gold
+R099,errore,gold,gerarchico (07),DISPLAY#DESIGN_FEATURES,alternativa
+R099,errore,gold,gerarchico + descrizioni (08),DISPLAY#OPERATION_PERFORMANCE,altro
+R100,controllo,entrambe,gerarchico (07),DISPLAY#GENERAL,gold
+R100,controllo,entrambe,gerarchico + descrizioni (08),DISPLAY#GENERAL,gold
+R101,controllo,gold,gerarchico (07),LAPTOP#PRICE,gold
+R101,controllo,gold,gerarchico + descrizioni (08),LAPTOP#PRICE,gold
+R102,errore,entrambe,gerarchico (07),LAPTOP#OPERATION_PERFORMANCE,alternativa
+R102,errore,entrambe,gerarchico + descrizioni (08),LAPTOP#OPERATION_PERFORMANCE,alternativa
+R103,controllo,gold,gerarchico (07),LAPTOP#OPERATION_PERFORMANCE,gold
+R103,controllo,gold,gerarchico + descrizioni (08),LAPTOP#PRICE,alternativa
+R104,controllo,entrambe,gerarchico (07),SOFTWARE#OPERATION_PERFORMANCE,gold
+R104,controllo,entrambe,gerarchico + descrizioni (08),SOFTWARE#OPERATION_PERFORMANCE,gold
+R105,errore,alternativa,gerarchico (07),DISPLAY#DESIGN_FEATURES,alternativa
+R105,errore,alternativa,gerarchico + descrizioni (08),DISPLAY#GENERAL,gold
+R106,errore,gold,gerarchico (07),LAPTOP#PRICE,alternativa
+R106,errore,gold,gerarchico + descrizioni (08),LAPTOP#GENERAL,gold
+R107,errore,entrambe,gerarchico (07),LAPTOP#OPERATION_PERFORMANCE,alternativa
+R107,errore,entrambe,gerarchico + descrizioni (08),LAPTOP#OPERATION_PERFORMANCE,alternativa
+R108,errore,gold,gerarchico (07),DISPLAY#GENERAL,alternativa
+R108,errore,gold,gerarchico + descrizioni (08),DISPLAY#GENERAL,alternativa
+R109,errore,gold,gerarchico (07),LAPTOP#OPERATION_PERFORMANCE,alternativa
+R109,errore,gold,gerarchico + descrizioni (08),LAPTOP#OPERATION_PERFORMANCE,alternativa
+R110,controllo,alternativa,gerarchico (07),MULTIMEDIA_DEVICES#DESIGN_FEATURES,gold
+R110,controllo,alternativa,gerarchico + descrizioni (08),MULTIMEDIA_DEVICES#DESIGN_FEATURES,gold
+R111,errore,nessuna,gerarchico (07),LAPTOP#PORTABILITY,alternativa
+R111,errore,nessuna,gerarchico + descrizioni (08),LAPTOP#USABILITY,gold
+R112,errore,gold,gerarchico (07),LAPTOP#DESIGN_FEATURES,alternativa
+R112,errore,gold,gerarchico + descrizioni (08),LAPTOP#DESIGN_FEATURES,alternativa
+R113,errore,alternativa,gerarchico (07),LAPTOP#PRICE,alternativa
+R113,errore,alternativa,gerarchico + descrizioni (08),LAPTOP#PRICE,alternativa
+R114,errore,alternativa,gerarchico (07),MULTIMEDIA_DEVICES#OPERATION_PERFORMANCE,alternativa
+R114,errore,alternativa,gerarchico + descrizioni (08),MULTIMEDIA_DEVICES#OPERATION_PERFORMANCE,alternativa
+R115,errore,gold,gerarchico (07),LAPTOP#DESIGN_FEATURES,alternativa
+R115,errore,gold,gerarchico + descrizioni (08),LAPTOP#USABILITY,gold
+R116,errore,gold,gerarchico (07),PORTS#DESIGN_FEATURES,alternativa
+R116,errore,gold,gerarchico + descrizioni (08),PORTS#DESIGN_FEATURES,alternativa
+R117,errore,alternativa,gerarchico (07),DISPLAY#QUALITY,alternativa
+R117,errore,alternativa,gerarchico + descrizioni (08),DISPLAY#OPERATION_PERFORMANCE,altro
+R118,errore,gold,gerarchico (07),LAPTOP#DESIGN_FEATURES,alternativa
+R118,errore,gold,gerarchico + descrizioni (08),LAPTOP#DESIGN_FEATURES,alternativa
+R119,errore,alternativa,gerarchico (07),LAPTOP#OPERATION_PERFORMANCE,alternativa
+R119,errore,alternativa,gerarchico + descrizioni (08),LAPTOP#OPERATION_PERFORMANCE,alternativa
+R120,errore,gold,gerarchico (07),SOFTWARE#QUALITY,alternativa
+R120,errore,gold,gerarchico + descrizioni (08),SOFTWARE#OPERATION_PERFORMANCE,gold
+R121,errore,alternativa,gerarchico (07),MEMORY#USABILITY,alternativa
+R121,errore,alternativa,gerarchico + descrizioni (08),MEMORY#USABILITY,alternativa
+R122,errore,alternativa,gerarchico (07),MULTIMEDIA_DEVICES#OPERATION_PERFORMANCE,alternativa
+R122,errore,alternativa,gerarchico + descrizioni (08),MULTIMEDIA_DEVICES#OPERATION_PERFORMANCE,alternativa
+R123,errore,entrambe,gerarchico (07),SHIPPING#GENERAL,alternativa
+R123,errore,entrambe,gerarchico + descrizioni (08),SHIPPING#GENERAL,alternativa
+R124,errore,gold,gerarchico (07),PORTS#GENERAL,alternativa
+R124,errore,gold,gerarchico + descrizioni (08),PORTS#OPERATION_PERFORMANCE,gold
+R125,errore,entrambe,gerarchico (07),LAPTOP#OPERATION_PERFORMANCE,alternativa
+R125,errore,entrambe,gerarchico + descrizioni (08),LAPTOP#USABILITY,altro
+R126,controllo,gold,gerarchico (07),LAPTOP#OPERATION_PERFORMANCE,gold
+R126,controllo,gold,gerarchico + descrizioni (08),LAPTOP#OPERATION_PERFORMANCE,gold
+R127,errore,alternativa,gerarchico (07),BATTERY#OPERATION_PERFORMANCE,alternativa
+R127,errore,alternativa,gerarchico + descrizioni (08),BATTERY#OPERATION_PERFORMANCE,alternativa
+R128,errore,alternativa,gerarchico (07),DISPLAY#GENERAL,alternativa
+R128,errore,alternativa,gerarchico + descrizioni (08),DISPLAY#GENERAL,alternativa
+R129,errore,gold,gerarchico (07),LAPTOP#OPERATION_PERFORMANCE,alternativa
+R129,errore,gold,gerarchico + descrizioni (08),LAPTOP#OPERATION_PERFORMANCE,alternativa
+R130,controllo,gold,gerarchico (07),LAPTOP#QUALITY,gold
+R130,controllo,gold,gerarchico + descrizioni (08),LAPTOP#QUALITY,gold
+R131,errore,gold,gerarchico (07),LAPTOP#GENERAL,alternativa
+R131,errore,gold,gerarchico + descrizioni (08),LAPTOP#GENERAL,alternativa
+R132,controllo,nessuna,gerarchico (07),LAPTOP#DESIGN_FEATURES,gold
+R132,controllo,nessuna,gerarchico + descrizioni (08),LAPTOP#DESIGN_FEATURES,gold
+R133,errore,alternativa,gerarchico (07),LAPTOP#GENERAL,alternativa
+R133,errore,alternativa,gerarchico + descrizioni (08),LAPTOP#GENERAL,alternativa
+R134,errore,alternativa,gerarchico (07),LAPTOP#PRICE,alternativa
+R134,errore,alternativa,gerarchico + descrizioni (08),LAPTOP#PRICE,alternativa
+R135,errore,alternativa,gerarchico (07),LAPTOP#GENERAL,alternativa
+R135,errore,alternativa,gerarchico + descrizioni (08),LAPTOP#GENERAL,alternativa
+R136,errore,gold,gerarchico (07),LAPTOP#GENERAL,alternativa
+R136,errore,gold,gerarchico + descrizioni (08),LAPTOP#GENERAL,alternativa
+R137,errore,gold,gerarchico (07),DISPLAY#DESIGN_FEATURES,alternativa
+R137,errore,gold,gerarchico + descrizioni (08),DISPLAY#DESIGN_FEATURES,alternativa
+R138,errore,gold,gerarchico (07),SHIPPING#GENERAL,alternativa
+R138,errore,gold,gerarchico + descrizioni (08),SHIPPING#GENERAL,alternativa
+R139,errore,alternativa,gerarchico (07),LAPTOP#USABILITY,alternativa
+R139,errore,alternativa,gerarchico + descrizioni (08),LAPTOP#USABILITY,alternativa
+R140,errore,entrambe,gerarchico (07),SOFTWARE#USABILITY,alternativa
+R140,errore,entrambe,gerarchico + descrizioni (08),SOFTWARE#USABILITY,alternativa
+R141,errore,gold,gerarchico (07),LAPTOP#DESIGN_FEATURES,alternativa
+R141,errore,gold,gerarchico + descrizioni (08),LAPTOP#QUALITY,gold
+R142,errore,gold,gerarchico (07),LAPTOP#DESIGN_FEATURES,alternativa
+R142,errore,gold,gerarchico + descrizioni (08),LAPTOP#DESIGN_FEATURES,alternativa
+R143,errore,alternativa,gerarchico (07),LAPTOP#GENERAL,alternativa
+R143,errore,alternativa,gerarchico + descrizioni (08),LAPTOP#GENERAL,alternativa
+R144,errore,gold,gerarchico (07),LAPTOP#GENERAL,alternativa
+R144,errore,gold,gerarchico + descrizioni (08),LAPTOP#GENERAL,alternativa
+R145,errore,entrambe,gerarchico (07),DISPLAY#OPERATION_PERFORMANCE,alternativa
+R145,errore,entrambe,gerarchico + descrizioni (08),DISPLAY#QUALITY,gold
+R146,errore,alternativa,gerarchico (07),SHIPPING#QUALITY,alternativa
+R146,errore,alternativa,gerarchico + descrizioni (08),SHIPPING#QUALITY,alternativa
+R147,controllo,alternativa,gerarchico (07),LAPTOP#DESIGN_FEATURES,gold
+R147,controllo,alternativa,gerarchico + descrizioni (08),LAPTOP#DESIGN_FEATURES,gold
+R148,errore,alternativa,gerarchico (07),POWER_SUPPLY#OPERATION_PERFORMANCE,alternativa
+R148,errore,alternativa,gerarchico + descrizioni (08),POWER_SUPPLY#OPERATION_PERFORMANCE,alternativa
+R149,errore,alternativa,gerarchico (07),PORTS#OPERATION_PERFORMANCE,alternativa
+R149,errore,alternativa,gerarchico + descrizioni (08),PORTS#OPERATION_PERFORMANCE,alternativa
+R150,errore,entrambe,gerarchico (07),CPU#OPERATION_PERFORMANCE,alternativa
+R150,errore,entrambe,gerarchico + descrizioni (08),CPU#OPERATION_PERFORMANCE,alternativa
+R151,errore,gold,gerarchico (07),SUPPORT#GENERAL,alternativa
+R151,errore,gold,gerarchico + descrizioni (08),SUPPORT#GENERAL,alternativa
+R152,errore,entrambe,gerarchico (07),OS#USABILITY,alternativa
+R152,errore,entrambe,gerarchico + descrizioni (08),OS#USABILITY,alternativa
+R153,controllo,gold,gerarchico (07),LAPTOP#GENERAL,gold
+R153,controllo,gold,gerarchico + descrizioni (08),LAPTOP#GENERAL,gold
+R154,errore,alternativa,gerarchico (07),LAPTOP#OPERATION_PERFORMANCE,alternativa
+R154,errore,alternativa,gerarchico + descrizioni (08),LAPTOP#DESIGN_FEATURES,altro
+R155,errore,nessuna,gerarchico (07),LAPTOP#OPERATION_PERFORMANCE,alternativa
+R155,errore,nessuna,gerarchico + descrizioni (08),LAPTOP#CONNECTIVITY,altro
+R156,controllo,gold,gerarchico (07),POWER_SUPPLY#DESIGN_FEATURES,gold
+R156,controllo,gold,gerarchico + descrizioni (08),POWER_SUPPLY#DESIGN_FEATURES,gold
+R157,errore,gold,gerarchico (07),OPTICAL_DRIVES#OPERATION_PERFORMANCE,alternativa
+R157,errore,gold,gerarchico + descrizioni (08),OPTICAL_DRIVES#OPERATION_PERFORMANCE,alternativa
+R158,errore,entrambe,gerarchico (07),LAPTOP#GENERAL,alternativa
+R158,errore,entrambe,gerarchico + descrizioni (08),SHIPPING#GENERAL,alternativa
+R159,errore,alternativa,gerarchico (07),KEYBOARD#OPERATION_PERFORMANCE,alternativa
+R159,errore,alternativa,gerarchico + descrizioni (08),KEYBOARD#OPERATION_PERFORMANCE,alternativa
+R160,controllo,entrambe,gerarchico (07),LAPTOP#DESIGN_FEATURES,gold
+R160,controllo,entrambe,gerarchico + descrizioni (08),LAPTOP#DESIGN_FEATURES,gold
