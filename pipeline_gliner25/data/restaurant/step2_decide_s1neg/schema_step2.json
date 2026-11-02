@@ -1,0 +1,59 @@
+{
+  "stage": 2,
+  "model_family": "GLiNER2.5-Decide",
+  "tasks": {
+    "linked": [
+      "yes",
+      "no"
+    ],
+    "category": [
+      "AMBIENCE#GENERAL",
+      "DRINKS#PRICES",
+      "DRINKS#QUALITY",
+      "DRINKS#STYLE_OPTIONS",
+      "FOOD#GENERAL",
+      "FOOD#PRICES",
+      "FOOD#QUALITY",
+      "FOOD#STYLE_OPTIONS",
+      "LOCATION#GENERAL",
+      "RESTAURANT#GENERAL",
+      "RESTAURANT#MISCELLANEOUS",
+      "RESTAURANT#PRICES",
+      "SERVICE#GENERAL"
+    ],
+    "sentiment": [
+      "negative",
+      "neutral",
+      "positive"
+    ]
+  },
+  "markers": {
+    "aspect": [
+      "ASP_B",
+      "ASP_E"
+    ],
+    "opinion": [
+      "OPI_B",
+      "OPI_E"
+    ]
+  },
+  "input_prefix": "[ASP-NULL] [OPI-NULL] ",
+  "asp_null": "[ASP-NULL]",
+  "opi_null": "[OPI-NULL]",
+  "multi_label_policy": "most_frequent_train",
+  "category_counts_train": {
+    "RESTAURANT#GENERAL": 382,
+    "SERVICE#GENERAL": 467,
+    "FOOD#QUALITY": 857,
+    "FOOD#STYLE_OPTIONS": 126,
+    "DRINKS#STYLE_OPTIONS": 31,
+    "DRINKS#PRICES": 17,
+    "RESTAURANT#PRICES": 73,
+    "AMBIENCE#GENERAL": 293,
+    "RESTAURANT#MISCELLANEOUS": 92,
+    "FOOD#PRICES": 81,
+    "LOCATION#GENERAL": 25,
+    "DRINKS#QUALITY": 38
+  },
+  "split_tasks_dir": "data_splittasks"
+}

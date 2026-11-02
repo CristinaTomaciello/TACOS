@@ -1,0 +1,73 @@
+{
+  "created_utc": "2026-11-02T17:42:41.096818+00:00",
+  "domain": "restaurant",
+  "source_dir": "/content/drive/MyDrive/tesi_colab/pipeline_gliner25/data/restaurant/step2_decide",
+  "stage1_checkpoint": "/content/drive/MyDrive/tesi_colab/pipeline_gliner25/results_step1/restaurant/seed_42/training/best",
+  "stage1_threshold": 0.2,
+  "candidate_generation": "relazione ∪ prodotto cartesiano delle entita' (NULL compreso, (NULL, NULL) escluso), come la pipeline _cart",
+  "new_negative_definition": "stringhe (aspetto, opinione) non annotate e non gia' tra i candidati originali; tutte le occorrenze (max MAX_COMBOS)",
+  "variant": "economica: Stage 1 addestrato sul TRAIN stesso (nessun k-fold)",
+  "max_combos": 4,
+  "rebalance_ea_io": true,
+  "ea_io_neg_ratio": 2.0,
+  "seed": 42,
+  "new_negative_stats": {
+    "train": {
+      "candidates": 6808,
+      "new_negative_pairs": 872,
+      "wrong_already_in_original": 3652,
+      "correct": 2240,
+      "not_found_in_text": 44
+    },
+    "dev": {
+      "candidates": 670,
+      "correct": 202,
+      "wrong_already_in_original": 329,
+      "new_negative_pairs": 134,
+      "not_found_in_text": 5
+    }
+  },
+  "rebalance_stats": {
+    "train": {
+      "EA_IO_positives": 203,
+      "EA_IO_neg_original": 1360,
+      "EA_IO_neg_new": 112,
+      "dropped_original": 989,
+      "dropped_new": 77,
+      "EA_IO_neg_kept": 406
+    },
+    "dev": {
+      "EA_IO_positives": 25,
+      "EA_IO_neg_original": 144,
+      "EA_IO_neg_new": 26,
+      "dropped_original": 103,
+      "dropped_new": 17,
+      "EA_IO_neg_kept": 50
+    }
+  },
+  "output_stats": {
+    "train": {
+      "examples": 8620,
+      "linked_examples": 6196,
+      "linked_yes": 2424,
+      "linked_no": 3772,
+      "classification_examples": 2424,
+      "original_linked_examples": 6362,
+      "original_linked_yes": 2424
+    },
+    "dev": {
+      "examples": 890,
+      "linked_examples": 639,
+      "linked_yes": 251,
+      "linked_no": 388,
+      "classification_examples": 251,
+      "original_linked_examples": 622,
+      "original_linked_yes": 251
+    }
+  },
+  "files_sha256": {
+    "dev.jsonl": "ab87f934b2cc716fad969bd54485556be5271becae8ee698f5c8efc8bdd31f9f",
+    "test.jsonl": "95fdb825f0694745e49354f36214837a5247317c7029260f3aeb31f88b1f5169",
+    "train.jsonl": "08ef3b646cc3aa777fad2c4eb0eae9070b3b9f66f1f5d4ed6d9599a7f9c23019"
+  }
+}
