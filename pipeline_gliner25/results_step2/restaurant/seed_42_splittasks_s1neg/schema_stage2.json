@@ -1,0 +1,58 @@
+{
+  "json_structures": [],
+  "classifications": [
+    {
+      "task": "linked",
+      "labels": [
+        "yes",
+        "no"
+      ],
+      "multi_label": false,
+      "cls_threshold": 0.5,
+      "true_label": [
+        "N/A"
+      ]
+    },
+    {
+      "task": "category",
+      "labels": [
+        "AMBIENCE#GENERAL",
+        "DRINKS#PRICES",
+        "DRINKS#QUALITY",
+        "DRINKS#STYLE_OPTIONS",
+        "FOOD#GENERAL",
+        "FOOD#PRICES",
+        "FOOD#QUALITY",
+        "FOOD#STYLE_OPTIONS",
+        "LOCATION#GENERAL",
+        "RESTAURANT#GENERAL",
+        "RESTAURANT#MISCELLANEOUS",
+        "RESTAURANT#PRICES",
+        "SERVICE#GENERAL"
+      ],
+      "multi_label": false,
+      "cls_threshold": 0.5,
+      "true_label": [
+        "N/A"
+      ]
+    },
+    {
+      "task": "sentiment",
+      "labels": [
+        "negative",
+        "neutral",
+        "positive"
+      ],
+      "multi_label": false,
+      "cls_threshold": 0.5,
+      "true_label": [
+        "N/A"
+      ]
+    }
+  ],
+  "entities": {},
+  "relations": [],
+  "json_descriptions": {},
+  "entity_descriptions": {},
+  "relation_descriptions": {}
+}

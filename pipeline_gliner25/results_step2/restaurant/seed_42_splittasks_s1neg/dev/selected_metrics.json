@@ -1,0 +1,36 @@
+{
+  "threshold": 0.5,
+  "metrics": {
+    "threshold": 0.5,
+    "linked": {
+      "precision": 0.9,
+      "recall": 0.9322709163346613,
+      "f1": 0.9158512720156555,
+      "tp": 234,
+      "n_pred": 260,
+      "n_gold": 251
+    },
+    "category_acc": 0.8247011952191236,
+    "category_acc_any": 0.8326693227091634,
+    "sentiment_acc": 0.9362549800796812,
+    "sentiment_acc_any": 0.9362549800796812,
+    "acos_gold": {
+      "precision": 0.8007968127490039,
+      "recall": 0.7730769230769231,
+      "f1": 0.7866927592954989,
+      "tp": 201,
+      "n_pred": 251,
+      "n_gold": 260
+    },
+    "acos_all": {
+      "precision": 0.7346153846153847,
+      "recall": 0.7346153846153847,
+      "f1": 0.7346153846153847,
+      "tp": 191,
+      "n_pred": 260,
+      "n_gold": 260
+    }
+  },
+  "mean_p_yes_valid": 0.9327406726510401,
+  "mean_p_yes_negative": 0.07159297164238367
+}
