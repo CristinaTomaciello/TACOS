@@ -1,0 +1,48 @@
+{
+  "threshold": 0.6,
+  "metrics": {
+    "threshold": 0.6,
+    "linked": {
+      "precision": 0.9298245614035088,
+      "recall": 0.8470319634703196,
+      "f1": 0.8864994026284349,
+      "tp": 371,
+      "n_pred": 399,
+      "n_gold": 438
+    },
+    "category_acc": 0.6552511415525114,
+    "category_acc_any": 0.6552511415525114,
+    "entity_acc": 0.8949771689497716,
+    "attribute_acc": 0.7168949771689498,
+    "sentiment_acc": 0.9315068493150684,
+    "sentiment_acc_any": 0.9315068493150684,
+    "category_acc_unconstrained": 0.6575342465753424,
+    "unconstrained_invalid_rate": 0.0045662100456621,
+    "acos_gold": {
+      "precision": 0.6278538812785388,
+      "recall": 0.6264236902050114,
+      "f1": 0.6271379703534777,
+      "tp": 275,
+      "n_pred": 438,
+      "n_gold": 439
+    },
+    "acos_gold_unconstrained": {
+      "precision": 0.6301369863013698,
+      "recall": 0.6287015945330297,
+      "f1": 0.629418472063854,
+      "tp": 276,
+      "n_pred": 438,
+      "n_gold": 439
+    },
+    "acos_all": {
+      "precision": 0.6340852130325815,
+      "recall": 0.5763097949886105,
+      "f1": 0.6038186157517901,
+      "tp": 253,
+      "n_pred": 399,
+      "n_gold": 439
+    }
+  },
+  "mean_p_yes_valid": 0.8342848243234364,
+  "mean_p_yes_negative": 0.06064947662146195
+}
