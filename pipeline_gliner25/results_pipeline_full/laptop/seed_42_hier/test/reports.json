@@ -1,0 +1,5397 @@
+{
+  "threshold": 0.5,
+  "marking_stats": {
+    "stage1_pairs": 1007,
+    "ambiguous_pairs": 21,
+    "combos_total": 42,
+    "not_found_in_text": 6
+  },
+  "reports": {
+    "cascade": {
+      "AO": {
+        "precision": 0.7790055248618785,
+        "recall": 0.6130434782608696,
+        "f1": 0.6861313868613139,
+        "tp": 705,
+        "n_pred": 905,
+        "n_gold": 1150
+      },
+      "ACO": {
+        "precision": 0.5303867403314917,
+        "recall": 0.41522491349480967,
+        "f1": 0.4657933042212518,
+        "tp": 480,
+        "n_pred": 905,
+        "n_gold": 1156
+      },
+      "AOS": {
+        "precision": 0.7270718232044199,
+        "recall": 0.5716768027801912,
+        "f1": 0.6400778210116732,
+        "tp": 658,
+        "n_pred": 905,
+        "n_gold": 1151
+      },
+      "ACOS": {
+        "precision": 0.5005524861878453,
+        "recall": 0.39186851211072665,
+        "f1": 0.43959243085880634,
+        "tp": 453,
+        "n_pred": 905,
+        "n_gold": 1156
+      },
+      "A-ENT-O": {
+        "precision": 0.7104972375690608,
+        "recall": 0.5591304347826087,
+        "f1": 0.6257907542579075,
+        "tp": 643,
+        "n_pred": 905,
+        "n_gold": 1150
+      },
+      "A-ATTR-O": {
+        "precision": 0.5734806629834254,
+        "recall": 0.44896193771626297,
+        "f1": 0.5036390101892285,
+        "tp": 519,
+        "n_pred": 905,
+        "n_gold": 1156
+      },
+      "breakdown_AO": {
+        "EA & EO": {
+          "precision": 0.7715289982425307,
+          "recall": 0.657185628742515,
+          "f1": 0.709781729991916,
+          "tp": 439,
+          "n_pred": 569,
+          "n_gold": 668
+        },
+        "IA & EO": {
+          "precision": 0.832,
+          "recall": 0.6265060240963856,
+          "f1": 0.7147766323024054,
+          "tp": 104,
+          "n_pred": 125,
+          "n_gold": 166
+        },
+        "EA & IO": {
+          "precision": 0.7843137254901961,
+          "recall": 0.47619047619047616,
+          "f1": 0.5925925925925926,
+          "tp": 120,
+          "n_pred": 153,
+          "n_gold": 252
+        },
+        "IA & IO": {
+          "precision": 0.7241379310344828,
+          "recall": 0.65625,
+          "f1": 0.6885245901639345,
+          "tp": 42,
+          "n_pred": 58,
+          "n_gold": 64
+        }
+      },
+      "breakdown_ACOS": {
+        "EA & EO": {
+          "precision": 0.5061511423550088,
+          "recall": 0.4298507462686567,
+          "f1": 0.4648910411622276,
+          "tp": 288,
+          "n_pred": 569,
+          "n_gold": 670
+        },
+        "IA & EO": {
+          "precision": 0.696,
+          "recall": 0.5178571428571429,
+          "f1": 0.5938566552901023,
+          "tp": 87,
+          "n_pred": 125,
+          "n_gold": 168
+        },
+        "EA & IO": {
+          "precision": 0.37254901960784315,
+          "recall": 0.2261904761904762,
+          "f1": 0.2814814814814815,
+          "tp": 57,
+          "n_pred": 153,
+          "n_gold": 252
+        },
+        "IA & IO": {
+          "precision": 0.3620689655172414,
+          "recall": 0.3181818181818182,
+          "f1": 0.33870967741935487,
+          "tp": 21,
+          "n_pred": 58,
+          "n_gold": 66
+        }
+      },
+      "category_errors_on_correct_pairs": {
+        "n_pairs_ao_correct": 705,
+        "category_exact": 480,
+        "entity_ok_attribute_wrong": 163,
+        "attribute_ok_entity_wrong": 39,
+        "both_wrong": 23,
+        "sentiment_ok": 658,
+        "rates": {
+          "category_exact": 0.6808510638297872,
+          "entity_ok_attribute_wrong": 0.23120567375886525,
+          "attribute_ok_entity_wrong": 0.05531914893617021,
+          "both_wrong": 0.032624113475177303,
+          "sentiment_ok": 0.9333333333333333
+        },
+        "entity_accuracy": 0.9120567375886525,
+        "attribute_accuracy": 0.7361702127659574
+      },
+      "macro_categories": {
+        "macro_f1_all": 0.2302694913283423,
+        "macro_f1_gold_categories": 0.2501693239122731,
+        "n_categories": 88,
+        "per_category": {
+          "BATTERY#DESIGN_FEATURES": {
+            "precision": 0.5,
+            "recall": 0.5,
+            "f1": 0.5,
+            "tp": 1,
+            "n_pred": 2,
+            "n_gold": 2
+          },
+          "BATTERY#GENERAL": {
+            "precision": 0.6111111111111112,
+            "recall": 0.5,
+            "f1": 0.55,
+            "tp": 11,
+            "n_pred": 18,
+            "n_gold": 22
+          },
+          "BATTERY#OPERATION_PERFORMANCE": {
+            "precision": 0.5,
+            "recall": 0.5,
+            "f1": 0.5,
+            "tp": 12,
+            "n_pred": 24,
+            "n_gold": 24
+          },
+          "BATTERY#QUALITY": {
+            "precision": 1.0,
+            "recall": 0.125,
+            "f1": 0.2222222222222222,
+            "tp": 1,
+            "n_pred": 1,
+            "n_gold": 8
+          },
+          "COMPANY#GENERAL": {
+            "precision": 0.6,
+            "recall": 0.1875,
+            "f1": 0.2857142857142857,
+            "tp": 3,
+            "n_pred": 5,
+            "n_gold": 16
+          },
+          "COMPANY#OPERATION_PERFORMANCE": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 1,
+            "n_gold": 0
+          },
+          "CPU#GENERAL": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 1,
+            "n_gold": 4
+          },
+          "CPU#OPERATION_PERFORMANCE": {
+            "precision": 0.7142857142857143,
+            "recall": 0.5,
+            "f1": 0.588235294117647,
+            "tp": 5,
+            "n_pred": 7,
+            "n_gold": 10
+          },
+          "CPU#QUALITY": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 0,
+            "n_gold": 1
+          },
+          "DISPLAY#DESIGN_FEATURES": {
+            "precision": 0.3055555555555556,
+            "recall": 0.3548387096774194,
+            "f1": 0.3283582089552239,
+            "tp": 11,
+            "n_pred": 36,
+            "n_gold": 31
+          },
+          "DISPLAY#GENERAL": {
+            "precision": 0.5625,
+            "recall": 0.2903225806451613,
+            "f1": 0.3829787234042554,
+            "tp": 9,
+            "n_pred": 16,
+            "n_gold": 31
+          },
+          "DISPLAY#OPERATION_PERFORMANCE": {
+            "precision": 0.3,
+            "recall": 0.36,
+            "f1": 0.3272727272727273,
+            "tp": 9,
+            "n_pred": 30,
+            "n_gold": 25
+          },
+          "DISPLAY#PRICE": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 1,
+            "n_gold": 0
+          },
+          "DISPLAY#QUALITY": {
+            "precision": 0.5,
+            "recall": 0.23529411764705882,
+            "f1": 0.31999999999999995,
+            "tp": 4,
+            "n_pred": 8,
+            "n_gold": 17
+          },
+          "DISPLAY#USABILITY": {
+            "precision": 1.0,
+            "recall": 0.5,
+            "f1": 0.6666666666666666,
+            "tp": 1,
+            "n_pred": 1,
+            "n_gold": 2
+          },
+          "FANS&COOLING#DESIGN_FEATURES": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 1,
+            "n_gold": 0
+          },
+          "FANS&COOLING#GENERAL": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 0,
+            "n_gold": 2
+          },
+          "FANS&COOLING#OPERATION_PERFORMANCE": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 2,
+            "n_gold": 2
+          },
+          "FANS&COOLING#QUALITY": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 0,
+            "n_gold": 2
+          },
+          "GRAPHICS#DESIGN_FEATURES": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 0,
+            "n_gold": 1
+          },
+          "GRAPHICS#GENERAL": {
+            "precision": 0.75,
+            "recall": 0.5,
+            "f1": 0.6,
+            "tp": 3,
+            "n_pred": 4,
+            "n_gold": 6
+          },
+          "GRAPHICS#OPERATION_PERFORMANCE": {
+            "precision": 1.0,
+            "recall": 0.5,
+            "f1": 0.6666666666666666,
+            "tp": 1,
+            "n_pred": 1,
+            "n_gold": 2
+          },
+          "HARDWARE#DESIGN_FEATURES": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 2,
+            "n_gold": 8
+          },
+          "HARDWARE#GENERAL": {
+            "precision": 0.25,
+            "recall": 0.1,
+            "f1": 0.14285714285714288,
+            "tp": 1,
+            "n_pred": 4,
+            "n_gold": 10
+          },
+          "HARDWARE#OPERATION_PERFORMANCE": {
+            "precision": 0.25,
+            "recall": 0.07142857142857142,
+            "f1": 0.11111111111111112,
+            "tp": 1,
+            "n_pred": 4,
+            "n_gold": 14
+          },
+          "HARDWARE#QUALITY": {
+            "precision": 0.3333333333333333,
+            "recall": 0.16666666666666666,
+            "f1": 0.2222222222222222,
+            "tp": 1,
+            "n_pred": 3,
+            "n_gold": 6
+          },
+          "HARDWARE#USABILITY": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 0,
+            "n_gold": 1
+          },
+          "HARD_DISC#DESIGN_FEATURES": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 0,
+            "n_gold": 3
+          },
+          "HARD_DISC#GENERAL": {
+            "precision": 0.3333333333333333,
+            "recall": 0.25,
+            "f1": 0.28571428571428575,
+            "tp": 1,
+            "n_pred": 3,
+            "n_gold": 4
+          },
+          "HARD_DISC#OPERATION_PERFORMANCE": {
+            "precision": 0.4,
+            "recall": 0.3333333333333333,
+            "f1": 0.3636363636363636,
+            "tp": 2,
+            "n_pred": 5,
+            "n_gold": 6
+          },
+          "HARD_DISC#QUALITY": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 0,
+            "n_gold": 3
+          },
+          "HARD_DISC#USABILITY": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 1,
+            "n_gold": 0
+          },
+          "KEYBOARD#DESIGN_FEATURES": {
+            "precision": 0.5789473684210527,
+            "recall": 0.2619047619047619,
+            "f1": 0.3606557377049181,
+            "tp": 11,
+            "n_pred": 19,
+            "n_gold": 42
+          },
+          "KEYBOARD#GENERAL": {
+            "precision": 0.625,
+            "recall": 0.6451612903225806,
+            "f1": 0.634920634920635,
+            "tp": 20,
+            "n_pred": 32,
+            "n_gold": 31
+          },
+          "KEYBOARD#MISCELLANEOUS": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 0,
+            "n_gold": 1
+          },
+          "KEYBOARD#OPERATION_PERFORMANCE": {
+            "precision": 0.2777777777777778,
+            "recall": 0.5,
+            "f1": 0.35714285714285715,
+            "tp": 10,
+            "n_pred": 36,
+            "n_gold": 20
+          },
+          "KEYBOARD#QUALITY": {
+            "precision": 0.3333333333333333,
+            "recall": 0.3333333333333333,
+            "f1": 0.3333333333333333,
+            "tp": 1,
+            "n_pred": 3,
+            "n_gold": 3
+          },
+          "KEYBOARD#USABILITY": {
+            "precision": 0.6666666666666666,
+            "recall": 0.5,
+            "f1": 0.5714285714285715,
+            "tp": 4,
+            "n_pred": 6,
+            "n_gold": 8
+          },
+          "LAPTOP#CONNECTIVITY": {
+            "precision": 0.6,
+            "recall": 0.42857142857142855,
+            "f1": 0.5,
+            "tp": 3,
+            "n_pred": 5,
+            "n_gold": 7
+          },
+          "LAPTOP#DESIGN_FEATURES": {
+            "precision": 0.618421052631579,
+            "recall": 0.46078431372549017,
+            "f1": 0.5280898876404494,
+            "tp": 47,
+            "n_pred": 76,
+            "n_gold": 102
+          },
+          "LAPTOP#GENERAL": {
+            "precision": 0.7083333333333334,
+            "recall": 0.6375,
+            "f1": 0.6710526315789473,
+            "tp": 153,
+            "n_pred": 216,
+            "n_gold": 240
+          },
+          "LAPTOP#OPERATION_PERFORMANCE": {
+            "precision": 0.6106194690265486,
+            "recall": 0.5798319327731093,
+            "f1": 0.5948275862068966,
+            "tp": 69,
+            "n_pred": 113,
+            "n_gold": 119
+          },
+          "LAPTOP#PORTABILITY": {
+            "precision": 0.5,
+            "recall": 0.23076923076923078,
+            "f1": 0.3157894736842105,
+            "tp": 3,
+            "n_pred": 6,
+            "n_gold": 13
+          },
+          "LAPTOP#PRICE": {
+            "precision": 0.5833333333333334,
+            "recall": 0.525,
+            "f1": 0.5526315789473685,
+            "tp": 21,
+            "n_pred": 36,
+            "n_gold": 40
+          },
+          "LAPTOP#QUALITY": {
+            "precision": 0.42105263157894735,
+            "recall": 0.26666666666666666,
+            "f1": 0.326530612244898,
+            "tp": 8,
+            "n_pred": 19,
+            "n_gold": 30
+          },
+          "LAPTOP#USABILITY": {
+            "precision": 0.26666666666666666,
+            "recall": 0.26666666666666666,
+            "f1": 0.26666666666666666,
+            "tp": 4,
+            "n_pred": 15,
+            "n_gold": 15
+          },
+          "MEMORY#DESIGN_FEATURES": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 1,
+            "n_gold": 1
+          },
+          "MEMORY#GENERAL": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 2,
+            "n_gold": 3
+          },
+          "MEMORY#OPERATION_PERFORMANCE": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 1,
+            "n_gold": 2
+          },
+          "MEMORY#USABILITY": {
+            "precision": 1.0,
+            "recall": 0.5,
+            "f1": 0.6666666666666666,
+            "tp": 1,
+            "n_pred": 1,
+            "n_gold": 2
+          },
+          "MOTHERBOARD#GENERAL": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 0,
+            "n_gold": 1
+          },
+          "MOTHERBOARD#OPERATION_PERFORMANCE": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 1,
+            "n_gold": 0
+          },
+          "MOUSE#USABILITY": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 0,
+            "n_gold": 1
+          },
+          "MULTIMEDIA_DEVICES#DESIGN_FEATURES": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 2,
+            "n_gold": 2
+          },
+          "MULTIMEDIA_DEVICES#GENERAL": {
+            "precision": 0.2727272727272727,
+            "recall": 0.42857142857142855,
+            "f1": 0.33333333333333326,
+            "tp": 3,
+            "n_pred": 11,
+            "n_gold": 7
+          },
+          "MULTIMEDIA_DEVICES#OPERATION_PERFORMANCE": {
+            "precision": 0.6,
+            "recall": 0.36,
+            "f1": 0.45,
+            "tp": 9,
+            "n_pred": 15,
+            "n_gold": 25
+          },
+          "MULTIMEDIA_DEVICES#PRICE": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 1,
+            "n_gold": 0
+          },
+          "MULTIMEDIA_DEVICES#QUALITY": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 2,
+            "n_gold": 3
+          },
+          "MULTIMEDIA_DEVICES#USABILITY": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 1,
+            "n_gold": 0
+          },
+          "OPTICAL_DRIVES#GENERAL": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 1,
+            "n_gold": 2
+          },
+          "OS#DESIGN_FEATURES": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 4,
+            "n_gold": 2
+          },
+          "OS#GENERAL": {
+            "precision": 0.2857142857142857,
+            "recall": 0.16666666666666666,
+            "f1": 0.2105263157894737,
+            "tp": 2,
+            "n_pred": 7,
+            "n_gold": 12
+          },
+          "OS#OPERATION_PERFORMANCE": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 4,
+            "n_gold": 27
+          },
+          "OS#QUALITY": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 0,
+            "n_gold": 1
+          },
+          "OS#USABILITY": {
+            "precision": 0.25,
+            "recall": 0.3333333333333333,
+            "f1": 0.28571428571428575,
+            "tp": 1,
+            "n_pred": 4,
+            "n_gold": 3
+          },
+          "Out_Of_Scope#DESIGN_FEATURES": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 0,
+            "n_gold": 1
+          },
+          "PORTS#CONNECTIVITY": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 1,
+            "n_gold": 1
+          },
+          "PORTS#DESIGN_FEATURES": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 3,
+            "n_gold": 4
+          },
+          "PORTS#GENERAL": {
+            "precision": 0.2857142857142857,
+            "recall": 0.25,
+            "f1": 0.26666666666666666,
+            "tp": 2,
+            "n_pred": 7,
+            "n_gold": 8
+          },
+          "PORTS#OPERATION_PERFORMANCE": {
+            "precision": 0.2857142857142857,
+            "recall": 0.25,
+            "f1": 0.26666666666666666,
+            "tp": 2,
+            "n_pred": 7,
+            "n_gold": 8
+          },
+          "PORTS#QUALITY": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 0,
+            "n_gold": 5
+          },
+          "PORTS#USABILITY": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 0,
+            "n_gold": 1
+          },
+          "POWER_SUPPLY#DESIGN_FEATURES": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 1,
+            "n_pred": 1,
+            "n_gold": 1
+          },
+          "POWER_SUPPLY#GENERAL": {
+            "precision": 0.2,
+            "recall": 0.5,
+            "f1": 0.28571428571428575,
+            "tp": 1,
+            "n_pred": 5,
+            "n_gold": 2
+          },
+          "POWER_SUPPLY#OPERATION_PERFORMANCE": {
+            "precision": 0.3333333333333333,
+            "recall": 0.14285714285714285,
+            "f1": 0.2,
+            "tp": 1,
+            "n_pred": 3,
+            "n_gold": 7
+          },
+          "POWER_SUPPLY#QUALITY": {
+            "precision": 0.5,
+            "recall": 0.5,
+            "f1": 0.5,
+            "tp": 1,
+            "n_pred": 2,
+            "n_gold": 2
+          },
+          "SHIPPING#GENERAL": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 1,
+            "n_gold": 3
+          },
+          "SHIPPING#OPERATION_PERFORMANCE": {
+            "precision": 1.0,
+            "recall": 0.3333333333333333,
+            "f1": 0.5,
+            "tp": 1,
+            "n_pred": 1,
+            "n_gold": 3
+          },
+          "SHIPPING#QUALITY": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 1,
+            "n_gold": 1
+          },
+          "SOFTWARE#DESIGN_FEATURES": {
+            "precision": 0.5,
+            "recall": 0.1,
+            "f1": 0.16666666666666669,
+            "tp": 1,
+            "n_pred": 2,
+            "n_gold": 10
+          },
+          "SOFTWARE#GENERAL": {
+            "precision": 0.4,
+            "recall": 0.25,
+            "f1": 0.3076923076923077,
+            "tp": 2,
+            "n_pred": 5,
+            "n_gold": 8
+          },
+          "SOFTWARE#OPERATION_PERFORMANCE": {
+            "precision": 0.3125,
+            "recall": 0.3333333333333333,
+            "f1": 0.3225806451612903,
+            "tp": 5,
+            "n_pred": 16,
+            "n_gold": 15
+          },
+          "SOFTWARE#QUALITY": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 0,
+            "n_gold": 3
+          },
+          "SOFTWARE#USABILITY": {
+            "precision": 0.3333333333333333,
+            "recall": 0.25,
+            "f1": 0.28571428571428575,
+            "tp": 1,
+            "n_pred": 3,
+            "n_gold": 4
+          },
+          "SUPPORT#GENERAL": {
+            "precision": 0.6190476190476191,
+            "recall": 0.4482758620689655,
+            "f1": 0.52,
+            "tp": 13,
+            "n_pred": 21,
+            "n_gold": 29
+          },
+          "SUPPORT#OPERATION_PERFORMANCE": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 1,
+            "n_gold": 3
+          },
+          "SUPPORT#QUALITY": {
+            "precision": 1.0,
+            "recall": 0.2,
+            "f1": 0.33333333333333337,
+            "tp": 1,
+            "n_pred": 1,
+            "n_gold": 5
+          },
+          "WARRANTY#GENERAL": {
+            "precision": 0.3333333333333333,
+            "recall": 0.25,
+            "f1": 0.28571428571428575,
+            "tp": 1,
+            "n_pred": 3,
+            "n_gold": 4
+          }
+        }
+      },
+      "cardinality": {
+        "mae": 0.3762254901960784,
+        "exact_rate": 0.7205882352941176,
+        "mean_gold": 1.4166666666666667,
+        "mean_pred": 1.1090686274509804,
+        "prf_by_gold_count": {
+          "1": {
+            "precision": 0.47549909255898365,
+            "recall": 0.45017182130584193,
+            "f1": 0.4624889673433363,
+            "tp": 262,
+            "n_pred": 551,
+            "n_gold": 582,
+            "n_sentences": 582
+          },
+          "2": {
+            "precision": 0.5506607929515418,
+            "recall": 0.3834355828220859,
+            "f1": 0.4520795660036166,
+            "tp": 125,
+            "n_pred": 227,
+            "n_gold": 326,
+            "n_sentences": 163
+          },
+          "3+": {
+            "precision": 0.5196850393700787,
+            "recall": 0.2661290322580645,
+            "f1": 0.352,
+            "tp": 66,
+            "n_pred": 127,
+            "n_gold": 248,
+            "n_sentences": 71
+          }
+        },
+        "table_gold_rows_x_pred_cols": {
+          "0": {
+            "0": 0,
+            "1": 0,
+            "2": 0,
+            "3+": 0
+          },
+          "1": {
+            "0": 55,
+            "1": 504,
+            "2": 22,
+            "3+": 1
+          },
+          "2": {
+            "0": 14,
+            "1": 74,
+            "2": 72,
+            "3+": 3
+          },
+          "3+": {
+            "0": 10,
+            "1": 18,
+            "2": 22,
+            "3+": 21
+          }
+        },
+        "labels": [
+          "0",
+          "1",
+          "2",
+          "3+"
+        ]
+      }
+    },
+    "cascade_no_linked": {
+      "AO": {
+        "precision": 0.7452547452547452,
+        "recall": 0.648695652173913,
+        "f1": 0.6936308693630869,
+        "tp": 746,
+        "n_pred": 1001,
+        "n_gold": 1150
+      },
+      "ACO": {
+        "precision": 0.5024975024975025,
+        "recall": 0.435121107266436,
+        "f1": 0.4663885025498377,
+        "tp": 503,
+        "n_pred": 1001,
+        "n_gold": 1156
+      },
+      "AOS": {
+        "precision": 0.6913086913086913,
+        "recall": 0.6012163336229366,
+        "f1": 0.6431226765799257,
+        "tp": 692,
+        "n_pred": 1001,
+        "n_gold": 1151
+      },
+      "ACOS": {
+        "precision": 0.47052947052947053,
+        "recall": 0.40743944636678203,
+        "f1": 0.43671766342141866,
+        "tp": 471,
+        "n_pred": 1001,
+        "n_gold": 1156
+      },
+      "A-ENT-O": {
+        "precision": 0.6763236763236763,
+        "recall": 0.5886956521739131,
+        "f1": 0.6294746629474663,
+        "tp": 677,
+        "n_pred": 1001,
+        "n_gold": 1150
+      },
+      "A-ATTR-O": {
+        "precision": 0.5454545454545454,
+        "recall": 0.47231833910034604,
+        "f1": 0.506258692628651,
+        "tp": 546,
+        "n_pred": 1001,
+        "n_gold": 1156
+      },
+      "breakdown_AO": {
+        "EA & EO": {
+          "precision": 0.738562091503268,
+          "recall": 0.6766467065868264,
+          "f1": 0.70625,
+          "tp": 452,
+          "n_pred": 612,
+          "n_gold": 668
+        },
+        "IA & EO": {
+          "precision": 0.7862068965517242,
+          "recall": 0.6867469879518072,
+          "f1": 0.7331189710610932,
+          "tp": 114,
+          "n_pred": 145,
+          "n_gold": 166
+        },
+        "EA & IO": {
+          "precision": 0.7419354838709677,
+          "recall": 0.5476190476190477,
+          "f1": 0.6301369863013699,
+          "tp": 138,
+          "n_pred": 186,
+          "n_gold": 252
+        },
+        "IA & IO": {
+          "precision": 0.7241379310344828,
+          "recall": 0.65625,
+          "f1": 0.6885245901639345,
+          "tp": 42,
+          "n_pred": 58,
+          "n_gold": 64
+        }
+      },
+      "breakdown_ACOS": {
+        "EA & EO": {
+          "precision": 0.48366013071895425,
+          "recall": 0.4417910447761194,
+          "f1": 0.46177847113884557,
+          "tp": 296,
+          "n_pred": 612,
+          "n_gold": 670
+        },
+        "IA & EO": {
+          "precision": 0.6344827586206897,
+          "recall": 0.5476190476190477,
+          "f1": 0.5878594249201279,
+          "tp": 92,
+          "n_pred": 145,
+          "n_gold": 168
+        },
+        "EA & IO": {
+          "precision": 0.3333333333333333,
+          "recall": 0.24603174603174602,
+          "f1": 0.28310502283105027,
+          "tp": 62,
+          "n_pred": 186,
+          "n_gold": 252
+        },
+        "IA & IO": {
+          "precision": 0.3620689655172414,
+          "recall": 0.3181818181818182,
+          "f1": 0.33870967741935487,
+          "tp": 21,
+          "n_pred": 58,
+          "n_gold": 66
+        }
+      },
+      "category_errors_on_correct_pairs": {
+        "n_pairs_ao_correct": 746,
+        "category_exact": 503,
+        "entity_ok_attribute_wrong": 174,
+        "attribute_ok_entity_wrong": 43,
+        "both_wrong": 26,
+        "sentiment_ok": 692,
+        "rates": {
+          "category_exact": 0.6742627345844504,
+          "entity_ok_attribute_wrong": 0.23324396782841822,
+          "attribute_ok_entity_wrong": 0.057640750670241284,
+          "both_wrong": 0.03485254691689008,
+          "sentiment_ok": 0.9276139410187667
+        },
+        "entity_accuracy": 0.9075067024128687,
+        "attribute_accuracy": 0.7319034852546917
+      },
+      "macro_categories": {
+        "macro_f1_all": 0.22398651141877143,
+        "macro_f1_gold_categories": 0.24610863600334146,
+        "n_categories": 89,
+        "per_category": {
+          "BATTERY#DESIGN_FEATURES": {
+            "precision": 0.3333333333333333,
+            "recall": 0.5,
+            "f1": 0.4,
+            "tp": 1,
+            "n_pred": 3,
+            "n_gold": 2
+          },
+          "BATTERY#GENERAL": {
+            "precision": 0.55,
+            "recall": 0.5,
+            "f1": 0.5238095238095238,
+            "tp": 11,
+            "n_pred": 20,
+            "n_gold": 22
+          },
+          "BATTERY#OPERATION_PERFORMANCE": {
+            "precision": 0.48,
+            "recall": 0.5,
+            "f1": 0.4897959183673469,
+            "tp": 12,
+            "n_pred": 25,
+            "n_gold": 24
+          },
+          "BATTERY#QUALITY": {
+            "precision": 1.0,
+            "recall": 0.125,
+            "f1": 0.2222222222222222,
+            "tp": 1,
+            "n_pred": 1,
+            "n_gold": 8
+          },
+          "COMPANY#GENERAL": {
+            "precision": 0.6,
+            "recall": 0.1875,
+            "f1": 0.2857142857142857,
+            "tp": 3,
+            "n_pred": 5,
+            "n_gold": 16
+          },
+          "COMPANY#OPERATION_PERFORMANCE": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 1,
+            "n_gold": 0
+          },
+          "CPU#GENERAL": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 2,
+            "n_gold": 4
+          },
+          "CPU#OPERATION_PERFORMANCE": {
+            "precision": 0.625,
+            "recall": 0.5,
+            "f1": 0.5555555555555556,
+            "tp": 5,
+            "n_pred": 8,
+            "n_gold": 10
+          },
+          "CPU#QUALITY": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 0,
+            "n_gold": 1
+          },
+          "DISPLAY#DESIGN_FEATURES": {
+            "precision": 0.2926829268292683,
+            "recall": 0.3870967741935484,
+            "f1": 0.3333333333333333,
+            "tp": 12,
+            "n_pred": 41,
+            "n_gold": 31
+          },
+          "DISPLAY#GENERAL": {
+            "precision": 0.5625,
+            "recall": 0.2903225806451613,
+            "f1": 0.3829787234042554,
+            "tp": 9,
+            "n_pred": 16,
+            "n_gold": 31
+          },
+          "DISPLAY#OPERATION_PERFORMANCE": {
+            "precision": 0.2647058823529412,
+            "recall": 0.36,
+            "f1": 0.30508474576271183,
+            "tp": 9,
+            "n_pred": 34,
+            "n_gold": 25
+          },
+          "DISPLAY#PRICE": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 2,
+            "n_gold": 0
+          },
+          "DISPLAY#QUALITY": {
+            "precision": 0.5,
+            "recall": 0.29411764705882354,
+            "f1": 0.37037037037037035,
+            "tp": 5,
+            "n_pred": 10,
+            "n_gold": 17
+          },
+          "DISPLAY#USABILITY": {
+            "precision": 1.0,
+            "recall": 0.5,
+            "f1": 0.6666666666666666,
+            "tp": 1,
+            "n_pred": 1,
+            "n_gold": 2
+          },
+          "FANS&COOLING#DESIGN_FEATURES": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 1,
+            "n_gold": 0
+          },
+          "FANS&COOLING#GENERAL": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 0,
+            "n_gold": 2
+          },
+          "FANS&COOLING#OPERATION_PERFORMANCE": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 2,
+            "n_gold": 2
+          },
+          "FANS&COOLING#QUALITY": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 0,
+            "n_gold": 2
+          },
+          "GRAPHICS#DESIGN_FEATURES": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 0,
+            "n_gold": 1
+          },
+          "GRAPHICS#GENERAL": {
+            "precision": 0.75,
+            "recall": 0.5,
+            "f1": 0.6,
+            "tp": 3,
+            "n_pred": 4,
+            "n_gold": 6
+          },
+          "GRAPHICS#OPERATION_PERFORMANCE": {
+            "precision": 1.0,
+            "recall": 0.5,
+            "f1": 0.6666666666666666,
+            "tp": 1,
+            "n_pred": 1,
+            "n_gold": 2
+          },
+          "HARDWARE#DESIGN_FEATURES": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 2,
+            "n_gold": 8
+          },
+          "HARDWARE#GENERAL": {
+            "precision": 0.25,
+            "recall": 0.1,
+            "f1": 0.14285714285714288,
+            "tp": 1,
+            "n_pred": 4,
+            "n_gold": 10
+          },
+          "HARDWARE#OPERATION_PERFORMANCE": {
+            "precision": 0.4,
+            "recall": 0.14285714285714285,
+            "f1": 0.21052631578947364,
+            "tp": 2,
+            "n_pred": 5,
+            "n_gold": 14
+          },
+          "HARDWARE#QUALITY": {
+            "precision": 0.3333333333333333,
+            "recall": 0.16666666666666666,
+            "f1": 0.2222222222222222,
+            "tp": 1,
+            "n_pred": 3,
+            "n_gold": 6
+          },
+          "HARDWARE#USABILITY": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 0,
+            "n_gold": 1
+          },
+          "HARD_DISC#DESIGN_FEATURES": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 0,
+            "n_gold": 3
+          },
+          "HARD_DISC#GENERAL": {
+            "precision": 0.3333333333333333,
+            "recall": 0.25,
+            "f1": 0.28571428571428575,
+            "tp": 1,
+            "n_pred": 3,
+            "n_gold": 4
+          },
+          "HARD_DISC#OPERATION_PERFORMANCE": {
+            "precision": 0.4,
+            "recall": 0.3333333333333333,
+            "f1": 0.3636363636363636,
+            "tp": 2,
+            "n_pred": 5,
+            "n_gold": 6
+          },
+          "HARD_DISC#QUALITY": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 0,
+            "n_gold": 3
+          },
+          "HARD_DISC#USABILITY": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 1,
+            "n_gold": 0
+          },
+          "KEYBOARD#DESIGN_FEATURES": {
+            "precision": 0.6,
+            "recall": 0.2857142857142857,
+            "f1": 0.3870967741935483,
+            "tp": 12,
+            "n_pred": 20,
+            "n_gold": 42
+          },
+          "KEYBOARD#GENERAL": {
+            "precision": 0.6060606060606061,
+            "recall": 0.6451612903225806,
+            "f1": 0.625,
+            "tp": 20,
+            "n_pred": 33,
+            "n_gold": 31
+          },
+          "KEYBOARD#MISCELLANEOUS": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 0,
+            "n_gold": 1
+          },
+          "KEYBOARD#OPERATION_PERFORMANCE": {
+            "precision": 0.2564102564102564,
+            "recall": 0.5,
+            "f1": 0.3389830508474576,
+            "tp": 10,
+            "n_pred": 39,
+            "n_gold": 20
+          },
+          "KEYBOARD#QUALITY": {
+            "precision": 0.3333333333333333,
+            "recall": 0.3333333333333333,
+            "f1": 0.3333333333333333,
+            "tp": 1,
+            "n_pred": 3,
+            "n_gold": 3
+          },
+          "KEYBOARD#USABILITY": {
+            "precision": 0.6666666666666666,
+            "recall": 0.5,
+            "f1": 0.5714285714285715,
+            "tp": 4,
+            "n_pred": 6,
+            "n_gold": 8
+          },
+          "LAPTOP#CONNECTIVITY": {
+            "precision": 0.42857142857142855,
+            "recall": 0.42857142857142855,
+            "f1": 0.42857142857142855,
+            "tp": 3,
+            "n_pred": 7,
+            "n_gold": 7
+          },
+          "LAPTOP#DESIGN_FEATURES": {
+            "precision": 0.573170731707317,
+            "recall": 0.46078431372549017,
+            "f1": 0.5108695652173912,
+            "tp": 47,
+            "n_pred": 82,
+            "n_gold": 102
+          },
+          "LAPTOP#GENERAL": {
+            "precision": 0.7035398230088495,
+            "recall": 0.6625,
+            "f1": 0.6824034334763948,
+            "tp": 159,
+            "n_pred": 226,
+            "n_gold": 240
+          },
+          "LAPTOP#OPERATION_PERFORMANCE": {
+            "precision": 0.5826771653543307,
+            "recall": 0.6218487394957983,
+            "f1": 0.6016260162601627,
+            "tp": 74,
+            "n_pred": 127,
+            "n_gold": 119
+          },
+          "LAPTOP#PORTABILITY": {
+            "precision": 0.5,
+            "recall": 0.23076923076923078,
+            "f1": 0.3157894736842105,
+            "tp": 3,
+            "n_pred": 6,
+            "n_gold": 13
+          },
+          "LAPTOP#PRICE": {
+            "precision": 0.5652173913043478,
+            "recall": 0.65,
+            "f1": 0.6046511627906976,
+            "tp": 26,
+            "n_pred": 46,
+            "n_gold": 40
+          },
+          "LAPTOP#QUALITY": {
+            "precision": 0.36363636363636365,
+            "recall": 0.26666666666666666,
+            "f1": 0.30769230769230765,
+            "tp": 8,
+            "n_pred": 22,
+            "n_gold": 30
+          },
+          "LAPTOP#USABILITY": {
+            "precision": 0.3,
+            "recall": 0.4,
+            "f1": 0.34285714285714286,
+            "tp": 6,
+            "n_pred": 20,
+            "n_gold": 15
+          },
+          "MEMORY#DESIGN_FEATURES": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 1,
+            "n_gold": 1
+          },
+          "MEMORY#GENERAL": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 2,
+            "n_gold": 3
+          },
+          "MEMORY#OPERATION_PERFORMANCE": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 1,
+            "n_gold": 2
+          },
+          "MEMORY#USABILITY": {
+            "precision": 0.5,
+            "recall": 0.5,
+            "f1": 0.5,
+            "tp": 1,
+            "n_pred": 2,
+            "n_gold": 2
+          },
+          "MOTHERBOARD#GENERAL": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 0,
+            "n_gold": 1
+          },
+          "MOTHERBOARD#OPERATION_PERFORMANCE": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 1,
+            "n_gold": 0
+          },
+          "MOUSE#USABILITY": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 0,
+            "n_gold": 1
+          },
+          "MULTIMEDIA_DEVICES#DESIGN_FEATURES": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 4,
+            "n_gold": 2
+          },
+          "MULTIMEDIA_DEVICES#GENERAL": {
+            "precision": 0.2727272727272727,
+            "recall": 0.42857142857142855,
+            "f1": 0.33333333333333326,
+            "tp": 3,
+            "n_pred": 11,
+            "n_gold": 7
+          },
+          "MULTIMEDIA_DEVICES#OPERATION_PERFORMANCE": {
+            "precision": 0.5625,
+            "recall": 0.36,
+            "f1": 0.43902439024390244,
+            "tp": 9,
+            "n_pred": 16,
+            "n_gold": 25
+          },
+          "MULTIMEDIA_DEVICES#PRICE": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 1,
+            "n_gold": 0
+          },
+          "MULTIMEDIA_DEVICES#QUALITY": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 2,
+            "n_gold": 3
+          },
+          "MULTIMEDIA_DEVICES#USABILITY": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 1,
+            "n_gold": 0
+          },
+          "OPTICAL_DRIVES#GENERAL": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 1,
+            "n_gold": 2
+          },
+          "OS#DESIGN_FEATURES": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 4,
+            "n_gold": 2
+          },
+          "OS#GENERAL": {
+            "precision": 0.2857142857142857,
+            "recall": 0.16666666666666666,
+            "f1": 0.2105263157894737,
+            "tp": 2,
+            "n_pred": 7,
+            "n_gold": 12
+          },
+          "OS#OPERATION_PERFORMANCE": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 6,
+            "n_gold": 27
+          },
+          "OS#QUALITY": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 0,
+            "n_gold": 1
+          },
+          "OS#USABILITY": {
+            "precision": 0.2,
+            "recall": 0.3333333333333333,
+            "f1": 0.25,
+            "tp": 1,
+            "n_pred": 5,
+            "n_gold": 3
+          },
+          "Out_Of_Scope#DESIGN_FEATURES": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 0,
+            "n_gold": 1
+          },
+          "PORTS#CONNECTIVITY": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 1,
+            "n_gold": 1
+          },
+          "PORTS#DESIGN_FEATURES": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 3,
+            "n_gold": 4
+          },
+          "PORTS#GENERAL": {
+            "precision": 0.2857142857142857,
+            "recall": 0.25,
+            "f1": 0.26666666666666666,
+            "tp": 2,
+            "n_pred": 7,
+            "n_gold": 8
+          },
+          "PORTS#OPERATION_PERFORMANCE": {
+            "precision": 0.2857142857142857,
+            "recall": 0.25,
+            "f1": 0.26666666666666666,
+            "tp": 2,
+            "n_pred": 7,
+            "n_gold": 8
+          },
+          "PORTS#QUALITY": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 0,
+            "n_gold": 5
+          },
+          "PORTS#USABILITY": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 0,
+            "n_gold": 1
+          },
+          "POWER_SUPPLY#DESIGN_FEATURES": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 1,
+            "n_pred": 1,
+            "n_gold": 1
+          },
+          "POWER_SUPPLY#GENERAL": {
+            "precision": 0.2,
+            "recall": 0.5,
+            "f1": 0.28571428571428575,
+            "tp": 1,
+            "n_pred": 5,
+            "n_gold": 2
+          },
+          "POWER_SUPPLY#OPERATION_PERFORMANCE": {
+            "precision": 0.3333333333333333,
+            "recall": 0.14285714285714285,
+            "f1": 0.2,
+            "tp": 1,
+            "n_pred": 3,
+            "n_gold": 7
+          },
+          "POWER_SUPPLY#QUALITY": {
+            "precision": 0.5,
+            "recall": 0.5,
+            "f1": 0.5,
+            "tp": 1,
+            "n_pred": 2,
+            "n_gold": 2
+          },
+          "SHIPPING#GENERAL": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 3,
+            "n_gold": 3
+          },
+          "SHIPPING#OPERATION_PERFORMANCE": {
+            "precision": 1.0,
+            "recall": 0.3333333333333333,
+            "f1": 0.5,
+            "tp": 1,
+            "n_pred": 1,
+            "n_gold": 3
+          },
+          "SHIPPING#QUALITY": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 1,
+            "n_gold": 1
+          },
+          "SOFTWARE#DESIGN_FEATURES": {
+            "precision": 0.5,
+            "recall": 0.1,
+            "f1": 0.16666666666666669,
+            "tp": 1,
+            "n_pred": 2,
+            "n_gold": 10
+          },
+          "SOFTWARE#GENERAL": {
+            "precision": 0.2857142857142857,
+            "recall": 0.25,
+            "f1": 0.26666666666666666,
+            "tp": 2,
+            "n_pred": 7,
+            "n_gold": 8
+          },
+          "SOFTWARE#OPERATION_PERFORMANCE": {
+            "precision": 0.2777777777777778,
+            "recall": 0.3333333333333333,
+            "f1": 0.303030303030303,
+            "tp": 5,
+            "n_pred": 18,
+            "n_gold": 15
+          },
+          "SOFTWARE#QUALITY": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 1,
+            "n_gold": 3
+          },
+          "SOFTWARE#USABILITY": {
+            "precision": 0.25,
+            "recall": 0.25,
+            "f1": 0.25,
+            "tp": 1,
+            "n_pred": 4,
+            "n_gold": 4
+          },
+          "SUPPORT#DESIGN_FEATURES": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 1,
+            "n_gold": 0
+          },
+          "SUPPORT#GENERAL": {
+            "precision": 0.5185185185185185,
+            "recall": 0.4827586206896552,
+            "f1": 0.5,
+            "tp": 14,
+            "n_pred": 27,
+            "n_gold": 29
+          },
+          "SUPPORT#OPERATION_PERFORMANCE": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 1,
+            "n_gold": 3
+          },
+          "SUPPORT#QUALITY": {
+            "precision": 1.0,
+            "recall": 0.2,
+            "f1": 0.33333333333333337,
+            "tp": 1,
+            "n_pred": 1,
+            "n_gold": 5
+          },
+          "WARRANTY#GENERAL": {
+            "precision": 0.3333333333333333,
+            "recall": 0.25,
+            "f1": 0.28571428571428575,
+            "tp": 1,
+            "n_pred": 3,
+            "n_gold": 4
+          }
+        }
+      },
+      "cardinality": {
+        "mae": 0.32230392156862747,
+        "exact_rate": 0.7549019607843137,
+        "mean_gold": 1.4166666666666667,
+        "mean_pred": 1.2267156862745099,
+        "prf_by_gold_count": {
+          "1": {
+            "precision": 0.4507512520868113,
+            "recall": 0.4639175257731959,
+            "f1": 0.4572396274343776,
+            "tp": 270,
+            "n_pred": 599,
+            "n_gold": 582,
+            "n_sentences": 582
+          },
+          "2": {
+            "precision": 0.5175097276264592,
+            "recall": 0.40797546012269936,
+            "f1": 0.4562607204116638,
+            "tp": 133,
+            "n_pred": 257,
+            "n_gold": 326,
+            "n_sentences": 163
+          },
+          "3+": {
+            "precision": 0.4689655172413793,
+            "recall": 0.27419354838709675,
+            "f1": 0.3460559796437659,
+            "tp": 68,
+            "n_pred": 145,
+            "n_gold": 248,
+            "n_sentences": 71
+          }
+        },
+        "table_gold_rows_x_pred_cols": {
+          "0": {
+            "0": 0,
+            "1": 0,
+            "2": 0,
+            "3+": 0
+          },
+          "1": {
+            "0": 22,
+            "1": 523,
+            "2": 35,
+            "3+": 2
+          },
+          "2": {
+            "0": 8,
+            "1": 66,
+            "2": 77,
+            "3+": 12
+          },
+          "3+": {
+            "0": 8,
+            "1": 15,
+            "2": 20,
+            "3+": 28
+          }
+        },
+        "labels": [
+          "0",
+          "1",
+          "2",
+          "3+"
+        ]
+      }
+    },
+    "gold_pairs": {
+      "AO": {
+        "precision": 1.0,
+        "recall": 0.88,
+        "f1": 0.9361702127659575,
+        "tp": 1012,
+        "n_pred": 1012,
+        "n_gold": 1150
+      },
+      "ACO": {
+        "precision": 0.6462450592885376,
+        "recall": 0.5657439446366782,
+        "f1": 0.6033210332103321,
+        "tp": 654,
+        "n_pred": 1012,
+        "n_gold": 1156
+      },
+      "AOS": {
+        "precision": 0.9199604743083004,
+        "recall": 0.8088618592528236,
+        "f1": 0.8608414239482199,
+        "tp": 931,
+        "n_pred": 1012,
+        "n_gold": 1151
+      },
+      "ACOS": {
+        "precision": 0.5978260869565217,
+        "recall": 0.523356401384083,
+        "f1": 0.5581180811808117,
+        "tp": 605,
+        "n_pred": 1012,
+        "n_gold": 1156
+      },
+      "A-ENT-O": {
+        "precision": 0.8952569169960475,
+        "recall": 0.7878260869565218,
+        "f1": 0.8381128584643849,
+        "tp": 906,
+        "n_pred": 1012,
+        "n_gold": 1150
+      },
+      "A-ATTR-O": {
+        "precision": 0.7124505928853755,
+        "recall": 0.6237024221453287,
+        "f1": 0.6651291512915128,
+        "tp": 721,
+        "n_pred": 1012,
+        "n_gold": 1156
+      },
+      "breakdown_AO": {
+        "EA & EO": {
+          "precision": 1.0,
+          "recall": 0.938622754491018,
+          "f1": 0.9683397683397683,
+          "tp": 627,
+          "n_pred": 627,
+          "n_gold": 668
+        },
+        "IA & EO": {
+          "precision": 1.0,
+          "recall": 0.7469879518072289,
+          "f1": 0.8551724137931034,
+          "tp": 124,
+          "n_pred": 124,
+          "n_gold": 166
+        },
+        "EA & IO": {
+          "precision": 1.0,
+          "recall": 0.7817460317460317,
+          "f1": 0.8775055679287306,
+          "tp": 197,
+          "n_pred": 197,
+          "n_gold": 252
+        },
+        "IA & IO": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 64,
+          "n_pred": 64,
+          "n_gold": 64
+        }
+      },
+      "breakdown_ACOS": {
+        "EA & EO": {
+          "precision": 0.6156299840510366,
+          "recall": 0.5761194029850746,
+          "f1": 0.595219737856592,
+          "tp": 386,
+          "n_pred": 627,
+          "n_gold": 670
+        },
+        "IA & EO": {
+          "precision": 0.7903225806451613,
+          "recall": 0.5833333333333334,
+          "f1": 0.6712328767123289,
+          "tp": 98,
+          "n_pred": 124,
+          "n_gold": 168
+        },
+        "EA & IO": {
+          "precision": 0.4720812182741117,
+          "recall": 0.36904761904761907,
+          "f1": 0.41425389755011144,
+          "tp": 93,
+          "n_pred": 197,
+          "n_gold": 252
+        },
+        "IA & IO": {
+          "precision": 0.4375,
+          "recall": 0.42424242424242425,
+          "f1": 0.43076923076923074,
+          "tp": 28,
+          "n_pred": 64,
+          "n_gold": 66
+        }
+      },
+      "category_errors_on_correct_pairs": {
+        "n_pairs_ao_correct": 1012,
+        "category_exact": 654,
+        "entity_ok_attribute_wrong": 252,
+        "attribute_ok_entity_wrong": 67,
+        "both_wrong": 39,
+        "sentiment_ok": 931,
+        "rates": {
+          "category_exact": 0.6462450592885376,
+          "entity_ok_attribute_wrong": 0.2490118577075099,
+          "attribute_ok_entity_wrong": 0.06620553359683795,
+          "both_wrong": 0.038537549407114624,
+          "sentiment_ok": 0.9199604743083004
+        },
+        "entity_accuracy": 0.8952569169960475,
+        "attribute_accuracy": 0.7124505928853755
+      },
+      "macro_categories": {
+        "macro_f1_all": 0.37639079692843536,
+        "macro_f1_gold_categories": 0.4182119965871504,
+        "n_categories": 90,
+        "per_category": {
+          "BATTERY#DESIGN_FEATURES": {
+            "precision": 1.0,
+            "recall": 0.5,
+            "f1": 0.6666666666666666,
+            "tp": 1,
+            "n_pred": 1,
+            "n_gold": 2
+          },
+          "BATTERY#GENERAL": {
+            "precision": 0.65,
+            "recall": 0.5909090909090909,
+            "f1": 0.6190476190476191,
+            "tp": 13,
+            "n_pred": 20,
+            "n_gold": 22
+          },
+          "BATTERY#OPERATION_PERFORMANCE": {
+            "precision": 0.6451612903225806,
+            "recall": 0.8333333333333334,
+            "f1": 0.7272727272727272,
+            "tp": 20,
+            "n_pred": 31,
+            "n_gold": 24
+          },
+          "BATTERY#QUALITY": {
+            "precision": 1.0,
+            "recall": 0.125,
+            "f1": 0.2222222222222222,
+            "tp": 1,
+            "n_pred": 1,
+            "n_gold": 8
+          },
+          "COMPANY#DESIGN_FEATURES": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 1,
+            "n_gold": 0
+          },
+          "COMPANY#GENERAL": {
+            "precision": 0.7,
+            "recall": 0.4375,
+            "f1": 0.5384615384615384,
+            "tp": 7,
+            "n_pred": 10,
+            "n_gold": 16
+          },
+          "COMPANY#OPERATION_PERFORMANCE": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 1,
+            "n_gold": 0
+          },
+          "CPU#DESIGN_FEATURES": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 1,
+            "n_gold": 0
+          },
+          "CPU#GENERAL": {
+            "precision": 0.75,
+            "recall": 0.75,
+            "f1": 0.75,
+            "tp": 3,
+            "n_pred": 4,
+            "n_gold": 4
+          },
+          "CPU#OPERATION_PERFORMANCE": {
+            "precision": 0.8,
+            "recall": 0.8,
+            "f1": 0.8000000000000002,
+            "tp": 8,
+            "n_pred": 10,
+            "n_gold": 10
+          },
+          "CPU#QUALITY": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 0,
+            "n_gold": 1
+          },
+          "DISPLAY#DESIGN_FEATURES": {
+            "precision": 0.3902439024390244,
+            "recall": 0.5161290322580645,
+            "f1": 0.4444444444444444,
+            "tp": 16,
+            "n_pred": 41,
+            "n_gold": 31
+          },
+          "DISPLAY#GENERAL": {
+            "precision": 0.6666666666666666,
+            "recall": 0.3225806451612903,
+            "f1": 0.4347826086956521,
+            "tp": 10,
+            "n_pred": 15,
+            "n_gold": 31
+          },
+          "DISPLAY#OPERATION_PERFORMANCE": {
+            "precision": 0.42857142857142855,
+            "recall": 0.48,
+            "f1": 0.4528301886792452,
+            "tp": 12,
+            "n_pred": 28,
+            "n_gold": 25
+          },
+          "DISPLAY#PRICE": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 1,
+            "n_gold": 0
+          },
+          "DISPLAY#QUALITY": {
+            "precision": 0.8888888888888888,
+            "recall": 0.47058823529411764,
+            "f1": 0.6153846153846153,
+            "tp": 8,
+            "n_pred": 9,
+            "n_gold": 17
+          },
+          "DISPLAY#USABILITY": {
+            "precision": 1.0,
+            "recall": 0.5,
+            "f1": 0.6666666666666666,
+            "tp": 1,
+            "n_pred": 1,
+            "n_gold": 2
+          },
+          "FANS&COOLING#DESIGN_FEATURES": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 1,
+            "n_gold": 0
+          },
+          "FANS&COOLING#GENERAL": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 0,
+            "n_gold": 2
+          },
+          "FANS&COOLING#OPERATION_PERFORMANCE": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 3,
+            "n_gold": 2
+          },
+          "FANS&COOLING#QUALITY": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 0,
+            "n_gold": 2
+          },
+          "GRAPHICS#DESIGN_FEATURES": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 0,
+            "n_gold": 1
+          },
+          "GRAPHICS#GENERAL": {
+            "precision": 1.0,
+            "recall": 0.8333333333333334,
+            "f1": 0.9090909090909091,
+            "tp": 5,
+            "n_pred": 5,
+            "n_gold": 6
+          },
+          "GRAPHICS#OPERATION_PERFORMANCE": {
+            "precision": 0.6666666666666666,
+            "recall": 1.0,
+            "f1": 0.8,
+            "tp": 2,
+            "n_pred": 3,
+            "n_gold": 2
+          },
+          "HARDWARE#DESIGN_FEATURES": {
+            "precision": 0.3333333333333333,
+            "recall": 0.125,
+            "f1": 0.18181818181818182,
+            "tp": 1,
+            "n_pred": 3,
+            "n_gold": 8
+          },
+          "HARDWARE#GENERAL": {
+            "precision": 0.6666666666666666,
+            "recall": 0.4,
+            "f1": 0.5,
+            "tp": 4,
+            "n_pred": 6,
+            "n_gold": 10
+          },
+          "HARDWARE#OPERATION_PERFORMANCE": {
+            "precision": 0.25,
+            "recall": 0.07142857142857142,
+            "f1": 0.11111111111111112,
+            "tp": 1,
+            "n_pred": 4,
+            "n_gold": 14
+          },
+          "HARDWARE#QUALITY": {
+            "precision": 0.5,
+            "recall": 0.16666666666666666,
+            "f1": 0.25,
+            "tp": 1,
+            "n_pred": 2,
+            "n_gold": 6
+          },
+          "HARDWARE#USABILITY": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 0,
+            "n_gold": 1
+          },
+          "HARD_DISC#DESIGN_FEATURES": {
+            "precision": 1.0,
+            "recall": 0.3333333333333333,
+            "f1": 0.5,
+            "tp": 1,
+            "n_pred": 1,
+            "n_gold": 3
+          },
+          "HARD_DISC#GENERAL": {
+            "precision": 0.3333333333333333,
+            "recall": 0.5,
+            "f1": 0.4,
+            "tp": 2,
+            "n_pred": 6,
+            "n_gold": 4
+          },
+          "HARD_DISC#OPERATION_PERFORMANCE": {
+            "precision": 0.3333333333333333,
+            "recall": 0.3333333333333333,
+            "f1": 0.3333333333333333,
+            "tp": 2,
+            "n_pred": 6,
+            "n_gold": 6
+          },
+          "HARD_DISC#QUALITY": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 0,
+            "n_gold": 3
+          },
+          "KEYBOARD#DESIGN_FEATURES": {
+            "precision": 0.7083333333333334,
+            "recall": 0.40476190476190477,
+            "f1": 0.5151515151515152,
+            "tp": 17,
+            "n_pred": 24,
+            "n_gold": 42
+          },
+          "KEYBOARD#GENERAL": {
+            "precision": 0.7142857142857143,
+            "recall": 0.8064516129032258,
+            "f1": 0.7575757575757576,
+            "tp": 25,
+            "n_pred": 35,
+            "n_gold": 31
+          },
+          "KEYBOARD#MISCELLANEOUS": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 0,
+            "n_gold": 1
+          },
+          "KEYBOARD#OPERATION_PERFORMANCE": {
+            "precision": 0.325,
+            "recall": 0.65,
+            "f1": 0.43333333333333335,
+            "tp": 13,
+            "n_pred": 40,
+            "n_gold": 20
+          },
+          "KEYBOARD#QUALITY": {
+            "precision": 0.3333333333333333,
+            "recall": 0.3333333333333333,
+            "f1": 0.3333333333333333,
+            "tp": 1,
+            "n_pred": 3,
+            "n_gold": 3
+          },
+          "KEYBOARD#USABILITY": {
+            "precision": 0.5714285714285714,
+            "recall": 0.5,
+            "f1": 0.5333333333333333,
+            "tp": 4,
+            "n_pred": 7,
+            "n_gold": 8
+          },
+          "LAPTOP#CONNECTIVITY": {
+            "precision": 1.0,
+            "recall": 0.5714285714285714,
+            "f1": 0.7272727272727273,
+            "tp": 4,
+            "n_pred": 4,
+            "n_gold": 7
+          },
+          "LAPTOP#DESIGN_FEATURES": {
+            "precision": 0.8045977011494253,
+            "recall": 0.6862745098039216,
+            "f1": 0.7407407407407408,
+            "tp": 70,
+            "n_pred": 87,
+            "n_gold": 102
+          },
+          "LAPTOP#GENERAL": {
+            "precision": 0.8235294117647058,
+            "recall": 0.7583333333333333,
+            "f1": 0.7895878524945769,
+            "tp": 182,
+            "n_pred": 221,
+            "n_gold": 240
+          },
+          "LAPTOP#OPERATION_PERFORMANCE": {
+            "precision": 0.6639344262295082,
+            "recall": 0.680672268907563,
+            "f1": 0.6721991701244814,
+            "tp": 81,
+            "n_pred": 122,
+            "n_gold": 119
+          },
+          "LAPTOP#PORTABILITY": {
+            "precision": 0.6666666666666666,
+            "recall": 0.3076923076923077,
+            "f1": 0.42105263157894735,
+            "tp": 4,
+            "n_pred": 6,
+            "n_gold": 13
+          },
+          "LAPTOP#PRICE": {
+            "precision": 0.7,
+            "recall": 0.7,
+            "f1": 0.7,
+            "tp": 28,
+            "n_pred": 40,
+            "n_gold": 40
+          },
+          "LAPTOP#QUALITY": {
+            "precision": 0.5882352941176471,
+            "recall": 0.3333333333333333,
+            "f1": 0.42553191489361697,
+            "tp": 10,
+            "n_pred": 17,
+            "n_gold": 30
+          },
+          "LAPTOP#USABILITY": {
+            "precision": 0.3076923076923077,
+            "recall": 0.26666666666666666,
+            "f1": 0.28571428571428575,
+            "tp": 4,
+            "n_pred": 13,
+            "n_gold": 15
+          },
+          "MEMORY#DESIGN_FEATURES": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 1,
+            "n_pred": 1,
+            "n_gold": 1
+          },
+          "MEMORY#GENERAL": {
+            "precision": 0.6666666666666666,
+            "recall": 0.6666666666666666,
+            "f1": 0.6666666666666666,
+            "tp": 2,
+            "n_pred": 3,
+            "n_gold": 3
+          },
+          "MEMORY#OPERATION_PERFORMANCE": {
+            "precision": 0.5,
+            "recall": 0.5,
+            "f1": 0.5,
+            "tp": 1,
+            "n_pred": 2,
+            "n_gold": 2
+          },
+          "MEMORY#USABILITY": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 2,
+            "n_pred": 2,
+            "n_gold": 2
+          },
+          "MOTHERBOARD#GENERAL": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 0,
+            "n_gold": 1
+          },
+          "MOTHERBOARD#OPERATION_PERFORMANCE": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 1,
+            "n_gold": 0
+          },
+          "MOUSE#USABILITY": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 0,
+            "n_gold": 1
+          },
+          "MULTIMEDIA_DEVICES#DESIGN_FEATURES": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 0,
+            "n_gold": 2
+          },
+          "MULTIMEDIA_DEVICES#GENERAL": {
+            "precision": 0.2727272727272727,
+            "recall": 0.42857142857142855,
+            "f1": 0.33333333333333326,
+            "tp": 3,
+            "n_pred": 11,
+            "n_gold": 7
+          },
+          "MULTIMEDIA_DEVICES#OPERATION_PERFORMANCE": {
+            "precision": 0.8125,
+            "recall": 0.52,
+            "f1": 0.6341463414634146,
+            "tp": 13,
+            "n_pred": 16,
+            "n_gold": 25
+          },
+          "MULTIMEDIA_DEVICES#PRICE": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 1,
+            "n_gold": 0
+          },
+          "MULTIMEDIA_DEVICES#QUALITY": {
+            "precision": 1.0,
+            "recall": 0.6666666666666666,
+            "f1": 0.8,
+            "tp": 2,
+            "n_pred": 2,
+            "n_gold": 3
+          },
+          "MULTIMEDIA_DEVICES#USABILITY": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 1,
+            "n_gold": 0
+          },
+          "OPTICAL_DRIVES#GENERAL": {
+            "precision": 0.5,
+            "recall": 0.5,
+            "f1": 0.5,
+            "tp": 1,
+            "n_pred": 2,
+            "n_gold": 2
+          },
+          "OS#DESIGN_FEATURES": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 7,
+            "n_gold": 2
+          },
+          "OS#GENERAL": {
+            "precision": 0.5,
+            "recall": 0.25,
+            "f1": 0.3333333333333333,
+            "tp": 3,
+            "n_pred": 6,
+            "n_gold": 12
+          },
+          "OS#OPERATION_PERFORMANCE": {
+            "precision": 0.25,
+            "recall": 0.07407407407407407,
+            "f1": 0.11428571428571428,
+            "tp": 2,
+            "n_pred": 8,
+            "n_gold": 27
+          },
+          "OS#QUALITY": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 0,
+            "n_gold": 1
+          },
+          "OS#USABILITY": {
+            "precision": 0.14285714285714285,
+            "recall": 0.3333333333333333,
+            "f1": 0.2,
+            "tp": 1,
+            "n_pred": 7,
+            "n_gold": 3
+          },
+          "Out_Of_Scope#DESIGN_FEATURES": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 0,
+            "n_gold": 1
+          },
+          "PORTS#CONNECTIVITY": {
+            "precision": 0.3333333333333333,
+            "recall": 1.0,
+            "f1": 0.5,
+            "tp": 1,
+            "n_pred": 3,
+            "n_gold": 1
+          },
+          "PORTS#DESIGN_FEATURES": {
+            "precision": 0.5,
+            "recall": 0.25,
+            "f1": 0.3333333333333333,
+            "tp": 1,
+            "n_pred": 2,
+            "n_gold": 4
+          },
+          "PORTS#GENERAL": {
+            "precision": 0.4444444444444444,
+            "recall": 0.5,
+            "f1": 0.47058823529411764,
+            "tp": 4,
+            "n_pred": 9,
+            "n_gold": 8
+          },
+          "PORTS#OPERATION_PERFORMANCE": {
+            "precision": 0.42857142857142855,
+            "recall": 0.375,
+            "f1": 0.39999999999999997,
+            "tp": 3,
+            "n_pred": 7,
+            "n_gold": 8
+          },
+          "PORTS#QUALITY": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 0,
+            "n_gold": 5
+          },
+          "PORTS#USABILITY": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 0,
+            "n_gold": 1
+          },
+          "POWER_SUPPLY#DESIGN_FEATURES": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 1,
+            "n_pred": 1,
+            "n_gold": 1
+          },
+          "POWER_SUPPLY#GENERAL": {
+            "precision": 0.16666666666666666,
+            "recall": 0.5,
+            "f1": 0.25,
+            "tp": 1,
+            "n_pred": 6,
+            "n_gold": 2
+          },
+          "POWER_SUPPLY#OPERATION_PERFORMANCE": {
+            "precision": 0.5,
+            "recall": 0.2857142857142857,
+            "f1": 0.36363636363636365,
+            "tp": 2,
+            "n_pred": 4,
+            "n_gold": 7
+          },
+          "POWER_SUPPLY#QUALITY": {
+            "precision": 0.5,
+            "recall": 0.5,
+            "f1": 0.5,
+            "tp": 1,
+            "n_pred": 2,
+            "n_gold": 2
+          },
+          "SHIPPING#GENERAL": {
+            "precision": 0.5,
+            "recall": 0.3333333333333333,
+            "f1": 0.4,
+            "tp": 1,
+            "n_pred": 2,
+            "n_gold": 3
+          },
+          "SHIPPING#OPERATION_PERFORMANCE": {
+            "precision": 1.0,
+            "recall": 0.6666666666666666,
+            "f1": 0.8,
+            "tp": 2,
+            "n_pred": 2,
+            "n_gold": 3
+          },
+          "SHIPPING#QUALITY": {
+            "precision": 0.5,
+            "recall": 1.0,
+            "f1": 0.6666666666666666,
+            "tp": 1,
+            "n_pred": 2,
+            "n_gold": 1
+          },
+          "SOFTWARE#DESIGN_FEATURES": {
+            "precision": 0.5,
+            "recall": 0.2,
+            "f1": 0.28571428571428575,
+            "tp": 2,
+            "n_pred": 4,
+            "n_gold": 10
+          },
+          "SOFTWARE#GENERAL": {
+            "precision": 0.5555555555555556,
+            "recall": 0.625,
+            "f1": 0.5882352941176471,
+            "tp": 5,
+            "n_pred": 9,
+            "n_gold": 8
+          },
+          "SOFTWARE#OPERATION_PERFORMANCE": {
+            "precision": 0.6666666666666666,
+            "recall": 0.8,
+            "f1": 0.7272727272727272,
+            "tp": 12,
+            "n_pred": 18,
+            "n_gold": 15
+          },
+          "SOFTWARE#QUALITY": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 0,
+            "n_gold": 3
+          },
+          "SOFTWARE#USABILITY": {
+            "precision": 0.5,
+            "recall": 0.5,
+            "f1": 0.5,
+            "tp": 2,
+            "n_pred": 4,
+            "n_gold": 4
+          },
+          "SUPPORT#GENERAL": {
+            "precision": 0.72,
+            "recall": 0.6206896551724138,
+            "f1": 0.6666666666666666,
+            "tp": 18,
+            "n_pred": 25,
+            "n_gold": 29
+          },
+          "SUPPORT#OPERATION_PERFORMANCE": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 2,
+            "n_gold": 3
+          },
+          "SUPPORT#QUALITY": {
+            "precision": 1.0,
+            "recall": 0.2,
+            "f1": 0.33333333333333337,
+            "tp": 1,
+            "n_pred": 1,
+            "n_gold": 5
+          },
+          "WARRANTY#GENERAL": {
+            "precision": 0.75,
+            "recall": 0.75,
+            "f1": 0.75,
+            "tp": 3,
+            "n_pred": 4,
+            "n_gold": 4
+          },
+          "WARRANTY#QUALITY": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 1,
+            "n_gold": 0
+          }
+        }
+      },
+      "gold_pairs_discarded": {
+        "n_gold_pairs_unique": 1150,
+        "n_discarded": 138,
+        "rate_discarded": 0.12
+      }
+    },
+    "gold_pairs_no_linked": {
+      "AO": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 1150,
+        "n_pred": 1150,
+        "n_gold": 1150
+      },
+      "ACO": {
+        "precision": 0.6330434782608696,
+        "recall": 0.629757785467128,
+        "f1": 0.6313963573287077,
+        "tp": 728,
+        "n_pred": 1150,
+        "n_gold": 1156
+      },
+      "AOS": {
+        "precision": 0.9130434782608695,
+        "recall": 0.9122502172024327,
+        "f1": 0.9126466753585397,
+        "tp": 1050,
+        "n_pred": 1150,
+        "n_gold": 1151
+      },
+      "ACOS": {
+        "precision": 0.58,
+        "recall": 0.5769896193771626,
+        "f1": 0.5784908933217692,
+        "tp": 667,
+        "n_pred": 1150,
+        "n_gold": 1156
+      },
+      "A-ENT-O": {
+        "precision": 0.8930434782608696,
+        "recall": 0.8930434782608696,
+        "f1": 0.8930434782608696,
+        "tp": 1027,
+        "n_pred": 1150,
+        "n_gold": 1150
+      },
+      "A-ATTR-O": {
+        "precision": 0.7026086956521739,
+        "recall": 0.698961937716263,
+        "f1": 0.7007805724197745,
+        "tp": 808,
+        "n_pred": 1150,
+        "n_gold": 1156
+      },
+      "breakdown_AO": {
+        "EA & EO": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 668,
+          "n_pred": 668,
+          "n_gold": 668
+        },
+        "IA & EO": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 166,
+          "n_pred": 166,
+          "n_gold": 166
+        },
+        "EA & IO": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 252,
+          "n_pred": 252,
+          "n_gold": 252
+        },
+        "IA & IO": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 64,
+          "n_pred": 64,
+          "n_gold": 64
+        }
+      },
+      "breakdown_ACOS": {
+        "EA & EO": {
+          "precision": 0.5988023952095808,
+          "recall": 0.5970149253731343,
+          "f1": 0.5979073243647235,
+          "tp": 400,
+          "n_pred": 668,
+          "n_gold": 670
+        },
+        "IA & EO": {
+          "precision": 0.7289156626506024,
+          "recall": 0.7202380952380952,
+          "f1": 0.7245508982035929,
+          "tp": 121,
+          "n_pred": 166,
+          "n_gold": 168
+        },
+        "EA & IO": {
+          "precision": 0.46825396825396826,
+          "recall": 0.46825396825396826,
+          "f1": 0.46825396825396826,
+          "tp": 118,
+          "n_pred": 252,
+          "n_gold": 252
+        },
+        "IA & IO": {
+          "precision": 0.4375,
+          "recall": 0.42424242424242425,
+          "f1": 0.43076923076923074,
+          "tp": 28,
+          "n_pred": 64,
+          "n_gold": 66
+        }
+      },
+      "category_errors_on_correct_pairs": {
+        "n_pairs_ao_correct": 1150,
+        "category_exact": 728,
+        "entity_ok_attribute_wrong": 299,
+        "attribute_ok_entity_wrong": 80,
+        "both_wrong": 43,
+        "sentiment_ok": 1050,
+        "rates": {
+          "category_exact": 0.6330434782608696,
+          "entity_ok_attribute_wrong": 0.26,
+          "attribute_ok_entity_wrong": 0.06956521739130435,
+          "both_wrong": 0.03739130434782609,
+          "sentiment_ok": 0.9130434782608695
+        },
+        "entity_accuracy": 0.8930434782608696,
+        "attribute_accuracy": 0.7026086956521739
+      },
+      "macro_categories": {
+        "macro_f1_all": 0.38929049996909487,
+        "macro_f1_gold_categories": 0.43735105552083503,
+        "n_categories": 91,
+        "per_category": {
+          "BATTERY#DESIGN_FEATURES": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 2,
+            "n_pred": 2,
+            "n_gold": 2
+          },
+          "BATTERY#GENERAL": {
+            "precision": 0.65,
+            "recall": 0.5909090909090909,
+            "f1": 0.6190476190476191,
+            "tp": 13,
+            "n_pred": 20,
+            "n_gold": 22
+          },
+          "BATTERY#OPERATION_PERFORMANCE": {
+            "precision": 0.6451612903225806,
+            "recall": 0.8333333333333334,
+            "f1": 0.7272727272727272,
+            "tp": 20,
+            "n_pred": 31,
+            "n_gold": 24
+          },
+          "BATTERY#QUALITY": {
+            "precision": 1.0,
+            "recall": 0.125,
+            "f1": 0.2222222222222222,
+            "tp": 1,
+            "n_pred": 1,
+            "n_gold": 8
+          },
+          "COMPANY#DESIGN_FEATURES": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 1,
+            "n_gold": 0
+          },
+          "COMPANY#GENERAL": {
+            "precision": 0.7,
+            "recall": 0.4375,
+            "f1": 0.5384615384615384,
+            "tp": 7,
+            "n_pred": 10,
+            "n_gold": 16
+          },
+          "COMPANY#OPERATION_PERFORMANCE": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 1,
+            "n_gold": 0
+          },
+          "CPU#DESIGN_FEATURES": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 1,
+            "n_gold": 0
+          },
+          "CPU#GENERAL": {
+            "precision": 0.75,
+            "recall": 0.75,
+            "f1": 0.75,
+            "tp": 3,
+            "n_pred": 4,
+            "n_gold": 4
+          },
+          "CPU#OPERATION_PERFORMANCE": {
+            "precision": 0.6666666666666666,
+            "recall": 0.8,
+            "f1": 0.7272727272727272,
+            "tp": 8,
+            "n_pred": 12,
+            "n_gold": 10
+          },
+          "CPU#QUALITY": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 0,
+            "n_gold": 1
+          },
+          "DISPLAY#DESIGN_FEATURES": {
+            "precision": 0.42857142857142855,
+            "recall": 0.6774193548387096,
+            "f1": 0.525,
+            "tp": 21,
+            "n_pred": 49,
+            "n_gold": 31
+          },
+          "DISPLAY#GENERAL": {
+            "precision": 0.625,
+            "recall": 0.3225806451612903,
+            "f1": 0.425531914893617,
+            "tp": 10,
+            "n_pred": 16,
+            "n_gold": 31
+          },
+          "DISPLAY#OPERATION_PERFORMANCE": {
+            "precision": 0.3870967741935484,
+            "recall": 0.48,
+            "f1": 0.42857142857142855,
+            "tp": 12,
+            "n_pred": 31,
+            "n_gold": 25
+          },
+          "DISPLAY#PRICE": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 2,
+            "n_gold": 0
+          },
+          "DISPLAY#QUALITY": {
+            "precision": 0.6428571428571429,
+            "recall": 0.5294117647058824,
+            "f1": 0.5806451612903226,
+            "tp": 9,
+            "n_pred": 14,
+            "n_gold": 17
+          },
+          "DISPLAY#USABILITY": {
+            "precision": 1.0,
+            "recall": 0.5,
+            "f1": 0.6666666666666666,
+            "tp": 1,
+            "n_pred": 1,
+            "n_gold": 2
+          },
+          "FANS&COOLING#DESIGN_FEATURES": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 1,
+            "n_gold": 0
+          },
+          "FANS&COOLING#GENERAL": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 0,
+            "n_gold": 2
+          },
+          "FANS&COOLING#OPERATION_PERFORMANCE": {
+            "precision": 0.25,
+            "recall": 0.5,
+            "f1": 0.3333333333333333,
+            "tp": 1,
+            "n_pred": 4,
+            "n_gold": 2
+          },
+          "FANS&COOLING#QUALITY": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 0,
+            "n_gold": 2
+          },
+          "GRAPHICS#DESIGN_FEATURES": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 0,
+            "n_gold": 1
+          },
+          "GRAPHICS#GENERAL": {
+            "precision": 1.0,
+            "recall": 0.8333333333333334,
+            "f1": 0.9090909090909091,
+            "tp": 5,
+            "n_pred": 5,
+            "n_gold": 6
+          },
+          "GRAPHICS#OPERATION_PERFORMANCE": {
+            "precision": 0.6666666666666666,
+            "recall": 1.0,
+            "f1": 0.8,
+            "tp": 2,
+            "n_pred": 3,
+            "n_gold": 2
+          },
+          "HARDWARE#DESIGN_FEATURES": {
+            "precision": 0.3333333333333333,
+            "recall": 0.125,
+            "f1": 0.18181818181818182,
+            "tp": 1,
+            "n_pred": 3,
+            "n_gold": 8
+          },
+          "HARDWARE#GENERAL": {
+            "precision": 0.6666666666666666,
+            "recall": 0.4,
+            "f1": 0.5,
+            "tp": 4,
+            "n_pred": 6,
+            "n_gold": 10
+          },
+          "HARDWARE#OPERATION_PERFORMANCE": {
+            "precision": 0.4,
+            "recall": 0.14285714285714285,
+            "f1": 0.21052631578947364,
+            "tp": 2,
+            "n_pred": 5,
+            "n_gold": 14
+          },
+          "HARDWARE#QUALITY": {
+            "precision": 0.5,
+            "recall": 0.16666666666666666,
+            "f1": 0.25,
+            "tp": 1,
+            "n_pred": 2,
+            "n_gold": 6
+          },
+          "HARDWARE#USABILITY": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 0,
+            "n_gold": 1
+          },
+          "HARD_DISC#DESIGN_FEATURES": {
+            "precision": 1.0,
+            "recall": 0.3333333333333333,
+            "f1": 0.5,
+            "tp": 1,
+            "n_pred": 1,
+            "n_gold": 3
+          },
+          "HARD_DISC#GENERAL": {
+            "precision": 0.3333333333333333,
+            "recall": 0.5,
+            "f1": 0.4,
+            "tp": 2,
+            "n_pred": 6,
+            "n_gold": 4
+          },
+          "HARD_DISC#OPERATION_PERFORMANCE": {
+            "precision": 0.3333333333333333,
+            "recall": 0.3333333333333333,
+            "f1": 0.3333333333333333,
+            "tp": 2,
+            "n_pred": 6,
+            "n_gold": 6
+          },
+          "HARD_DISC#QUALITY": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 0,
+            "n_gold": 3
+          },
+          "HARD_DISC#USABILITY": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 1,
+            "n_gold": 0
+          },
+          "KEYBOARD#DESIGN_FEATURES": {
+            "precision": 0.7586206896551724,
+            "recall": 0.5238095238095238,
+            "f1": 0.6197183098591549,
+            "tp": 22,
+            "n_pred": 29,
+            "n_gold": 42
+          },
+          "KEYBOARD#GENERAL": {
+            "precision": 0.7142857142857143,
+            "recall": 0.8064516129032258,
+            "f1": 0.7575757575757576,
+            "tp": 25,
+            "n_pred": 35,
+            "n_gold": 31
+          },
+          "KEYBOARD#MISCELLANEOUS": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 0,
+            "n_gold": 1
+          },
+          "KEYBOARD#OPERATION_PERFORMANCE": {
+            "precision": 0.30952380952380953,
+            "recall": 0.65,
+            "f1": 0.41935483870967744,
+            "tp": 13,
+            "n_pred": 42,
+            "n_gold": 20
+          },
+          "KEYBOARD#QUALITY": {
+            "precision": 0.25,
+            "recall": 0.3333333333333333,
+            "f1": 0.28571428571428575,
+            "tp": 1,
+            "n_pred": 4,
+            "n_gold": 3
+          },
+          "KEYBOARD#USABILITY": {
+            "precision": 0.5714285714285714,
+            "recall": 0.5,
+            "f1": 0.5333333333333333,
+            "tp": 4,
+            "n_pred": 7,
+            "n_gold": 8
+          },
+          "LAPTOP#CONNECTIVITY": {
+            "precision": 0.8333333333333334,
+            "recall": 0.7142857142857143,
+            "f1": 0.7692307692307692,
+            "tp": 5,
+            "n_pred": 6,
+            "n_gold": 7
+          },
+          "LAPTOP#DESIGN_FEATURES": {
+            "precision": 0.7894736842105263,
+            "recall": 0.7352941176470589,
+            "f1": 0.7614213197969544,
+            "tp": 75,
+            "n_pred": 95,
+            "n_gold": 102
+          },
+          "LAPTOP#GENERAL": {
+            "precision": 0.8106995884773662,
+            "recall": 0.8208333333333333,
+            "f1": 0.815734989648033,
+            "tp": 197,
+            "n_pred": 243,
+            "n_gold": 240
+          },
+          "LAPTOP#OPERATION_PERFORMANCE": {
+            "precision": 0.6363636363636364,
+            "recall": 0.7647058823529411,
+            "f1": 0.6946564885496184,
+            "tp": 91,
+            "n_pred": 143,
+            "n_gold": 119
+          },
+          "LAPTOP#PORTABILITY": {
+            "precision": 0.75,
+            "recall": 0.46153846153846156,
+            "f1": 0.5714285714285714,
+            "tp": 6,
+            "n_pred": 8,
+            "n_gold": 13
+          },
+          "LAPTOP#PRICE": {
+            "precision": 0.7254901960784313,
+            "recall": 0.925,
+            "f1": 0.8131868131868133,
+            "tp": 37,
+            "n_pred": 51,
+            "n_gold": 40
+          },
+          "LAPTOP#QUALITY": {
+            "precision": 0.6818181818181818,
+            "recall": 0.5,
+            "f1": 0.576923076923077,
+            "tp": 15,
+            "n_pred": 22,
+            "n_gold": 30
+          },
+          "LAPTOP#USABILITY": {
+            "precision": 0.35,
+            "recall": 0.4666666666666667,
+            "f1": 0.4,
+            "tp": 7,
+            "n_pred": 20,
+            "n_gold": 15
+          },
+          "MEMORY#DESIGN_FEATURES": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 1,
+            "n_pred": 1,
+            "n_gold": 1
+          },
+          "MEMORY#GENERAL": {
+            "precision": 0.6666666666666666,
+            "recall": 0.6666666666666666,
+            "f1": 0.6666666666666666,
+            "tp": 2,
+            "n_pred": 3,
+            "n_gold": 3
+          },
+          "MEMORY#OPERATION_PERFORMANCE": {
+            "precision": 0.5,
+            "recall": 0.5,
+            "f1": 0.5,
+            "tp": 1,
+            "n_pred": 2,
+            "n_gold": 2
+          },
+          "MEMORY#USABILITY": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 2,
+            "n_pred": 2,
+            "n_gold": 2
+          },
+          "MOTHERBOARD#GENERAL": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 0,
+            "n_gold": 1
+          },
+          "MOTHERBOARD#OPERATION_PERFORMANCE": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 1,
+            "n_gold": 0
+          },
+          "MOUSE#USABILITY": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 0,
+            "n_gold": 1
+          },
+          "MULTIMEDIA_DEVICES#DESIGN_FEATURES": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 2,
+            "n_gold": 2
+          },
+          "MULTIMEDIA_DEVICES#GENERAL": {
+            "precision": 0.2727272727272727,
+            "recall": 0.42857142857142855,
+            "f1": 0.33333333333333326,
+            "tp": 3,
+            "n_pred": 11,
+            "n_gold": 7
+          },
+          "MULTIMEDIA_DEVICES#OPERATION_PERFORMANCE": {
+            "precision": 0.8181818181818182,
+            "recall": 0.72,
+            "f1": 0.7659574468085107,
+            "tp": 18,
+            "n_pred": 22,
+            "n_gold": 25
+          },
+          "MULTIMEDIA_DEVICES#PRICE": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 1,
+            "n_gold": 0
+          },
+          "MULTIMEDIA_DEVICES#QUALITY": {
+            "precision": 1.0,
+            "recall": 0.6666666666666666,
+            "f1": 0.8,
+            "tp": 2,
+            "n_pred": 2,
+            "n_gold": 3
+          },
+          "MULTIMEDIA_DEVICES#USABILITY": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 1,
+            "n_gold": 0
+          },
+          "OPTICAL_DRIVES#GENERAL": {
+            "precision": 0.5,
+            "recall": 0.5,
+            "f1": 0.5,
+            "tp": 1,
+            "n_pred": 2,
+            "n_gold": 2
+          },
+          "OS#DESIGN_FEATURES": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 7,
+            "n_gold": 2
+          },
+          "OS#GENERAL": {
+            "precision": 0.42857142857142855,
+            "recall": 0.25,
+            "f1": 0.3157894736842105,
+            "tp": 3,
+            "n_pred": 7,
+            "n_gold": 12
+          },
+          "OS#OPERATION_PERFORMANCE": {
+            "precision": 0.3,
+            "recall": 0.1111111111111111,
+            "f1": 0.16216216216216217,
+            "tp": 3,
+            "n_pred": 10,
+            "n_gold": 27
+          },
+          "OS#QUALITY": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 0,
+            "n_gold": 1
+          },
+          "OS#USABILITY": {
+            "precision": 0.09090909090909091,
+            "recall": 0.3333333333333333,
+            "f1": 0.14285714285714288,
+            "tp": 1,
+            "n_pred": 11,
+            "n_gold": 3
+          },
+          "Out_Of_Scope#DESIGN_FEATURES": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 0,
+            "n_gold": 1
+          },
+          "PORTS#CONNECTIVITY": {
+            "precision": 0.25,
+            "recall": 1.0,
+            "f1": 0.4,
+            "tp": 1,
+            "n_pred": 4,
+            "n_gold": 1
+          },
+          "PORTS#DESIGN_FEATURES": {
+            "precision": 0.3333333333333333,
+            "recall": 0.25,
+            "f1": 0.28571428571428575,
+            "tp": 1,
+            "n_pred": 3,
+            "n_gold": 4
+          },
+          "PORTS#GENERAL": {
+            "precision": 0.4,
+            "recall": 0.5,
+            "f1": 0.4444444444444445,
+            "tp": 4,
+            "n_pred": 10,
+            "n_gold": 8
+          },
+          "PORTS#OPERATION_PERFORMANCE": {
+            "precision": 0.5,
+            "recall": 0.5,
+            "f1": 0.5,
+            "tp": 4,
+            "n_pred": 8,
+            "n_gold": 8
+          },
+          "PORTS#QUALITY": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 0,
+            "n_gold": 5
+          },
+          "PORTS#USABILITY": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 0,
+            "n_gold": 1
+          },
+          "POWER_SUPPLY#DESIGN_FEATURES": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 1,
+            "n_pred": 1,
+            "n_gold": 1
+          },
+          "POWER_SUPPLY#GENERAL": {
+            "precision": 0.16666666666666666,
+            "recall": 0.5,
+            "f1": 0.25,
+            "tp": 1,
+            "n_pred": 6,
+            "n_gold": 2
+          },
+          "POWER_SUPPLY#OPERATION_PERFORMANCE": {
+            "precision": 0.4,
+            "recall": 0.2857142857142857,
+            "f1": 0.3333333333333333,
+            "tp": 2,
+            "n_pred": 5,
+            "n_gold": 7
+          },
+          "POWER_SUPPLY#QUALITY": {
+            "precision": 0.5,
+            "recall": 0.5,
+            "f1": 0.5,
+            "tp": 1,
+            "n_pred": 2,
+            "n_gold": 2
+          },
+          "SHIPPING#GENERAL": {
+            "precision": 0.6666666666666666,
+            "recall": 0.6666666666666666,
+            "f1": 0.6666666666666666,
+            "tp": 2,
+            "n_pred": 3,
+            "n_gold": 3
+          },
+          "SHIPPING#OPERATION_PERFORMANCE": {
+            "precision": 1.0,
+            "recall": 0.6666666666666666,
+            "f1": 0.8,
+            "tp": 2,
+            "n_pred": 2,
+            "n_gold": 3
+          },
+          "SHIPPING#QUALITY": {
+            "precision": 0.3333333333333333,
+            "recall": 1.0,
+            "f1": 0.5,
+            "tp": 1,
+            "n_pred": 3,
+            "n_gold": 1
+          },
+          "SOFTWARE#DESIGN_FEATURES": {
+            "precision": 0.6,
+            "recall": 0.3,
+            "f1": 0.4,
+            "tp": 3,
+            "n_pred": 5,
+            "n_gold": 10
+          },
+          "SOFTWARE#GENERAL": {
+            "precision": 0.5,
+            "recall": 0.625,
+            "f1": 0.5555555555555556,
+            "tp": 5,
+            "n_pred": 10,
+            "n_gold": 8
+          },
+          "SOFTWARE#OPERATION_PERFORMANCE": {
+            "precision": 0.631578947368421,
+            "recall": 0.8,
+            "f1": 0.7058823529411765,
+            "tp": 12,
+            "n_pred": 19,
+            "n_gold": 15
+          },
+          "SOFTWARE#QUALITY": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 0,
+            "n_gold": 3
+          },
+          "SOFTWARE#USABILITY": {
+            "precision": 0.5,
+            "recall": 0.5,
+            "f1": 0.5,
+            "tp": 2,
+            "n_pred": 4,
+            "n_gold": 4
+          },
+          "SUPPORT#GENERAL": {
+            "precision": 0.6785714285714286,
+            "recall": 0.6551724137931034,
+            "f1": 0.6666666666666666,
+            "tp": 19,
+            "n_pred": 28,
+            "n_gold": 29
+          },
+          "SUPPORT#OPERATION_PERFORMANCE": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 2,
+            "n_gold": 3
+          },
+          "SUPPORT#QUALITY": {
+            "precision": 1.0,
+            "recall": 0.2,
+            "f1": 0.33333333333333337,
+            "tp": 1,
+            "n_pred": 1,
+            "n_gold": 5
+          },
+          "WARRANTY#GENERAL": {
+            "precision": 0.75,
+            "recall": 0.75,
+            "f1": 0.75,
+            "tp": 3,
+            "n_pred": 4,
+            "n_gold": 4
+          },
+          "WARRANTY#QUALITY": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 1,
+            "n_gold": 0
+          }
+        }
+      }
+    },
+    "cascade_unconstrained": {
+      "AO": {
+        "precision": 0.7790055248618785,
+        "recall": 0.6130434782608696,
+        "f1": 0.6861313868613139,
+        "tp": 705,
+        "n_pred": 905,
+        "n_gold": 1150
+      },
+      "ACO": {
+        "precision": 0.5292817679558011,
+        "recall": 0.4143598615916955,
+        "f1": 0.46482290150412425,
+        "tp": 479,
+        "n_pred": 905,
+        "n_gold": 1156
+      },
+      "AOS": {
+        "precision": 0.7270718232044199,
+        "recall": 0.5716768027801912,
+        "f1": 0.6400778210116732,
+        "tp": 658,
+        "n_pred": 905,
+        "n_gold": 1151
+      },
+      "ACOS": {
+        "precision": 0.4994475138121547,
+        "recall": 0.39100346020761245,
+        "f1": 0.4386220281416788,
+        "tp": 452,
+        "n_pred": 905,
+        "n_gold": 1156
+      },
+      "A-ENT-O": {
+        "precision": 0.7104972375690608,
+        "recall": 0.5591304347826087,
+        "f1": 0.6257907542579075,
+        "tp": 643,
+        "n_pred": 905,
+        "n_gold": 1150
+      },
+      "A-ATTR-O": {
+        "precision": 0.5723756906077349,
+        "recall": 0.44809688581314877,
+        "f1": 0.502668607472101,
+        "tp": 518,
+        "n_pred": 905,
+        "n_gold": 1156
+      },
+      "breakdown_AO": {
+        "EA & EO": {
+          "precision": 0.7715289982425307,
+          "recall": 0.657185628742515,
+          "f1": 0.709781729991916,
+          "tp": 439,
+          "n_pred": 569,
+          "n_gold": 668
+        },
+        "IA & EO": {
+          "precision": 0.832,
+          "recall": 0.6265060240963856,
+          "f1": 0.7147766323024054,
+          "tp": 104,
+          "n_pred": 125,
+          "n_gold": 166
+        },
+        "EA & IO": {
+          "precision": 0.7843137254901961,
+          "recall": 0.47619047619047616,
+          "f1": 0.5925925925925926,
+          "tp": 120,
+          "n_pred": 153,
+          "n_gold": 252
+        },
+        "IA & IO": {
+          "precision": 0.7241379310344828,
+          "recall": 0.65625,
+          "f1": 0.6885245901639345,
+          "tp": 42,
+          "n_pred": 58,
+          "n_gold": 64
+        }
+      },
+      "breakdown_ACOS": {
+        "EA & EO": {
+          "precision": 0.5061511423550088,
+          "recall": 0.4298507462686567,
+          "f1": 0.4648910411622276,
+          "tp": 288,
+          "n_pred": 569,
+          "n_gold": 670
+        },
+        "IA & EO": {
+          "precision": 0.696,
+          "recall": 0.5178571428571429,
+          "f1": 0.5938566552901023,
+          "tp": 87,
+          "n_pred": 125,
+          "n_gold": 168
+        },
+        "EA & IO": {
+          "precision": 0.3660130718954248,
+          "recall": 0.2222222222222222,
+          "f1": 0.27654320987654324,
+          "tp": 56,
+          "n_pred": 153,
+          "n_gold": 252
+        },
+        "IA & IO": {
+          "precision": 0.3620689655172414,
+          "recall": 0.3181818181818182,
+          "f1": 0.33870967741935487,
+          "tp": 21,
+          "n_pred": 58,
+          "n_gold": 66
+        }
+      },
+      "category_errors_on_correct_pairs": {
+        "n_pairs_ao_correct": 705,
+        "category_exact": 479,
+        "entity_ok_attribute_wrong": 164,
+        "attribute_ok_entity_wrong": 39,
+        "both_wrong": 23,
+        "sentiment_ok": 658,
+        "rates": {
+          "category_exact": 0.6794326241134752,
+          "entity_ok_attribute_wrong": 0.2326241134751773,
+          "attribute_ok_entity_wrong": 0.05531914893617021,
+          "both_wrong": 0.032624113475177303,
+          "sentiment_ok": 0.9333333333333333
+        },
+        "entity_accuracy": 0.9120567375886525,
+        "attribute_accuracy": 0.7347517730496453
+      },
+      "macro_categories": {
+        "macro_f1_all": 0.2175099027891657,
+        "macro_f1_gold_categories": 0.24436297720758124,
+        "n_categories": 91,
+        "per_category": {
+          "BATTERY#DESIGN_FEATURES": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 1,
+            "n_gold": 2
+          },
+          "BATTERY#GENERAL": {
+            "precision": 0.6111111111111112,
+            "recall": 0.5,
+            "f1": 0.55,
+            "tp": 11,
+            "n_pred": 18,
+            "n_gold": 22
+          },
+          "BATTERY#OPERATION_PERFORMANCE": {
+            "precision": 0.5217391304347826,
+            "recall": 0.5,
+            "f1": 0.5106382978723404,
+            "tp": 12,
+            "n_pred": 23,
+            "n_gold": 24
+          },
+          "BATTERY#PORTABILITY": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 1,
+            "n_gold": 0
+          },
+          "BATTERY#QUALITY": {
+            "precision": 1.0,
+            "recall": 0.125,
+            "f1": 0.2222222222222222,
+            "tp": 1,
+            "n_pred": 1,
+            "n_gold": 8
+          },
+          "BATTERY#USABILITY": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 1,
+            "n_gold": 0
+          },
+          "COMPANY#GENERAL": {
+            "precision": 0.6,
+            "recall": 0.1875,
+            "f1": 0.2857142857142857,
+            "tp": 3,
+            "n_pred": 5,
+            "n_gold": 16
+          },
+          "COMPANY#OPERATION_PERFORMANCE": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 1,
+            "n_gold": 0
+          },
+          "CPU#GENERAL": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 1,
+            "n_gold": 4
+          },
+          "CPU#OPERATION_PERFORMANCE": {
+            "precision": 0.7142857142857143,
+            "recall": 0.5,
+            "f1": 0.588235294117647,
+            "tp": 5,
+            "n_pred": 7,
+            "n_gold": 10
+          },
+          "CPU#QUALITY": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 0,
+            "n_gold": 1
+          },
+          "DISPLAY#DESIGN_FEATURES": {
+            "precision": 0.3055555555555556,
+            "recall": 0.3548387096774194,
+            "f1": 0.3283582089552239,
+            "tp": 11,
+            "n_pred": 36,
+            "n_gold": 31
+          },
+          "DISPLAY#GENERAL": {
+            "precision": 0.5625,
+            "recall": 0.2903225806451613,
+            "f1": 0.3829787234042554,
+            "tp": 9,
+            "n_pred": 16,
+            "n_gold": 31
+          },
+          "DISPLAY#OPERATION_PERFORMANCE": {
+            "precision": 0.3,
+            "recall": 0.36,
+            "f1": 0.3272727272727273,
+            "tp": 9,
+            "n_pred": 30,
+            "n_gold": 25
+          },
+          "DISPLAY#PRICE": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 1,
+            "n_gold": 0
+          },
+          "DISPLAY#QUALITY": {
+            "precision": 0.5,
+            "recall": 0.23529411764705882,
+            "f1": 0.31999999999999995,
+            "tp": 4,
+            "n_pred": 8,
+            "n_gold": 17
+          },
+          "DISPLAY#USABILITY": {
+            "precision": 1.0,
+            "recall": 0.5,
+            "f1": 0.6666666666666666,
+            "tp": 1,
+            "n_pred": 1,
+            "n_gold": 2
+          },
+          "FANS&COOLING#DESIGN_FEATURES": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 1,
+            "n_gold": 0
+          },
+          "FANS&COOLING#GENERAL": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 0,
+            "n_gold": 2
+          },
+          "FANS&COOLING#OPERATION_PERFORMANCE": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 2,
+            "n_gold": 2
+          },
+          "FANS&COOLING#QUALITY": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 0,
+            "n_gold": 2
+          },
+          "GRAPHICS#DESIGN_FEATURES": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 0,
+            "n_gold": 1
+          },
+          "GRAPHICS#GENERAL": {
+            "precision": 0.75,
+            "recall": 0.5,
+            "f1": 0.6,
+            "tp": 3,
+            "n_pred": 4,
+            "n_gold": 6
+          },
+          "GRAPHICS#OPERATION_PERFORMANCE": {
+            "precision": 1.0,
+            "recall": 0.5,
+            "f1": 0.6666666666666666,
+            "tp": 1,
+            "n_pred": 1,
+            "n_gold": 2
+          },
+          "HARDWARE#DESIGN_FEATURES": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 2,
+            "n_gold": 8
+          },
+          "HARDWARE#GENERAL": {
+            "precision": 0.25,
+            "recall": 0.1,
+            "f1": 0.14285714285714288,
+            "tp": 1,
+            "n_pred": 4,
+            "n_gold": 10
+          },
+          "HARDWARE#OPERATION_PERFORMANCE": {
+            "precision": 0.25,
+            "recall": 0.07142857142857142,
+            "f1": 0.11111111111111112,
+            "tp": 1,
+            "n_pred": 4,
+            "n_gold": 14
+          },
+          "HARDWARE#QUALITY": {
+            "precision": 0.3333333333333333,
+            "recall": 0.16666666666666666,
+            "f1": 0.2222222222222222,
+            "tp": 1,
+            "n_pred": 3,
+            "n_gold": 6
+          },
+          "HARDWARE#USABILITY": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 0,
+            "n_gold": 1
+          },
+          "HARD_DISC#DESIGN_FEATURES": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 0,
+            "n_gold": 3
+          },
+          "HARD_DISC#GENERAL": {
+            "precision": 0.3333333333333333,
+            "recall": 0.25,
+            "f1": 0.28571428571428575,
+            "tp": 1,
+            "n_pred": 3,
+            "n_gold": 4
+          },
+          "HARD_DISC#OPERATION_PERFORMANCE": {
+            "precision": 0.4,
+            "recall": 0.3333333333333333,
+            "f1": 0.3636363636363636,
+            "tp": 2,
+            "n_pred": 5,
+            "n_gold": 6
+          },
+          "HARD_DISC#QUALITY": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 0,
+            "n_gold": 3
+          },
+          "HARD_DISC#USABILITY": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 1,
+            "n_gold": 0
+          },
+          "KEYBOARD#DESIGN_FEATURES": {
+            "precision": 0.5789473684210527,
+            "recall": 0.2619047619047619,
+            "f1": 0.3606557377049181,
+            "tp": 11,
+            "n_pred": 19,
+            "n_gold": 42
+          },
+          "KEYBOARD#GENERAL": {
+            "precision": 0.625,
+            "recall": 0.6451612903225806,
+            "f1": 0.634920634920635,
+            "tp": 20,
+            "n_pred": 32,
+            "n_gold": 31
+          },
+          "KEYBOARD#MISCELLANEOUS": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 0,
+            "n_gold": 1
+          },
+          "KEYBOARD#OPERATION_PERFORMANCE": {
+            "precision": 0.2777777777777778,
+            "recall": 0.5,
+            "f1": 0.35714285714285715,
+            "tp": 10,
+            "n_pred": 36,
+            "n_gold": 20
+          },
+          "KEYBOARD#QUALITY": {
+            "precision": 0.3333333333333333,
+            "recall": 0.3333333333333333,
+            "f1": 0.3333333333333333,
+            "tp": 1,
+            "n_pred": 3,
+            "n_gold": 3
+          },
+          "KEYBOARD#USABILITY": {
+            "precision": 0.6666666666666666,
+            "recall": 0.5,
+            "f1": 0.5714285714285715,
+            "tp": 4,
+            "n_pred": 6,
+            "n_gold": 8
+          },
+          "LAPTOP#CONNECTIVITY": {
+            "precision": 0.6,
+            "recall": 0.42857142857142855,
+            "f1": 0.5,
+            "tp": 3,
+            "n_pred": 5,
+            "n_gold": 7
+          },
+          "LAPTOP#DESIGN_FEATURES": {
+            "precision": 0.618421052631579,
+            "recall": 0.46078431372549017,
+            "f1": 0.5280898876404494,
+            "tp": 47,
+            "n_pred": 76,
+            "n_gold": 102
+          },
+          "LAPTOP#GENERAL": {
+            "precision": 0.7083333333333334,
+            "recall": 0.6375,
+            "f1": 0.6710526315789473,
+            "tp": 153,
+            "n_pred": 216,
+            "n_gold": 240
+          },
+          "LAPTOP#OPERATION_PERFORMANCE": {
+            "precision": 0.6106194690265486,
+            "recall": 0.5798319327731093,
+            "f1": 0.5948275862068966,
+            "tp": 69,
+            "n_pred": 113,
+            "n_gold": 119
+          },
+          "LAPTOP#PORTABILITY": {
+            "precision": 0.5,
+            "recall": 0.23076923076923078,
+            "f1": 0.3157894736842105,
+            "tp": 3,
+            "n_pred": 6,
+            "n_gold": 13
+          },
+          "LAPTOP#PRICE": {
+            "precision": 0.5833333333333334,
+            "recall": 0.525,
+            "f1": 0.5526315789473685,
+            "tp": 21,
+            "n_pred": 36,
+            "n_gold": 40
+          },
+          "LAPTOP#QUALITY": {
+            "precision": 0.42105263157894735,
+            "recall": 0.26666666666666666,
+            "f1": 0.326530612244898,
+            "tp": 8,
+            "n_pred": 19,
+            "n_gold": 30
+          },
+          "LAPTOP#USABILITY": {
+            "precision": 0.26666666666666666,
+            "recall": 0.26666666666666666,
+            "f1": 0.26666666666666666,
+            "tp": 4,
+            "n_pred": 15,
+            "n_gold": 15
+          },
+          "MEMORY#DESIGN_FEATURES": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 1,
+            "n_gold": 1
+          },
+          "MEMORY#GENERAL": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 2,
+            "n_gold": 3
+          },
+          "MEMORY#OPERATION_PERFORMANCE": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 1,
+            "n_gold": 2
+          },
+          "MEMORY#USABILITY": {
+            "precision": 1.0,
+            "recall": 0.5,
+            "f1": 0.6666666666666666,
+            "tp": 1,
+            "n_pred": 1,
+            "n_gold": 2
+          },
+          "MOTHERBOARD#GENERAL": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 0,
+            "n_gold": 1
+          },
+          "MOTHERBOARD#OPERATION_PERFORMANCE": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 1,
+            "n_gold": 0
+          },
+          "MOUSE#USABILITY": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 0,
+            "n_gold": 1
+          },
+          "MULTIMEDIA_DEVICES#DESIGN_FEATURES": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 2,
+            "n_gold": 2
+          },
+          "MULTIMEDIA_DEVICES#GENERAL": {
+            "precision": 0.2727272727272727,
+            "recall": 0.42857142857142855,
+            "f1": 0.33333333333333326,
+            "tp": 3,
+            "n_pred": 11,
+            "n_gold": 7
+          },
+          "MULTIMEDIA_DEVICES#OPERATION_PERFORMANCE": {
+            "precision": 0.6,
+            "recall": 0.36,
+            "f1": 0.45,
+            "tp": 9,
+            "n_pred": 15,
+            "n_gold": 25
+          },
+          "MULTIMEDIA_DEVICES#PRICE": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 1,
+            "n_gold": 0
+          },
+          "MULTIMEDIA_DEVICES#QUALITY": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 2,
+            "n_gold": 3
+          },
+          "MULTIMEDIA_DEVICES#USABILITY": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 1,
+            "n_gold": 0
+          },
+          "OPTICAL_DRIVES#GENERAL": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 1,
+            "n_gold": 2
+          },
+          "OS#DESIGN_FEATURES": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 4,
+            "n_gold": 2
+          },
+          "OS#GENERAL": {
+            "precision": 0.2857142857142857,
+            "recall": 0.16666666666666666,
+            "f1": 0.2105263157894737,
+            "tp": 2,
+            "n_pred": 7,
+            "n_gold": 12
+          },
+          "OS#OPERATION_PERFORMANCE": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 4,
+            "n_gold": 27
+          },
+          "OS#QUALITY": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 0,
+            "n_gold": 1
+          },
+          "OS#USABILITY": {
+            "precision": 0.25,
+            "recall": 0.3333333333333333,
+            "f1": 0.28571428571428575,
+            "tp": 1,
+            "n_pred": 4,
+            "n_gold": 3
+          },
+          "Out_Of_Scope#DESIGN_FEATURES": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 0,
+            "n_gold": 1
+          },
+          "PORTS#CONNECTIVITY": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 1,
+            "n_gold": 1
+          },
+          "PORTS#DESIGN_FEATURES": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 3,
+            "n_gold": 4
+          },
+          "PORTS#GENERAL": {
+            "precision": 0.3333333333333333,
+            "recall": 0.25,
+            "f1": 0.28571428571428575,
+            "tp": 2,
+            "n_pred": 6,
+            "n_gold": 8
+          },
+          "PORTS#MISCELLANEOUS": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 1,
+            "n_gold": 0
+          },
+          "PORTS#OPERATION_PERFORMANCE": {
+            "precision": 0.2857142857142857,
+            "recall": 0.25,
+            "f1": 0.26666666666666666,
+            "tp": 2,
+            "n_pred": 7,
+            "n_gold": 8
+          },
+          "PORTS#QUALITY": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 0,
+            "n_gold": 5
+          },
+          "PORTS#USABILITY": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 0,
+            "n_gold": 1
+          },
+          "POWER_SUPPLY#DESIGN_FEATURES": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 1,
+            "n_pred": 1,
+            "n_gold": 1
+          },
+          "POWER_SUPPLY#GENERAL": {
+            "precision": 0.2,
+            "recall": 0.5,
+            "f1": 0.28571428571428575,
+            "tp": 1,
+            "n_pred": 5,
+            "n_gold": 2
+          },
+          "POWER_SUPPLY#OPERATION_PERFORMANCE": {
+            "precision": 0.3333333333333333,
+            "recall": 0.14285714285714285,
+            "f1": 0.2,
+            "tp": 1,
+            "n_pred": 3,
+            "n_gold": 7
+          },
+          "POWER_SUPPLY#QUALITY": {
+            "precision": 0.5,
+            "recall": 0.5,
+            "f1": 0.5,
+            "tp": 1,
+            "n_pred": 2,
+            "n_gold": 2
+          },
+          "SHIPPING#GENERAL": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 1,
+            "n_gold": 3
+          },
+          "SHIPPING#OPERATION_PERFORMANCE": {
+            "precision": 1.0,
+            "recall": 0.3333333333333333,
+            "f1": 0.5,
+            "tp": 1,
+            "n_pred": 1,
+            "n_gold": 3
+          },
+          "SHIPPING#QUALITY": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 1,
+            "n_gold": 1
+          },
+          "SOFTWARE#DESIGN_FEATURES": {
+            "precision": 0.5,
+            "recall": 0.1,
+            "f1": 0.16666666666666669,
+            "tp": 1,
+            "n_pred": 2,
+            "n_gold": 10
+          },
+          "SOFTWARE#GENERAL": {
+            "precision": 0.4,
+            "recall": 0.25,
+            "f1": 0.3076923076923077,
+            "tp": 2,
+            "n_pred": 5,
+            "n_gold": 8
+          },
+          "SOFTWARE#OPERATION_PERFORMANCE": {
+            "precision": 0.3125,
+            "recall": 0.3333333333333333,
+            "f1": 0.3225806451612903,
+            "tp": 5,
+            "n_pred": 16,
+            "n_gold": 15
+          },
+          "SOFTWARE#QUALITY": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 0,
+            "n_gold": 3
+          },
+          "SOFTWARE#USABILITY": {
+            "precision": 0.3333333333333333,
+            "recall": 0.25,
+            "f1": 0.28571428571428575,
+            "tp": 1,
+            "n_pred": 3,
+            "n_gold": 4
+          },
+          "SUPPORT#GENERAL": {
+            "precision": 0.6190476190476191,
+            "recall": 0.4482758620689655,
+            "f1": 0.52,
+            "tp": 13,
+            "n_pred": 21,
+            "n_gold": 29
+          },
+          "SUPPORT#OPERATION_PERFORMANCE": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 1,
+            "n_gold": 3
+          },
+          "SUPPORT#QUALITY": {
+            "precision": 1.0,
+            "recall": 0.2,
+            "f1": 0.33333333333333337,
+            "tp": 1,
+            "n_pred": 1,
+            "n_gold": 5
+          },
+          "WARRANTY#GENERAL": {
+            "precision": 0.3333333333333333,
+            "recall": 0.25,
+            "f1": 0.28571428571428575,
+            "tp": 1,
+            "n_pred": 3,
+            "n_gold": 4
+          }
+        }
+      },
+      "cardinality": {
+        "mae": 0.3762254901960784,
+        "exact_rate": 0.7205882352941176,
+        "mean_gold": 1.4166666666666667,
+        "mean_pred": 1.1090686274509804,
+        "prf_by_gold_count": {
+          "1": {
+            "precision": 0.47368421052631576,
+            "recall": 0.4484536082474227,
+            "f1": 0.4607237422771403,
+            "tp": 261,
+            "n_pred": 551,
+            "n_gold": 582,
+            "n_sentences": 582
+          },
+          "2": {
+            "precision": 0.5506607929515418,
+            "recall": 0.3834355828220859,
+            "f1": 0.4520795660036166,
+            "tp": 125,
+            "n_pred": 227,
+            "n_gold": 326,
+            "n_sentences": 163
+          },
+          "3+": {
+            "precision": 0.5196850393700787,
+            "recall": 0.2661290322580645,
+            "f1": 0.352,
+            "tp": 66,
+            "n_pred": 127,
+            "n_gold": 248,
+            "n_sentences": 71
+          }
+        },
+        "table_gold_rows_x_pred_cols": {
+          "0": {
+            "0": 0,
+            "1": 0,
+            "2": 0,
+            "3+": 0
+          },
+          "1": {
+            "0": 55,
+            "1": 504,
+            "2": 22,
+            "3+": 1
+          },
+          "2": {
+            "0": 14,
+            "1": 74,
+            "2": 72,
+            "3+": 3
+          },
+          "3+": {
+            "0": 10,
+            "1": 18,
+            "2": 22,
+            "3+": 21
+          }
+        },
+        "labels": [
+          "0",
+          "1",
+          "2",
+          "3+"
+        ]
+      }
+    },
+    "gold_pairs_unconstrained": {
+      "AO": {
+        "precision": 1.0,
+        "recall": 0.88,
+        "f1": 0.9361702127659575,
+        "tp": 1012,
+        "n_pred": 1012,
+        "n_gold": 1150
+      },
+      "ACO": {
+        "precision": 0.6452569169960475,
+        "recall": 0.5648788927335641,
+        "f1": 0.6023985239852399,
+        "tp": 653,
+        "n_pred": 1012,
+        "n_gold": 1156
+      },
+      "AOS": {
+        "precision": 0.9199604743083004,
+        "recall": 0.8088618592528236,
+        "f1": 0.8608414239482199,
+        "tp": 931,
+        "n_pred": 1012,
+        "n_gold": 1151
+      },
+      "ACOS": {
+        "precision": 0.5968379446640316,
+        "recall": 0.5224913494809689,
+        "f1": 0.5571955719557196,
+        "tp": 604,
+        "n_pred": 1012,
+        "n_gold": 1156
+      },
+      "A-ENT-O": {
+        "precision": 0.8952569169960475,
+        "recall": 0.7878260869565218,
+        "f1": 0.8381128584643849,
+        "tp": 906,
+        "n_pred": 1012,
+        "n_gold": 1150
+      },
+      "A-ATTR-O": {
+        "precision": 0.7114624505928854,
+        "recall": 0.6228373702422145,
+        "f1": 0.6642066420664205,
+        "tp": 720,
+        "n_pred": 1012,
+        "n_gold": 1156
+      },
+      "breakdown_AO": {
+        "EA & EO": {
+          "precision": 1.0,
+          "recall": 0.938622754491018,
+          "f1": 0.9683397683397683,
+          "tp": 627,
+          "n_pred": 627,
+          "n_gold": 668
+        },
+        "IA & EO": {
+          "precision": 1.0,
+          "recall": 0.7469879518072289,
+          "f1": 0.8551724137931034,
+          "tp": 124,
+          "n_pred": 124,
+          "n_gold": 166
+        },
+        "EA & IO": {
+          "precision": 1.0,
+          "recall": 0.7817460317460317,
+          "f1": 0.8775055679287306,
+          "tp": 197,
+          "n_pred": 197,
+          "n_gold": 252
+        },
+        "IA & IO": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 64,
+          "n_pred": 64,
+          "n_gold": 64
+        }
+      },
+      "breakdown_ACOS": {
+        "EA & EO": {
+          "precision": 0.6156299840510366,
+          "recall": 0.5761194029850746,
+          "f1": 0.595219737856592,
+          "tp": 386,
+          "n_pred": 627,
+          "n_gold": 670
+        },
+        "IA & EO": {
+          "precision": 0.7903225806451613,
+          "recall": 0.5833333333333334,
+          "f1": 0.6712328767123289,
+          "tp": 98,
+          "n_pred": 124,
+          "n_gold": 168
+        },
+        "EA & IO": {
+          "precision": 0.467005076142132,
+          "recall": 0.36507936507936506,
+          "f1": 0.40979955456570155,
+          "tp": 92,
+          "n_pred": 197,
+          "n_gold": 252
+        },
+        "IA & IO": {
+          "precision": 0.4375,
+          "recall": 0.42424242424242425,
+          "f1": 0.43076923076923074,
+          "tp": 28,
+          "n_pred": 64,
+          "n_gold": 66
+        }
+      },
+      "category_errors_on_correct_pairs": {
+        "n_pairs_ao_correct": 1012,
+        "category_exact": 653,
+        "entity_ok_attribute_wrong": 253,
+        "attribute_ok_entity_wrong": 67,
+        "both_wrong": 39,
+        "sentiment_ok": 931,
+        "rates": {
+          "category_exact": 0.6452569169960475,
+          "entity_ok_attribute_wrong": 0.25,
+          "attribute_ok_entity_wrong": 0.06620553359683795,
+          "both_wrong": 0.038537549407114624,
+          "sentiment_ok": 0.9199604743083004
+        },
+        "entity_accuracy": 0.8952569169960475,
+        "attribute_accuracy": 0.7114624505928854
+      },
+      "macro_categories": {
+        "macro_f1_all": 0.3616626809811222,
+        "macro_f1_gold_categories": 0.4107773660526326,
+        "n_categories": 92,
+        "per_category": {
+          "BATTERY#DESIGN_FEATURES": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 0,
+            "n_gold": 2
+          },
+          "BATTERY#GENERAL": {
+            "precision": 0.65,
+            "recall": 0.5909090909090909,
+            "f1": 0.6190476190476191,
+            "tp": 13,
+            "n_pred": 20,
+            "n_gold": 22
+          },
+          "BATTERY#OPERATION_PERFORMANCE": {
+            "precision": 0.6451612903225806,
+            "recall": 0.8333333333333334,
+            "f1": 0.7272727272727272,
+            "tp": 20,
+            "n_pred": 31,
+            "n_gold": 24
+          },
+          "BATTERY#QUALITY": {
+            "precision": 1.0,
+            "recall": 0.125,
+            "f1": 0.2222222222222222,
+            "tp": 1,
+            "n_pred": 1,
+            "n_gold": 8
+          },
+          "BATTERY#USABILITY": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 1,
+            "n_gold": 0
+          },
+          "COMPANY#DESIGN_FEATURES": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 1,
+            "n_gold": 0
+          },
+          "COMPANY#GENERAL": {
+            "precision": 0.7,
+            "recall": 0.4375,
+            "f1": 0.5384615384615384,
+            "tp": 7,
+            "n_pred": 10,
+            "n_gold": 16
+          },
+          "COMPANY#OPERATION_PERFORMANCE": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 1,
+            "n_gold": 0
+          },
+          "CPU#DESIGN_FEATURES": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 1,
+            "n_gold": 0
+          },
+          "CPU#GENERAL": {
+            "precision": 0.75,
+            "recall": 0.75,
+            "f1": 0.75,
+            "tp": 3,
+            "n_pred": 4,
+            "n_gold": 4
+          },
+          "CPU#OPERATION_PERFORMANCE": {
+            "precision": 0.8,
+            "recall": 0.8,
+            "f1": 0.8000000000000002,
+            "tp": 8,
+            "n_pred": 10,
+            "n_gold": 10
+          },
+          "CPU#QUALITY": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 0,
+            "n_gold": 1
+          },
+          "DISPLAY#DESIGN_FEATURES": {
+            "precision": 0.3902439024390244,
+            "recall": 0.5161290322580645,
+            "f1": 0.4444444444444444,
+            "tp": 16,
+            "n_pred": 41,
+            "n_gold": 31
+          },
+          "DISPLAY#GENERAL": {
+            "precision": 0.6666666666666666,
+            "recall": 0.3225806451612903,
+            "f1": 0.4347826086956521,
+            "tp": 10,
+            "n_pred": 15,
+            "n_gold": 31
+          },
+          "DISPLAY#OPERATION_PERFORMANCE": {
+            "precision": 0.42857142857142855,
+            "recall": 0.48,
+            "f1": 0.4528301886792452,
+            "tp": 12,
+            "n_pred": 28,
+            "n_gold": 25
+          },
+          "DISPLAY#PRICE": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 1,
+            "n_gold": 0
+          },
+          "DISPLAY#QUALITY": {
+            "precision": 0.8888888888888888,
+            "recall": 0.47058823529411764,
+            "f1": 0.6153846153846153,
+            "tp": 8,
+            "n_pred": 9,
+            "n_gold": 17
+          },
+          "DISPLAY#USABILITY": {
+            "precision": 1.0,
+            "recall": 0.5,
+            "f1": 0.6666666666666666,
+            "tp": 1,
+            "n_pred": 1,
+            "n_gold": 2
+          },
+          "FANS&COOLING#DESIGN_FEATURES": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 1,
+            "n_gold": 0
+          },
+          "FANS&COOLING#GENERAL": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 0,
+            "n_gold": 2
+          },
+          "FANS&COOLING#OPERATION_PERFORMANCE": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 3,
+            "n_gold": 2
+          },
+          "FANS&COOLING#QUALITY": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 0,
+            "n_gold": 2
+          },
+          "GRAPHICS#DESIGN_FEATURES": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 0,
+            "n_gold": 1
+          },
+          "GRAPHICS#GENERAL": {
+            "precision": 1.0,
+            "recall": 0.8333333333333334,
+            "f1": 0.9090909090909091,
+            "tp": 5,
+            "n_pred": 5,
+            "n_gold": 6
+          },
+          "GRAPHICS#OPERATION_PERFORMANCE": {
+            "precision": 0.6666666666666666,
+            "recall": 1.0,
+            "f1": 0.8,
+            "tp": 2,
+            "n_pred": 3,
+            "n_gold": 2
+          },
+          "HARDWARE#DESIGN_FEATURES": {
+            "precision": 0.3333333333333333,
+            "recall": 0.125,
+            "f1": 0.18181818181818182,
+            "tp": 1,
+            "n_pred": 3,
+            "n_gold": 8
+          },
+          "HARDWARE#GENERAL": {
+            "precision": 0.6666666666666666,
+            "recall": 0.4,
+            "f1": 0.5,
+            "tp": 4,
+            "n_pred": 6,
+            "n_gold": 10
+          },
+          "HARDWARE#OPERATION_PERFORMANCE": {
+            "precision": 0.25,
+            "recall": 0.07142857142857142,
+            "f1": 0.11111111111111112,
+            "tp": 1,
+            "n_pred": 4,
+            "n_gold": 14
+          },
+          "HARDWARE#QUALITY": {
+            "precision": 0.5,
+            "recall": 0.16666666666666666,
+            "f1": 0.25,
+            "tp": 1,
+            "n_pred": 2,
+            "n_gold": 6
+          },
+          "HARDWARE#USABILITY": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 0,
+            "n_gold": 1
+          },
+          "HARD_DISC#DESIGN_FEATURES": {
+            "precision": 1.0,
+            "recall": 0.3333333333333333,
+            "f1": 0.5,
+            "tp": 1,
+            "n_pred": 1,
+            "n_gold": 3
+          },
+          "HARD_DISC#GENERAL": {
+            "precision": 0.3333333333333333,
+            "recall": 0.5,
+            "f1": 0.4,
+            "tp": 2,
+            "n_pred": 6,
+            "n_gold": 4
+          },
+          "HARD_DISC#OPERATION_PERFORMANCE": {
+            "precision": 0.3333333333333333,
+            "recall": 0.3333333333333333,
+            "f1": 0.3333333333333333,
+            "tp": 2,
+            "n_pred": 6,
+            "n_gold": 6
+          },
+          "HARD_DISC#QUALITY": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 0,
+            "n_gold": 3
+          },
+          "KEYBOARD#DESIGN_FEATURES": {
+            "precision": 0.7083333333333334,
+            "recall": 0.40476190476190477,
+            "f1": 0.5151515151515152,
+            "tp": 17,
+            "n_pred": 24,
+            "n_gold": 42
+          },
+          "KEYBOARD#GENERAL": {
+            "precision": 0.7142857142857143,
+            "recall": 0.8064516129032258,
+            "f1": 0.7575757575757576,
+            "tp": 25,
+            "n_pred": 35,
+            "n_gold": 31
+          },
+          "KEYBOARD#MISCELLANEOUS": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 0,
+            "n_gold": 1
+          },
+          "KEYBOARD#OPERATION_PERFORMANCE": {
+            "precision": 0.325,
+            "recall": 0.65,
+            "f1": 0.43333333333333335,
+            "tp": 13,
+            "n_pred": 40,
+            "n_gold": 20
+          },
+          "KEYBOARD#QUALITY": {
+            "precision": 0.3333333333333333,
+            "recall": 0.3333333333333333,
+            "f1": 0.3333333333333333,
+            "tp": 1,
+            "n_pred": 3,
+            "n_gold": 3
+          },
+          "KEYBOARD#USABILITY": {
+            "precision": 0.5714285714285714,
+            "recall": 0.5,
+            "f1": 0.5333333333333333,
+            "tp": 4,
+            "n_pred": 7,
+            "n_gold": 8
+          },
+          "LAPTOP#CONNECTIVITY": {
+            "precision": 1.0,
+            "recall": 0.5714285714285714,
+            "f1": 0.7272727272727273,
+            "tp": 4,
+            "n_pred": 4,
+            "n_gold": 7
+          },
+          "LAPTOP#DESIGN_FEATURES": {
+            "precision": 0.8045977011494253,
+            "recall": 0.6862745098039216,
+            "f1": 0.7407407407407408,
+            "tp": 70,
+            "n_pred": 87,
+            "n_gold": 102
+          },
+          "LAPTOP#GENERAL": {
+            "precision": 0.8272727272727273,
+            "recall": 0.7583333333333333,
+            "f1": 0.7913043478260869,
+            "tp": 182,
+            "n_pred": 220,
+            "n_gold": 240
+          },
+          "LAPTOP#OPERATION_PERFORMANCE": {
+            "precision": 0.6639344262295082,
+            "recall": 0.680672268907563,
+            "f1": 0.6721991701244814,
+            "tp": 81,
+            "n_pred": 122,
+            "n_gold": 119
+          },
+          "LAPTOP#PORTABILITY": {
+            "precision": 0.6666666666666666,
+            "recall": 0.3076923076923077,
+            "f1": 0.42105263157894735,
+            "tp": 4,
+            "n_pred": 6,
+            "n_gold": 13
+          },
+          "LAPTOP#PRICE": {
+            "precision": 0.7,
+            "recall": 0.7,
+            "f1": 0.7,
+            "tp": 28,
+            "n_pred": 40,
+            "n_gold": 40
+          },
+          "LAPTOP#QUALITY": {
+            "precision": 0.5882352941176471,
+            "recall": 0.3333333333333333,
+            "f1": 0.42553191489361697,
+            "tp": 10,
+            "n_pred": 17,
+            "n_gold": 30
+          },
+          "LAPTOP#USABILITY": {
+            "precision": 0.3076923076923077,
+            "recall": 0.26666666666666666,
+            "f1": 0.28571428571428575,
+            "tp": 4,
+            "n_pred": 13,
+            "n_gold": 15
+          },
+          "MEMORY#DESIGN_FEATURES": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 1,
+            "n_pred": 1,
+            "n_gold": 1
+          },
+          "MEMORY#GENERAL": {
+            "precision": 0.6666666666666666,
+            "recall": 0.6666666666666666,
+            "f1": 0.6666666666666666,
+            "tp": 2,
+            "n_pred": 3,
+            "n_gold": 3
+          },
+          "MEMORY#OPERATION_PERFORMANCE": {
+            "precision": 0.5,
+            "recall": 0.5,
+            "f1": 0.5,
+            "tp": 1,
+            "n_pred": 2,
+            "n_gold": 2
+          },
+          "MEMORY#USABILITY": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 2,
+            "n_pred": 2,
+            "n_gold": 2
+          },
+          "MOTHERBOARD#GENERAL": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 1,
+            "n_gold": 1
+          },
+          "MOTHERBOARD#OPERATION_PERFORMANCE": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 1,
+            "n_gold": 0
+          },
+          "MOUSE#USABILITY": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 0,
+            "n_gold": 1
+          },
+          "MULTIMEDIA_DEVICES#DESIGN_FEATURES": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 0,
+            "n_gold": 2
+          },
+          "MULTIMEDIA_DEVICES#GENERAL": {
+            "precision": 0.2727272727272727,
+            "recall": 0.42857142857142855,
+            "f1": 0.33333333333333326,
+            "tp": 3,
+            "n_pred": 11,
+            "n_gold": 7
+          },
+          "MULTIMEDIA_DEVICES#OPERATION_PERFORMANCE": {
+            "precision": 0.8125,
+            "recall": 0.52,
+            "f1": 0.6341463414634146,
+            "tp": 13,
+            "n_pred": 16,
+            "n_gold": 25
+          },
+          "MULTIMEDIA_DEVICES#PRICE": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 1,
+            "n_gold": 0
+          },
+          "MULTIMEDIA_DEVICES#QUALITY": {
+            "precision": 1.0,
+            "recall": 0.6666666666666666,
+            "f1": 0.8,
+            "tp": 2,
+            "n_pred": 2,
+            "n_gold": 3
+          },
+          "MULTIMEDIA_DEVICES#USABILITY": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 1,
+            "n_gold": 0
+          },
+          "OPTICAL_DRIVES#GENERAL": {
+            "precision": 0.5,
+            "recall": 0.5,
+            "f1": 0.5,
+            "tp": 1,
+            "n_pred": 2,
+            "n_gold": 2
+          },
+          "OS#DESIGN_FEATURES": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 7,
+            "n_gold": 2
+          },
+          "OS#GENERAL": {
+            "precision": 0.5,
+            "recall": 0.25,
+            "f1": 0.3333333333333333,
+            "tp": 3,
+            "n_pred": 6,
+            "n_gold": 12
+          },
+          "OS#OPERATION_PERFORMANCE": {
+            "precision": 0.25,
+            "recall": 0.07407407407407407,
+            "f1": 0.11428571428571428,
+            "tp": 2,
+            "n_pred": 8,
+            "n_gold": 27
+          },
+          "OS#QUALITY": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 0,
+            "n_gold": 1
+          },
+          "OS#USABILITY": {
+            "precision": 0.14285714285714285,
+            "recall": 0.3333333333333333,
+            "f1": 0.2,
+            "tp": 1,
+            "n_pred": 7,
+            "n_gold": 3
+          },
+          "Out_Of_Scope#DESIGN_FEATURES": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 0,
+            "n_gold": 1
+          },
+          "PORTS#CONNECTIVITY": {
+            "precision": 0.3333333333333333,
+            "recall": 1.0,
+            "f1": 0.5,
+            "tp": 1,
+            "n_pred": 3,
+            "n_gold": 1
+          },
+          "PORTS#DESIGN_FEATURES": {
+            "precision": 0.5,
+            "recall": 0.25,
+            "f1": 0.3333333333333333,
+            "tp": 1,
+            "n_pred": 2,
+            "n_gold": 4
+          },
+          "PORTS#GENERAL": {
+            "precision": 0.5714285714285714,
+            "recall": 0.5,
+            "f1": 0.5333333333333333,
+            "tp": 4,
+            "n_pred": 7,
+            "n_gold": 8
+          },
+          "PORTS#MISCELLANEOUS": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 2,
+            "n_gold": 0
+          },
+          "PORTS#OPERATION_PERFORMANCE": {
+            "precision": 0.42857142857142855,
+            "recall": 0.375,
+            "f1": 0.39999999999999997,
+            "tp": 3,
+            "n_pred": 7,
+            "n_gold": 8
+          },
+          "PORTS#QUALITY": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 0,
+            "n_gold": 5
+          },
+          "PORTS#USABILITY": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 0,
+            "n_gold": 1
+          },
+          "POWER_SUPPLY#DESIGN_FEATURES": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 1,
+            "n_pred": 1,
+            "n_gold": 1
+          },
+          "POWER_SUPPLY#GENERAL": {
+            "precision": 0.16666666666666666,
+            "recall": 0.5,
+            "f1": 0.25,
+            "tp": 1,
+            "n_pred": 6,
+            "n_gold": 2
+          },
+          "POWER_SUPPLY#OPERATION_PERFORMANCE": {
+            "precision": 0.5,
+            "recall": 0.2857142857142857,
+            "f1": 0.36363636363636365,
+            "tp": 2,
+            "n_pred": 4,
+            "n_gold": 7
+          },
+          "POWER_SUPPLY#QUALITY": {
+            "precision": 0.5,
+            "recall": 0.5,
+            "f1": 0.5,
+            "tp": 1,
+            "n_pred": 2,
+            "n_gold": 2
+          },
+          "SHIPPING#GENERAL": {
+            "precision": 0.5,
+            "recall": 0.3333333333333333,
+            "f1": 0.4,
+            "tp": 1,
+            "n_pred": 2,
+            "n_gold": 3
+          },
+          "SHIPPING#OPERATION_PERFORMANCE": {
+            "precision": 1.0,
+            "recall": 0.6666666666666666,
+            "f1": 0.8,
+            "tp": 2,
+            "n_pred": 2,
+            "n_gold": 3
+          },
+          "SHIPPING#QUALITY": {
+            "precision": 0.5,
+            "recall": 1.0,
+            "f1": 0.6666666666666666,
+            "tp": 1,
+            "n_pred": 2,
+            "n_gold": 1
+          },
+          "SOFTWARE#DESIGN_FEATURES": {
+            "precision": 0.5,
+            "recall": 0.2,
+            "f1": 0.28571428571428575,
+            "tp": 2,
+            "n_pred": 4,
+            "n_gold": 10
+          },
+          "SOFTWARE#GENERAL": {
+            "precision": 0.5555555555555556,
+            "recall": 0.625,
+            "f1": 0.5882352941176471,
+            "tp": 5,
+            "n_pred": 9,
+            "n_gold": 8
+          },
+          "SOFTWARE#OPERATION_PERFORMANCE": {
+            "precision": 0.6666666666666666,
+            "recall": 0.8,
+            "f1": 0.7272727272727272,
+            "tp": 12,
+            "n_pred": 18,
+            "n_gold": 15
+          },
+          "SOFTWARE#QUALITY": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 0,
+            "n_gold": 3
+          },
+          "SOFTWARE#USABILITY": {
+            "precision": 0.5,
+            "recall": 0.5,
+            "f1": 0.5,
+            "tp": 2,
+            "n_pred": 4,
+            "n_gold": 4
+          },
+          "SUPPORT#GENERAL": {
+            "precision": 0.72,
+            "recall": 0.6206896551724138,
+            "f1": 0.6666666666666666,
+            "tp": 18,
+            "n_pred": 25,
+            "n_gold": 29
+          },
+          "SUPPORT#OPERATION_PERFORMANCE": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 2,
+            "n_gold": 3
+          },
+          "SUPPORT#QUALITY": {
+            "precision": 1.0,
+            "recall": 0.2,
+            "f1": 0.33333333333333337,
+            "tp": 1,
+            "n_pred": 1,
+            "n_gold": 5
+          },
+          "WARRANTY#GENERAL": {
+            "precision": 0.75,
+            "recall": 0.75,
+            "f1": 0.75,
+            "tp": 3,
+            "n_pred": 4,
+            "n_gold": 4
+          },
+          "WARRANTY#QUALITY": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "n_pred": 1,
+            "n_gold": 0
+          }
+        }
+      }
+    }
+  }
+}

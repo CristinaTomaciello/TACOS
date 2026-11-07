@@ -1,0 +1,69 @@
+{
+  "selection_split": "dev",
+  "selection_mode": "griglia soglia Stage 1 x soglia linked, cascata",
+  "selection_metric": "ACOS micro-F1 (stringhe)",
+  "rule": "migliore senza filtro (linked=0); il filtro si tiene solo se la migliore con filtro guadagna >= 0.005",
+  "tie_break": [
+    "soglia Stage 1 piu' alta",
+    "soglia linked piu' bassa"
+  ],
+  "best_without_filter": {
+    "s1_threshold": 0.5,
+    "linked_threshold": 0.0,
+    "AO_precision": 0.7730870712401056,
+    "AO_recall": 0.6689497716894978,
+    "AO_f1": 0.7172582619339045,
+    "ACOS_precision": 0.525065963060686,
+    "ACOS_recall": 0.4533029612756264,
+    "ACOS_f1": 0.48655256723716384,
+    "n_pred": 379,
+    "quads_per_sentence": 1.1625766871165644
+  },
+  "best_with_filter": {
+    "s1_threshold": 0.2,
+    "linked_threshold": 0.4,
+    "AO_precision": 0.7414634146341463,
+    "AO_recall": 0.6940639269406392,
+    "AO_f1": 0.7169811320754716,
+    "ACOS_precision": 0.5170731707317073,
+    "ACOS_recall": 0.48291571753986334,
+    "ACOS_f1": 0.49941107184923444,
+    "n_pred": 410,
+    "quads_per_sentence": 1.2576687116564418
+  },
+  "gain_with_filter": 0.01285850461207061,
+  "selected_stage1_threshold": 0.2,
+  "selected_threshold": 0.4,
+  "selected_row": {
+    "s1_threshold": 0.2,
+    "linked_threshold": 0.4,
+    "AO_precision": 0.7414634146341463,
+    "AO_recall": 0.6940639269406392,
+    "AO_f1": 0.7169811320754716,
+    "ACOS_precision": 0.5170731707317073,
+    "ACOS_recall": 0.48291571753986334,
+    "ACOS_f1": 0.49941107184923444,
+    "n_pred": 410,
+    "quads_per_sentence": 1.2576687116564418
+  },
+  "reference_current_config": {
+    "s1_threshold": 0.5,
+    "linked_threshold": 0.5,
+    "AO_precision": 0.815028901734104,
+    "AO_recall": 0.6438356164383562,
+    "AO_f1": 0.7193877551020408,
+    "ACOS_precision": 0.5606936416184971,
+    "ACOS_recall": 0.4419134396355353,
+    "ACOS_f1": 0.4942675159235669,
+    "n_pred": 346,
+    "quads_per_sentence": 1.0613496932515338
+  },
+  "stage1_current_threshold": 0.5,
+  "previous_linked_threshold": 0.5,
+  "stage1_reproducibility": {
+    "status": "ok",
+    "sentences_different": 0,
+    "examples": []
+  },
+  "test_used_for_selection": false
+}

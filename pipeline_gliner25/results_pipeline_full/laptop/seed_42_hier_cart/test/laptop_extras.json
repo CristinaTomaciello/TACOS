@@ -1,0 +1,1264 @@
+{
+  "cascade": {
+    "entity": {
+      "per_label": {
+        "BATTERY": {
+          "precision": 0.8490566037735849,
+          "recall": 0.8035714285714286,
+          "f1": 0.8256880733944955,
+          "tp": 45,
+          "n_pred": 53,
+          "n_gold": 56
+        },
+        "COMPANY": {
+          "precision": 0.4444444444444444,
+          "recall": 0.25,
+          "f1": 0.32,
+          "tp": 4,
+          "n_pred": 9,
+          "n_gold": 16
+        },
+        "CPU": {
+          "precision": 0.6470588235294118,
+          "recall": 0.7333333333333333,
+          "f1": 0.6875,
+          "tp": 11,
+          "n_pred": 17,
+          "n_gold": 15
+        },
+        "DISPLAY": {
+          "precision": 0.5798319327731093,
+          "recall": 0.6509433962264151,
+          "f1": 0.6133333333333333,
+          "tp": 69,
+          "n_pred": 119,
+          "n_gold": 106
+        },
+        "FANS&COOLING": {
+          "precision": 0.16666666666666666,
+          "recall": 0.16666666666666666,
+          "f1": 0.16666666666666666,
+          "tp": 1,
+          "n_pred": 6,
+          "n_gold": 6
+        },
+        "GRAPHICS": {
+          "precision": 0.8333333333333334,
+          "recall": 0.5555555555555556,
+          "f1": 0.6666666666666667,
+          "tp": 5,
+          "n_pred": 6,
+          "n_gold": 9
+        },
+        "HARDWARE": {
+          "precision": 0.6428571428571429,
+          "recall": 0.23076923076923078,
+          "f1": 0.339622641509434,
+          "tp": 9,
+          "n_pred": 14,
+          "n_gold": 39
+        },
+        "HARD_DISC": {
+          "precision": 0.4444444444444444,
+          "recall": 0.5,
+          "f1": 0.47058823529411764,
+          "tp": 8,
+          "n_pred": 18,
+          "n_gold": 16
+        },
+        "KEYBOARD": {
+          "precision": 0.6147540983606558,
+          "recall": 0.7142857142857143,
+          "f1": 0.6607929515418502,
+          "tp": 75,
+          "n_pred": 122,
+          "n_gold": 105
+        },
+        "LAPTOP": {
+          "precision": 0.6859083191850595,
+          "recall": 0.7214285714285714,
+          "f1": 0.7032201914708442,
+          "tp": 404,
+          "n_pred": 589,
+          "n_gold": 560
+        },
+        "MEMORY": {
+          "precision": 0.45454545454545453,
+          "recall": 0.625,
+          "f1": 0.5263157894736842,
+          "tp": 5,
+          "n_pred": 11,
+          "n_gold": 8
+        },
+        "MOTHERBOARD": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "n_pred": 1,
+          "n_gold": 1
+        },
+        "MOUSE": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "n_pred": 0,
+          "n_gold": 1
+        },
+        "MULTIMEDIA_DEVICES": {
+          "precision": 0.4666666666666667,
+          "recall": 0.5675675675675675,
+          "f1": 0.5121951219512195,
+          "tp": 21,
+          "n_pred": 45,
+          "n_gold": 37
+        },
+        "OPTICAL_DRIVES": {
+          "precision": 0.5,
+          "recall": 0.5,
+          "f1": 0.5,
+          "tp": 1,
+          "n_pred": 2,
+          "n_gold": 2
+        },
+        "OS": {
+          "precision": 0.5172413793103449,
+          "recall": 0.3333333333333333,
+          "f1": 0.4054054054054054,
+          "tp": 15,
+          "n_pred": 29,
+          "n_gold": 45
+        },
+        "Out_Of_Scope": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "n_pred": 0,
+          "n_gold": 1
+        },
+        "PORTS": {
+          "precision": 0.5714285714285714,
+          "recall": 0.5925925925925926,
+          "f1": 0.5818181818181818,
+          "tp": 16,
+          "n_pred": 28,
+          "n_gold": 27
+        },
+        "POWER_SUPPLY": {
+          "precision": 0.42857142857142855,
+          "recall": 0.5,
+          "f1": 0.4615384615384615,
+          "tp": 6,
+          "n_pred": 14,
+          "n_gold": 12
+        },
+        "SHIPPING": {
+          "precision": 0.25,
+          "recall": 0.14285714285714285,
+          "f1": 0.18181818181818182,
+          "tp": 1,
+          "n_pred": 4,
+          "n_gold": 7
+        },
+        "SOFTWARE": {
+          "precision": 0.5128205128205128,
+          "recall": 0.5,
+          "f1": 0.5063291139240506,
+          "tp": 20,
+          "n_pred": 39,
+          "n_gold": 40
+        },
+        "SUPPORT": {
+          "precision": 0.7916666666666666,
+          "recall": 0.5135135135135135,
+          "f1": 0.6229508196721311,
+          "tp": 19,
+          "n_pred": 24,
+          "n_gold": 37
+        },
+        "WARRANTY": {
+          "precision": 0.5,
+          "recall": 0.5,
+          "f1": 0.5,
+          "tp": 2,
+          "n_pred": 4,
+          "n_gold": 4
+        }
+      },
+      "macro_f1": 0.445758688499075,
+      "n_labels_gold": 23
+    },
+    "attribute": {
+      "per_label": {
+        "CONNECTIVITY": {
+          "precision": 0.36363636363636365,
+          "recall": 0.5,
+          "f1": 0.4210526315789474,
+          "tp": 4,
+          "n_pred": 11,
+          "n_gold": 8
+        },
+        "DESIGN_FEATURES": {
+          "precision": 0.46116504854368934,
+          "recall": 0.4523809523809524,
+          "f1": 0.4567307692307693,
+          "tp": 95,
+          "n_pred": 206,
+          "n_gold": 210
+        },
+        "GENERAL": {
+          "precision": 0.6232558139534884,
+          "recall": 0.6022471910112359,
+          "f1": 0.6125714285714285,
+          "tp": 268,
+          "n_pred": 430,
+          "n_gold": 445
+        },
+        "MISCELLANEOUS": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "n_pred": 0,
+          "n_gold": 1
+        },
+        "OPERATION_PERFORMANCE": {
+          "precision": 0.4573002754820937,
+          "recall": 0.532051282051282,
+          "f1": 0.4918518518518518,
+          "tp": 166,
+          "n_pred": 363,
+          "n_gold": 312
+        },
+        "PORTABILITY": {
+          "precision": 0.5,
+          "recall": 0.3076923076923077,
+          "f1": 0.380952380952381,
+          "tp": 4,
+          "n_pred": 8,
+          "n_gold": 13
+        },
+        "PRICE": {
+          "precision": 0.43137254901960786,
+          "recall": 0.55,
+          "f1": 0.4835164835164835,
+          "tp": 22,
+          "n_pred": 51,
+          "n_gold": 40
+        },
+        "QUALITY": {
+          "precision": 0.4166666666666667,
+          "recall": 0.2222222222222222,
+          "f1": 0.2898550724637681,
+          "tp": 20,
+          "n_pred": 48,
+          "n_gold": 90
+        },
+        "USABILITY": {
+          "precision": 0.40540540540540543,
+          "recall": 0.40540540540540543,
+          "f1": 0.40540540540540543,
+          "tp": 15,
+          "n_pred": 37,
+          "n_gold": 37
+        }
+      },
+      "macro_f1": 0.3935484470634483,
+      "n_labels_gold": 9
+    },
+    "freq_buckets": {
+      "mai vista (0)": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "n_pred": 0,
+        "n_gold": 4,
+        "n_categories_gold": 4
+      },
+      "rara (1-9)": {
+        "precision": 0.3191489361702128,
+        "recall": 0.25862068965517243,
+        "f1": 0.2857142857142857,
+        "tp": 15,
+        "n_pred": 47,
+        "n_gold": 58,
+        "n_categories_gold": 25
+      },
+      "media (10-49)": {
+        "precision": 0.36666666666666664,
+        "recall": 0.3407079646017699,
+        "f1": 0.35321100917431186,
+        "tp": 77,
+        "n_pred": 210,
+        "n_gold": 226,
+        "n_categories_gold": 33
+      },
+      "frequente (50+)": {
+        "precision": 0.5050167224080268,
+        "recall": 0.521889400921659,
+        "f1": 0.513314447592068,
+        "tp": 453,
+        "n_pred": 897,
+        "n_gold": 868,
+        "n_categories_gold": 19
+      }
+    },
+    "unseen": {
+      "n_gold_quads_unseen_category": 4,
+      "recovered_ACOS": 0
+    }
+  },
+  "gold_pairs": {
+    "entity": {
+      "per_label": {
+        "BATTERY": {
+          "precision": 1.0,
+          "recall": 0.9464285714285714,
+          "f1": 0.9724770642201834,
+          "tp": 53,
+          "n_pred": 53,
+          "n_gold": 56
+        },
+        "COMPANY": {
+          "precision": 0.75,
+          "recall": 0.5625,
+          "f1": 0.6428571428571429,
+          "tp": 9,
+          "n_pred": 12,
+          "n_gold": 16
+        },
+        "CPU": {
+          "precision": 0.8666666666666667,
+          "recall": 0.8666666666666667,
+          "f1": 0.8666666666666667,
+          "tp": 13,
+          "n_pred": 15,
+          "n_gold": 15
+        },
+        "DISPLAY": {
+          "precision": 0.8842105263157894,
+          "recall": 0.7924528301886793,
+          "f1": 0.8358208955223881,
+          "tp": 84,
+          "n_pred": 95,
+          "n_gold": 106
+        },
+        "FANS&COOLING": {
+          "precision": 0.75,
+          "recall": 0.5,
+          "f1": 0.6,
+          "tp": 3,
+          "n_pred": 4,
+          "n_gold": 6
+        },
+        "GRAPHICS": {
+          "precision": 0.875,
+          "recall": 0.7777777777777778,
+          "f1": 0.823529411764706,
+          "tp": 7,
+          "n_pred": 8,
+          "n_gold": 9
+        },
+        "HARDWARE": {
+          "precision": 0.8,
+          "recall": 0.3076923076923077,
+          "f1": 0.4444444444444444,
+          "tp": 12,
+          "n_pred": 15,
+          "n_gold": 39
+        },
+        "HARD_DISC": {
+          "precision": 0.8461538461538461,
+          "recall": 0.6875,
+          "f1": 0.7586206896551724,
+          "tp": 11,
+          "n_pred": 13,
+          "n_gold": 16
+        },
+        "KEYBOARD": {
+          "precision": 0.8073394495412844,
+          "recall": 0.8380952380952381,
+          "f1": 0.822429906542056,
+          "tp": 88,
+          "n_pred": 109,
+          "n_gold": 105
+        },
+        "LAPTOP": {
+          "precision": 0.9274509803921569,
+          "recall": 0.8446428571428571,
+          "f1": 0.8841121495327102,
+          "tp": 473,
+          "n_pred": 510,
+          "n_gold": 560
+        },
+        "MEMORY": {
+          "precision": 0.875,
+          "recall": 0.875,
+          "f1": 0.875,
+          "tp": 7,
+          "n_pred": 8,
+          "n_gold": 8
+        },
+        "MOTHERBOARD": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "n_pred": 1,
+          "n_gold": 1
+        },
+        "MOUSE": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "n_pred": 0,
+          "n_gold": 1
+        },
+        "MULTIMEDIA_DEVICES": {
+          "precision": 0.8709677419354839,
+          "recall": 0.7297297297297297,
+          "f1": 0.7941176470588235,
+          "tp": 27,
+          "n_pred": 31,
+          "n_gold": 37
+        },
+        "OPTICAL_DRIVES": {
+          "precision": 0.5,
+          "recall": 0.5,
+          "f1": 0.5,
+          "tp": 1,
+          "n_pred": 2,
+          "n_gold": 2
+        },
+        "OS": {
+          "precision": 0.9285714285714286,
+          "recall": 0.5777777777777777,
+          "f1": 0.7123287671232876,
+          "tp": 26,
+          "n_pred": 28,
+          "n_gold": 45
+        },
+        "Out_Of_Scope": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "n_pred": 0,
+          "n_gold": 1
+        },
+        "PORTS": {
+          "precision": 0.9523809523809523,
+          "recall": 0.7407407407407407,
+          "f1": 0.8333333333333334,
+          "tp": 20,
+          "n_pred": 21,
+          "n_gold": 27
+        },
+        "POWER_SUPPLY": {
+          "precision": 0.6923076923076923,
+          "recall": 0.75,
+          "f1": 0.7199999999999999,
+          "tp": 9,
+          "n_pred": 13,
+          "n_gold": 12
+        },
+        "SHIPPING": {
+          "precision": 0.6666666666666666,
+          "recall": 0.5714285714285714,
+          "f1": 0.6153846153846153,
+          "tp": 4,
+          "n_pred": 6,
+          "n_gold": 7
+        },
+        "SOFTWARE": {
+          "precision": 0.8285714285714286,
+          "recall": 0.725,
+          "f1": 0.7733333333333333,
+          "tp": 29,
+          "n_pred": 35,
+          "n_gold": 40
+        },
+        "SUPPORT": {
+          "precision": 0.9285714285714286,
+          "recall": 0.7027027027027027,
+          "f1": 0.7999999999999999,
+          "tp": 26,
+          "n_pred": 28,
+          "n_gold": 37
+        },
+        "WARRANTY": {
+          "precision": 0.8,
+          "recall": 1.0,
+          "f1": 0.888888888888889,
+          "tp": 4,
+          "n_pred": 5,
+          "n_gold": 4
+        }
+      },
+      "macro_f1": 0.659275867666424,
+      "n_labels_gold": 23
+    },
+    "attribute": {
+      "per_label": {
+        "CONNECTIVITY": {
+          "precision": 0.7142857142857143,
+          "recall": 0.625,
+          "f1": 0.6666666666666666,
+          "tp": 5,
+          "n_pred": 7,
+          "n_gold": 8
+        },
+        "DESIGN_FEATURES": {
+          "precision": 0.7028571428571428,
+          "recall": 0.5857142857142857,
+          "f1": 0.638961038961039,
+          "tp": 123,
+          "n_pred": 175,
+          "n_gold": 210
+        },
+        "GENERAL": {
+          "precision": 0.7944862155388471,
+          "recall": 0.7123595505617978,
+          "f1": 0.7511848341232228,
+          "tp": 317,
+          "n_pred": 399,
+          "n_gold": 445
+        },
+        "MISCELLANEOUS": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "n_pred": 0,
+          "n_gold": 1
+        },
+        "OPERATION_PERFORMANCE": {
+          "precision": 0.6525974025974026,
+          "recall": 0.6442307692307693,
+          "f1": 0.6483870967741936,
+          "tp": 201,
+          "n_pred": 308,
+          "n_gold": 312
+        },
+        "PORTABILITY": {
+          "precision": 0.6666666666666666,
+          "recall": 0.3076923076923077,
+          "f1": 0.42105263157894735,
+          "tp": 4,
+          "n_pred": 6,
+          "n_gold": 13
+        },
+        "PRICE": {
+          "precision": 0.6666666666666666,
+          "recall": 0.7,
+          "f1": 0.6829268292682926,
+          "tp": 28,
+          "n_pred": 42,
+          "n_gold": 40
+        },
+        "QUALITY": {
+          "precision": 0.675,
+          "recall": 0.3,
+          "f1": 0.41538461538461535,
+          "tp": 27,
+          "n_pred": 40,
+          "n_gold": 90
+        },
+        "USABILITY": {
+          "precision": 0.45714285714285713,
+          "recall": 0.43243243243243246,
+          "f1": 0.4444444444444445,
+          "tp": 16,
+          "n_pred": 35,
+          "n_gold": 37
+        }
+      },
+      "macro_f1": 0.5187786841334913,
+      "n_labels_gold": 9
+    },
+    "freq_buckets": {
+      "mai vista (0)": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "n_pred": 0,
+        "n_gold": 4,
+        "n_categories_gold": 4
+      },
+      "rara (1-9)": {
+        "precision": 0.5641025641025641,
+        "recall": 0.3793103448275862,
+        "f1": 0.4536082474226804,
+        "tp": 22,
+        "n_pred": 39,
+        "n_gold": 58,
+        "n_categories_gold": 25
+      },
+      "media (10-49)": {
+        "precision": 0.518918918918919,
+        "recall": 0.4247787610619469,
+        "f1": 0.46715328467153283,
+        "tp": 96,
+        "n_pred": 185,
+        "n_gold": 226,
+        "n_categories_gold": 33
+      },
+      "frequente (50+)": {
+        "precision": 0.6802030456852792,
+        "recall": 0.6175115207373272,
+        "f1": 0.6473429951690821,
+        "tp": 536,
+        "n_pred": 788,
+        "n_gold": 868,
+        "n_categories_gold": 19
+      }
+    },
+    "unseen": {
+      "n_gold_quads_unseen_category": 4,
+      "recovered_ACOS": 0
+    }
+  },
+  "cascade_unconstrained": {
+    "entity": {
+      "per_label": {
+        "BATTERY": {
+          "precision": 0.8490566037735849,
+          "recall": 0.8035714285714286,
+          "f1": 0.8256880733944955,
+          "tp": 45,
+          "n_pred": 53,
+          "n_gold": 56
+        },
+        "COMPANY": {
+          "precision": 0.4444444444444444,
+          "recall": 0.25,
+          "f1": 0.32,
+          "tp": 4,
+          "n_pred": 9,
+          "n_gold": 16
+        },
+        "CPU": {
+          "precision": 0.6470588235294118,
+          "recall": 0.7333333333333333,
+          "f1": 0.6875,
+          "tp": 11,
+          "n_pred": 17,
+          "n_gold": 15
+        },
+        "DISPLAY": {
+          "precision": 0.5798319327731093,
+          "recall": 0.6509433962264151,
+          "f1": 0.6133333333333333,
+          "tp": 69,
+          "n_pred": 119,
+          "n_gold": 106
+        },
+        "FANS&COOLING": {
+          "precision": 0.16666666666666666,
+          "recall": 0.16666666666666666,
+          "f1": 0.16666666666666666,
+          "tp": 1,
+          "n_pred": 6,
+          "n_gold": 6
+        },
+        "GRAPHICS": {
+          "precision": 0.8333333333333334,
+          "recall": 0.5555555555555556,
+          "f1": 0.6666666666666667,
+          "tp": 5,
+          "n_pred": 6,
+          "n_gold": 9
+        },
+        "HARDWARE": {
+          "precision": 0.6428571428571429,
+          "recall": 0.23076923076923078,
+          "f1": 0.339622641509434,
+          "tp": 9,
+          "n_pred": 14,
+          "n_gold": 39
+        },
+        "HARD_DISC": {
+          "precision": 0.4444444444444444,
+          "recall": 0.5,
+          "f1": 0.47058823529411764,
+          "tp": 8,
+          "n_pred": 18,
+          "n_gold": 16
+        },
+        "KEYBOARD": {
+          "precision": 0.6147540983606558,
+          "recall": 0.7142857142857143,
+          "f1": 0.6607929515418502,
+          "tp": 75,
+          "n_pred": 122,
+          "n_gold": 105
+        },
+        "LAPTOP": {
+          "precision": 0.6870748299319728,
+          "recall": 0.7214285714285714,
+          "f1": 0.7038327526132404,
+          "tp": 404,
+          "n_pred": 588,
+          "n_gold": 560
+        },
+        "MEMORY": {
+          "precision": 0.45454545454545453,
+          "recall": 0.625,
+          "f1": 0.5263157894736842,
+          "tp": 5,
+          "n_pred": 11,
+          "n_gold": 8
+        },
+        "MOTHERBOARD": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "n_pred": 2,
+          "n_gold": 1
+        },
+        "MOUSE": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "n_pred": 0,
+          "n_gold": 1
+        },
+        "MULTIMEDIA_DEVICES": {
+          "precision": 0.4666666666666667,
+          "recall": 0.5675675675675675,
+          "f1": 0.5121951219512195,
+          "tp": 21,
+          "n_pred": 45,
+          "n_gold": 37
+        },
+        "OPTICAL_DRIVES": {
+          "precision": 0.5,
+          "recall": 0.5,
+          "f1": 0.5,
+          "tp": 1,
+          "n_pred": 2,
+          "n_gold": 2
+        },
+        "OS": {
+          "precision": 0.5172413793103449,
+          "recall": 0.3333333333333333,
+          "f1": 0.4054054054054054,
+          "tp": 15,
+          "n_pred": 29,
+          "n_gold": 45
+        },
+        "Out_Of_Scope": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "n_pred": 0,
+          "n_gold": 1
+        },
+        "PORTS": {
+          "precision": 0.5714285714285714,
+          "recall": 0.5925925925925926,
+          "f1": 0.5818181818181818,
+          "tp": 16,
+          "n_pred": 28,
+          "n_gold": 27
+        },
+        "POWER_SUPPLY": {
+          "precision": 0.42857142857142855,
+          "recall": 0.5,
+          "f1": 0.4615384615384615,
+          "tp": 6,
+          "n_pred": 14,
+          "n_gold": 12
+        },
+        "SHIPPING": {
+          "precision": 0.25,
+          "recall": 0.14285714285714285,
+          "f1": 0.18181818181818182,
+          "tp": 1,
+          "n_pred": 4,
+          "n_gold": 7
+        },
+        "SOFTWARE": {
+          "precision": 0.5128205128205128,
+          "recall": 0.5,
+          "f1": 0.5063291139240506,
+          "tp": 20,
+          "n_pred": 39,
+          "n_gold": 40
+        },
+        "SUPPORT": {
+          "precision": 0.7916666666666666,
+          "recall": 0.5135135135135135,
+          "f1": 0.6229508196721311,
+          "tp": 19,
+          "n_pred": 24,
+          "n_gold": 37
+        },
+        "WARRANTY": {
+          "precision": 0.5,
+          "recall": 0.5,
+          "f1": 0.5,
+          "tp": 2,
+          "n_pred": 4,
+          "n_gold": 4
+        }
+      },
+      "macro_f1": 0.4457853215922226,
+      "n_labels_gold": 23
+    },
+    "attribute": {
+      "per_label": {
+        "CONNECTIVITY": {
+          "precision": 0.36363636363636365,
+          "recall": 0.5,
+          "f1": 0.4210526315789474,
+          "tp": 4,
+          "n_pred": 11,
+          "n_gold": 8
+        },
+        "DESIGN_FEATURES": {
+          "precision": 0.4585365853658537,
+          "recall": 0.44761904761904764,
+          "f1": 0.45301204819277113,
+          "tp": 94,
+          "n_pred": 205,
+          "n_gold": 210
+        },
+        "GENERAL": {
+          "precision": 0.6261682242990654,
+          "recall": 0.6022471910112359,
+          "f1": 0.6139747995418098,
+          "tp": 268,
+          "n_pred": 428,
+          "n_gold": 445
+        },
+        "MISCELLANEOUS": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "n_pred": 1,
+          "n_gold": 1
+        },
+        "OPERATION_PERFORMANCE": {
+          "precision": 0.4585635359116022,
+          "recall": 0.532051282051282,
+          "f1": 0.4925816023738873,
+          "tp": 166,
+          "n_pred": 362,
+          "n_gold": 312
+        },
+        "PORTABILITY": {
+          "precision": 0.4444444444444444,
+          "recall": 0.3076923076923077,
+          "f1": 0.3636363636363637,
+          "tp": 4,
+          "n_pred": 9,
+          "n_gold": 13
+        },
+        "PRICE": {
+          "precision": 0.43137254901960786,
+          "recall": 0.55,
+          "f1": 0.4835164835164835,
+          "tp": 22,
+          "n_pred": 51,
+          "n_gold": 40
+        },
+        "QUALITY": {
+          "precision": 0.4166666666666667,
+          "recall": 0.2222222222222222,
+          "f1": 0.2898550724637681,
+          "tp": 20,
+          "n_pred": 48,
+          "n_gold": 90
+        },
+        "USABILITY": {
+          "precision": 0.38461538461538464,
+          "recall": 0.40540540540540543,
+          "f1": 0.39473684210526316,
+          "tp": 15,
+          "n_pred": 39,
+          "n_gold": 37
+        }
+      },
+      "macro_f1": 0.3902628714899216,
+      "n_labels_gold": 9
+    },
+    "freq_buckets": {
+      "mai vista (0)": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "n_pred": 5,
+        "n_gold": 4,
+        "n_categories_gold": 4
+      },
+      "rara (1-9)": {
+        "precision": 0.30434782608695654,
+        "recall": 0.2413793103448276,
+        "f1": 0.2692307692307692,
+        "tp": 14,
+        "n_pred": 46,
+        "n_gold": 58,
+        "n_categories_gold": 25
+      },
+      "media (10-49)": {
+        "precision": 0.3701923076923077,
+        "recall": 0.3407079646017699,
+        "f1": 0.3548387096774194,
+        "tp": 77,
+        "n_pred": 208,
+        "n_gold": 226,
+        "n_categories_gold": 33
+      },
+      "frequente (50+)": {
+        "precision": 0.506145251396648,
+        "recall": 0.521889400921659,
+        "f1": 0.5138967668746456,
+        "tp": 453,
+        "n_pred": 895,
+        "n_gold": 868,
+        "n_categories_gold": 19
+      }
+    },
+    "unseen": {
+      "n_gold_quads_unseen_category": 4,
+      "recovered_ACOS": 0
+    }
+  },
+  "gold_pairs_unconstrained": {
+    "entity": {
+      "per_label": {
+        "BATTERY": {
+          "precision": 1.0,
+          "recall": 0.9464285714285714,
+          "f1": 0.9724770642201834,
+          "tp": 53,
+          "n_pred": 53,
+          "n_gold": 56
+        },
+        "COMPANY": {
+          "precision": 0.75,
+          "recall": 0.5625,
+          "f1": 0.6428571428571429,
+          "tp": 9,
+          "n_pred": 12,
+          "n_gold": 16
+        },
+        "CPU": {
+          "precision": 0.8666666666666667,
+          "recall": 0.8666666666666667,
+          "f1": 0.8666666666666667,
+          "tp": 13,
+          "n_pred": 15,
+          "n_gold": 15
+        },
+        "DISPLAY": {
+          "precision": 0.8842105263157894,
+          "recall": 0.7924528301886793,
+          "f1": 0.8358208955223881,
+          "tp": 84,
+          "n_pred": 95,
+          "n_gold": 106
+        },
+        "FANS&COOLING": {
+          "precision": 0.75,
+          "recall": 0.5,
+          "f1": 0.6,
+          "tp": 3,
+          "n_pred": 4,
+          "n_gold": 6
+        },
+        "GRAPHICS": {
+          "precision": 0.875,
+          "recall": 0.7777777777777778,
+          "f1": 0.823529411764706,
+          "tp": 7,
+          "n_pred": 8,
+          "n_gold": 9
+        },
+        "HARDWARE": {
+          "precision": 0.8,
+          "recall": 0.3076923076923077,
+          "f1": 0.4444444444444444,
+          "tp": 12,
+          "n_pred": 15,
+          "n_gold": 39
+        },
+        "HARD_DISC": {
+          "precision": 0.8461538461538461,
+          "recall": 0.6875,
+          "f1": 0.7586206896551724,
+          "tp": 11,
+          "n_pred": 13,
+          "n_gold": 16
+        },
+        "KEYBOARD": {
+          "precision": 0.8073394495412844,
+          "recall": 0.8380952380952381,
+          "f1": 0.822429906542056,
+          "tp": 88,
+          "n_pred": 109,
+          "n_gold": 105
+        },
+        "LAPTOP": {
+          "precision": 0.9292730844793713,
+          "recall": 0.8446428571428571,
+          "f1": 0.8849391955098224,
+          "tp": 473,
+          "n_pred": 509,
+          "n_gold": 560
+        },
+        "MEMORY": {
+          "precision": 0.875,
+          "recall": 0.875,
+          "f1": 0.875,
+          "tp": 7,
+          "n_pred": 8,
+          "n_gold": 8
+        },
+        "MOTHERBOARD": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "n_pred": 2,
+          "n_gold": 1
+        },
+        "MOUSE": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "n_pred": 0,
+          "n_gold": 1
+        },
+        "MULTIMEDIA_DEVICES": {
+          "precision": 0.8709677419354839,
+          "recall": 0.7297297297297297,
+          "f1": 0.7941176470588235,
+          "tp": 27,
+          "n_pred": 31,
+          "n_gold": 37
+        },
+        "OPTICAL_DRIVES": {
+          "precision": 0.5,
+          "recall": 0.5,
+          "f1": 0.5,
+          "tp": 1,
+          "n_pred": 2,
+          "n_gold": 2
+        },
+        "OS": {
+          "precision": 0.9285714285714286,
+          "recall": 0.5777777777777777,
+          "f1": 0.7123287671232876,
+          "tp": 26,
+          "n_pred": 28,
+          "n_gold": 45
+        },
+        "Out_Of_Scope": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "n_pred": 0,
+          "n_gold": 1
+        },
+        "PORTS": {
+          "precision": 0.9523809523809523,
+          "recall": 0.7407407407407407,
+          "f1": 0.8333333333333334,
+          "tp": 20,
+          "n_pred": 21,
+          "n_gold": 27
+        },
+        "POWER_SUPPLY": {
+          "precision": 0.6923076923076923,
+          "recall": 0.75,
+          "f1": 0.7199999999999999,
+          "tp": 9,
+          "n_pred": 13,
+          "n_gold": 12
+        },
+        "SHIPPING": {
+          "precision": 0.6666666666666666,
+          "recall": 0.5714285714285714,
+          "f1": 0.6153846153846153,
+          "tp": 4,
+          "n_pred": 6,
+          "n_gold": 7
+        },
+        "SOFTWARE": {
+          "precision": 0.8285714285714286,
+          "recall": 0.725,
+          "f1": 0.7733333333333333,
+          "tp": 29,
+          "n_pred": 35,
+          "n_gold": 40
+        },
+        "SUPPORT": {
+          "precision": 0.9285714285714286,
+          "recall": 0.7027027027027027,
+          "f1": 0.7999999999999999,
+          "tp": 26,
+          "n_pred": 28,
+          "n_gold": 37
+        },
+        "WARRANTY": {
+          "precision": 0.8,
+          "recall": 1.0,
+          "f1": 0.888888888888889,
+          "tp": 4,
+          "n_pred": 5,
+          "n_gold": 4
+        }
+      },
+      "macro_f1": 0.659311826187168,
+      "n_labels_gold": 23
+    },
+    "attribute": {
+      "per_label": {
+        "CONNECTIVITY": {
+          "precision": 0.7142857142857143,
+          "recall": 0.625,
+          "f1": 0.6666666666666666,
+          "tp": 5,
+          "n_pred": 7,
+          "n_gold": 8
+        },
+        "DESIGN_FEATURES": {
+          "precision": 0.7011494252873564,
+          "recall": 0.580952380952381,
+          "f1": 0.6354166666666667,
+          "tp": 122,
+          "n_pred": 174,
+          "n_gold": 210
+        },
+        "GENERAL": {
+          "precision": 0.7984886649874056,
+          "recall": 0.7123595505617978,
+          "f1": 0.7529691211401426,
+          "tp": 317,
+          "n_pred": 397,
+          "n_gold": 445
+        },
+        "MISCELLANEOUS": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "n_pred": 2,
+          "n_gold": 1
+        },
+        "OPERATION_PERFORMANCE": {
+          "precision": 0.6525974025974026,
+          "recall": 0.6442307692307693,
+          "f1": 0.6483870967741936,
+          "tp": 201,
+          "n_pred": 308,
+          "n_gold": 312
+        },
+        "PORTABILITY": {
+          "precision": 0.6666666666666666,
+          "recall": 0.3076923076923077,
+          "f1": 0.42105263157894735,
+          "tp": 4,
+          "n_pred": 6,
+          "n_gold": 13
+        },
+        "PRICE": {
+          "precision": 0.6666666666666666,
+          "recall": 0.7,
+          "f1": 0.6829268292682926,
+          "tp": 28,
+          "n_pred": 42,
+          "n_gold": 40
+        },
+        "QUALITY": {
+          "precision": 0.675,
+          "recall": 0.3,
+          "f1": 0.41538461538461535,
+          "tp": 27,
+          "n_pred": 40,
+          "n_gold": 90
+        },
+        "USABILITY": {
+          "precision": 0.4444444444444444,
+          "recall": 0.43243243243243246,
+          "f1": 0.4383561643835616,
+          "tp": 16,
+          "n_pred": 36,
+          "n_gold": 37
+        }
+      },
+      "macro_f1": 0.517906643540343,
+      "n_labels_gold": 9
+    },
+    "freq_buckets": {
+      "mai vista (0)": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "n_pred": 4,
+        "n_gold": 4,
+        "n_categories_gold": 4
+      },
+      "rara (1-9)": {
+        "precision": 0.5526315789473685,
+        "recall": 0.3620689655172414,
+        "f1": 0.4375,
+        "tp": 21,
+        "n_pred": 38,
+        "n_gold": 58,
+        "n_categories_gold": 25
+      },
+      "media (10-49)": {
+        "precision": 0.5245901639344263,
+        "recall": 0.4247787610619469,
+        "f1": 0.46943765281173594,
+        "tp": 96,
+        "n_pred": 183,
+        "n_gold": 226,
+        "n_categories_gold": 33
+      },
+      "frequente (50+)": {
+        "precision": 0.6810673443456162,
+        "recall": 0.6175115207373272,
+        "f1": 0.6477341389728096,
+        "tp": 536,
+        "n_pred": 787,
+        "n_gold": 868,
+        "n_categories_gold": 19
+      }
+    },
+    "unseen": {
+      "n_gold_quads_unseen_category": 4,
+      "recovered_ACOS": 0
+    }
+  },
+  "C_vs_A": {
+    "cascade": {
+      "n_pairs_kept": 1154,
+      "A_not_allowed_rate": 0.004332755632582322,
+      "C_differs_from_A_rate": 0.004332755632582322,
+      "C_outside_allowed": 0
+    },
+    "gold_pairs": {
+      "n_pairs_kept": 1012,
+      "A_not_allowed_rate": 0.003952569169960474,
+      "C_differs_from_A_rate": 0.003952569169960474,
+      "C_outside_allowed": 0
+    }
+  }
+}

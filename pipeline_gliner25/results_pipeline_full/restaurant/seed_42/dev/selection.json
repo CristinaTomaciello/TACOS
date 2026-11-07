@@ -1,0 +1,21 @@
+{
+  "selection_split": "dev",
+  "selection_mode": "cascade (coppie Stage 1)",
+  "selection_metric": "ACOS micro-F1 (stringhe)",
+  "tie_break": [
+    "closest_to_0.5",
+    "higher"
+  ],
+  "selected_threshold": 0.4,
+  "selected_row": {
+    "threshold": 0.4,
+    "AO_precision": 0.8208955223880597,
+    "AO_recall": 0.66,
+    "AO_f1": 0.7317073170731708,
+    "ACOS_precision": 0.7014925373134329,
+    "ACOS_recall": 0.5423076923076923,
+    "ACOS_f1": 0.6117136659436009,
+    "n_pred": 201
+  },
+  "test_used_for_selection": false
+}

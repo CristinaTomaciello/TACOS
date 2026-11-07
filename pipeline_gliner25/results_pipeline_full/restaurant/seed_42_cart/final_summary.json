@@ -1,0 +1,281 @@
+{
+  "domain": "restaurant",
+  "seed": 42,
+  "stage1_run": "/content/drive/MyDrive/tesi_colab/pipeline_gliner25/results_step1/restaurant/seed_42",
+  "stage2_checkpoint": "/content/drive/MyDrive/tesi_colab/pipeline_gliner25/results_step2/restaurant/seed_42_splittasks/training/best",
+  "linked_threshold": 0.4,
+  "threshold_selection": {
+    "selection_split": "dev",
+    "selection_mode": "cascade (coppie Stage 1: relazione + cartesiane)",
+    "selection_metric": "ACOS micro-F1 (stringhe)",
+    "rule": "migliore senza cartesiane (regola originale); cartesiane tenute solo se guadagnano >= 0.005",
+    "tie_break": [
+      "closest_to_0.5",
+      "higher",
+      "higher threshold_cart"
+    ],
+    "best_without_cart": {
+      "threshold": 0.4,
+      "threshold_cart": 1.01,
+      "AO_precision": 0.8208955223880597,
+      "AO_recall": 0.66,
+      "AO_f1": 0.7317073170731708,
+      "ACOS_precision": 0.7014925373134329,
+      "ACOS_recall": 0.5423076923076923,
+      "ACOS_f1": 0.6117136659436009,
+      "n_pred": 201
+    },
+    "best_with_cart": {
+      "threshold": 0.4,
+      "threshold_cart": 0.95,
+      "AO_precision": 0.746031746031746,
+      "AO_recall": 0.752,
+      "AO_f1": 0.7490039840637451,
+      "ACOS_precision": 0.6507936507936508,
+      "ACOS_recall": 0.6307692307692307,
+      "ACOS_f1": 0.640625,
+      "n_pred": 252
+    },
+    "gain_with_cart": 0.02891133405639912,
+    "selected_threshold": 0.4,
+    "selected_threshold_cart": 0.95,
+    "selected_row": {
+      "threshold": 0.4,
+      "threshold_cart": 0.95,
+      "AO_precision": 0.746031746031746,
+      "AO_recall": 0.752,
+      "AO_f1": 0.7490039840637451,
+      "ACOS_precision": 0.6507936507936508,
+      "ACOS_recall": 0.6307692307692307,
+      "ACOS_f1": 0.640625,
+      "n_pred": 252
+    },
+    "stage1_threshold": 0.4,
+    "entity_threshold": 0.4,
+    "candidate_stats": {
+      "dev": {
+        "rel": 221,
+        "cart": 410
+      },
+      "test": {
+        "rel": 757,
+        "cart": 1599
+      }
+    },
+    "stage1_reproducibility": {
+      "dev": {
+        "sentences_with_different_relation_pairs": 0
+      },
+      "test": {
+        "sentences_with_different_relation_pairs": 0
+      }
+    },
+    "test_used_for_selection": false
+  },
+  "occurrence_rule": "C: max P(linked=yes) tra le combinazioni",
+  "protocol": {
+    "training": false,
+    "threshold_selection_split": "dev (cascata)",
+    "test_used_for_selection": false,
+    "test_evaluated_once": true,
+    "matching": "exact match su stringhe, insiemi per frase"
+  },
+  "stats": {
+    "dev": {
+      "sentences": 171,
+      "gold_quads": 260,
+      "stage1_pairs": 221,
+      "gold_valid_pairs": 251
+    },
+    "test": {
+      "sentences": 583,
+      "gold_quads": 916,
+      "stage1_pairs": 757,
+      "gold_valid_pairs": 896
+    }
+  },
+  "marking_stats": {
+    "dev": {
+      "stage1_pairs": 631,
+      "ambiguous_pairs": 16,
+      "combos_total": 33,
+      "cart_pairs_classified": 410
+    },
+    "test": {
+      "stage1_pairs": 2356,
+      "ambiguous_pairs": 56,
+      "combos_total": 125,
+      "not_found_in_text": 2,
+      "cart_pairs_classified": 1599
+    }
+  },
+  "test": {
+    "cascade": {
+      "AO": {
+        "precision": 0.6631689401888772,
+        "recall": 0.7053571428571429,
+        "f1": 0.6836127636560303,
+        "tp": 632,
+        "n_pred": 953,
+        "n_gold": 896
+      },
+      "ACO": {
+        "precision": 0.6128016789087093,
+        "recall": 0.6375545851528385,
+        "f1": 0.6249331193151418,
+        "tp": 584,
+        "n_pred": 953,
+        "n_gold": 916
+      },
+      "AOS": {
+        "precision": 0.621196222455404,
+        "recall": 0.6607142857142857,
+        "f1": 0.6403461330448891,
+        "tp": 592,
+        "n_pred": 953,
+        "n_gold": 896
+      },
+      "ACOS": {
+        "precision": 0.5729275970619098,
+        "recall": 0.5960698689956332,
+        "f1": 0.5842696629213484,
+        "tp": 546,
+        "n_pred": 953,
+        "n_gold": 916
+      }
+    },
+    "cascade_no_linked": {
+      "AO": {
+        "precision": 0.2939677145284622,
+        "recall": 0.7723214285714286,
+        "f1": 0.4258461538461538,
+        "tp": 692,
+        "n_pred": 2354,
+        "n_gold": 896
+      },
+      "ACO": {
+        "precision": 0.26932880203908244,
+        "recall": 0.6921397379912664,
+        "f1": 0.38776758409785933,
+        "tp": 634,
+        "n_pred": 2354,
+        "n_gold": 916
+      },
+      "AOS": {
+        "precision": 0.2740016992353441,
+        "recall": 0.7198660714285714,
+        "f1": 0.396923076923077,
+        "tp": 645,
+        "n_pred": 2354,
+        "n_gold": 896
+      },
+      "ACOS": {
+        "precision": 0.25191163976210706,
+        "recall": 0.6473799126637555,
+        "f1": 0.362691131498471,
+        "tp": 593,
+        "n_pred": 2354,
+        "n_gold": 916
+      }
+    },
+    "gold_pairs": {
+      "AO": {
+        "precision": 1.0,
+        "recall": 0.8928571428571429,
+        "f1": 0.9433962264150945,
+        "tp": 800,
+        "n_pred": 800,
+        "n_gold": 896
+      },
+      "ACO": {
+        "precision": 0.90125,
+        "recall": 0.787117903930131,
+        "f1": 0.8403263403263402,
+        "tp": 721,
+        "n_pred": 800,
+        "n_gold": 916
+      },
+      "AOS": {
+        "precision": 0.925,
+        "recall": 0.8258928571428571,
+        "f1": 0.8726415094339623,
+        "tp": 740,
+        "n_pred": 800,
+        "n_gold": 896
+      },
+      "ACOS": {
+        "precision": 0.8375,
+        "recall": 0.7314410480349345,
+        "f1": 0.780885780885781,
+        "tp": 670,
+        "n_pred": 800,
+        "n_gold": 916
+      }
+    },
+    "gold_pairs_no_linked": {
+      "AO": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 896,
+        "n_pred": 896,
+        "n_gold": 896
+      },
+      "ACO": {
+        "precision": 0.8962053571428571,
+        "recall": 0.8766375545851528,
+        "f1": 0.8863134657836645,
+        "tp": 803,
+        "n_pred": 896,
+        "n_gold": 916
+      },
+      "AOS": {
+        "precision": 0.921875,
+        "recall": 0.921875,
+        "f1": 0.921875,
+        "tp": 826,
+        "n_pred": 896,
+        "n_gold": 896
+      },
+      "ACOS": {
+        "precision": 0.8325892857142857,
+        "recall": 0.8144104803493449,
+        "f1": 0.8233995584988962,
+        "tp": 746,
+        "n_pred": 896,
+        "n_gold": 916
+      }
+    }
+  },
+  "test_gold_pairs_discarded": {
+    "n_gold_pairs_unique": 896,
+    "n_discarded": 96,
+    "rate_discarded": 0.10714285714285714
+  },
+  "crosscheck_evaluator": {
+    "cascade": {
+      "max_abs_diff": {
+        "AO": 0.0,
+        "ACO": 0.0,
+        "ACOS": 0.0
+      },
+      "evaluator_levels": [
+        "AO",
+        "ACO",
+        "ACOS"
+      ]
+    },
+    "gold_pairs": {
+      "max_abs_diff": {
+        "AO": 0.0,
+        "ACO": 0.0,
+        "ACOS": 0.0
+      },
+      "evaluator_levels": [
+        "AO",
+        "ACO",
+        "ACOS"
+      ]
+    }
+  }
+}

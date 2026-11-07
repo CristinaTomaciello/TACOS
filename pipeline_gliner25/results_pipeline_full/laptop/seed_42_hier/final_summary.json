@@ -1,0 +1,376 @@
+{
+  "domain": "laptop",
+  "seed": 42,
+  "notebook": "pipeline_gliner25_laptop",
+  "stage2_variant": "hier",
+  "stage1_run": "/content/drive/MyDrive/tesi_colab/pipeline_gliner25/results_step1/laptop/seed_42",
+  "stage2_checkpoint": "/content/drive/MyDrive/tesi_colab/pipeline_gliner25/results_step2/laptop/seed_42_hier_splittasks/training/best",
+  "linked_threshold": 0.5,
+  "threshold_selection": {
+    "selection_split": "dev",
+    "selection_mode": "cascade (coppie Stage 1)",
+    "selection_metric": "ACOS micro-F1 (stringhe)",
+    "tie_break": [
+      "closest_to_0.5",
+      "higher"
+    ],
+    "selected_threshold": 0.5,
+    "selected_row": {
+      "threshold": 0.5,
+      "AO_precision": 0.815028901734104,
+      "AO_recall": 0.6438356164383562,
+      "AO_f1": 0.7193877551020408,
+      "ACOS_precision": 0.5606936416184971,
+      "ACOS_recall": 0.4419134396355353,
+      "ACOS_f1": 0.4942675159235669,
+      "n_pred": 346
+    },
+    "test_used_for_selection": false
+  },
+  "occurrence_rule": "C: max P(linked=yes) tra le combinazioni",
+  "protocol": {
+    "training": false,
+    "threshold_selection_split": "dev (cascata)",
+    "test_used_for_selection": false,
+    "test_evaluated_once": true,
+    "matching": "exact match su stringhe, insiemi per frase"
+  },
+  "stats": {
+    "dev": {
+      "sentences": 326,
+      "gold_quads": 439,
+      "stage1_pairs": 379,
+      "gold_valid_pairs": 438,
+      "gold_quads_category_unseen_in_train": 4
+    },
+    "test": {
+      "sentences": 816,
+      "gold_quads": 1156,
+      "stage1_pairs": 1007,
+      "gold_valid_pairs": 1150,
+      "gold_quads_category_unseen_in_train": 4
+    }
+  },
+  "marking_stats": {
+    "dev": {
+      "stage1_pairs": 379,
+      "ambiguous_pairs": 6,
+      "combos_total": 12
+    },
+    "test": {
+      "stage1_pairs": 1007,
+      "ambiguous_pairs": 21,
+      "combos_total": 42,
+      "not_found_in_text": 6
+    }
+  },
+  "test": {
+    "cascade": {
+      "AO": {
+        "precision": 0.7790055248618785,
+        "recall": 0.6130434782608696,
+        "f1": 0.6861313868613139,
+        "tp": 705,
+        "n_pred": 905,
+        "n_gold": 1150
+      },
+      "ACO": {
+        "precision": 0.5303867403314917,
+        "recall": 0.41522491349480967,
+        "f1": 0.4657933042212518,
+        "tp": 480,
+        "n_pred": 905,
+        "n_gold": 1156
+      },
+      "AOS": {
+        "precision": 0.7270718232044199,
+        "recall": 0.5716768027801912,
+        "f1": 0.6400778210116732,
+        "tp": 658,
+        "n_pred": 905,
+        "n_gold": 1151
+      },
+      "ACOS": {
+        "precision": 0.5005524861878453,
+        "recall": 0.39186851211072665,
+        "f1": 0.43959243085880634,
+        "tp": 453,
+        "n_pred": 905,
+        "n_gold": 1156
+      }
+    },
+    "cascade_no_linked": {
+      "AO": {
+        "precision": 0.7452547452547452,
+        "recall": 0.648695652173913,
+        "f1": 0.6936308693630869,
+        "tp": 746,
+        "n_pred": 1001,
+        "n_gold": 1150
+      },
+      "ACO": {
+        "precision": 0.5024975024975025,
+        "recall": 0.435121107266436,
+        "f1": 0.4663885025498377,
+        "tp": 503,
+        "n_pred": 1001,
+        "n_gold": 1156
+      },
+      "AOS": {
+        "precision": 0.6913086913086913,
+        "recall": 0.6012163336229366,
+        "f1": 0.6431226765799257,
+        "tp": 692,
+        "n_pred": 1001,
+        "n_gold": 1151
+      },
+      "ACOS": {
+        "precision": 0.47052947052947053,
+        "recall": 0.40743944636678203,
+        "f1": 0.43671766342141866,
+        "tp": 471,
+        "n_pred": 1001,
+        "n_gold": 1156
+      }
+    },
+    "gold_pairs": {
+      "AO": {
+        "precision": 1.0,
+        "recall": 0.88,
+        "f1": 0.9361702127659575,
+        "tp": 1012,
+        "n_pred": 1012,
+        "n_gold": 1150
+      },
+      "ACO": {
+        "precision": 0.6462450592885376,
+        "recall": 0.5657439446366782,
+        "f1": 0.6033210332103321,
+        "tp": 654,
+        "n_pred": 1012,
+        "n_gold": 1156
+      },
+      "AOS": {
+        "precision": 0.9199604743083004,
+        "recall": 0.8088618592528236,
+        "f1": 0.8608414239482199,
+        "tp": 931,
+        "n_pred": 1012,
+        "n_gold": 1151
+      },
+      "ACOS": {
+        "precision": 0.5978260869565217,
+        "recall": 0.523356401384083,
+        "f1": 0.5581180811808117,
+        "tp": 605,
+        "n_pred": 1012,
+        "n_gold": 1156
+      }
+    },
+    "gold_pairs_no_linked": {
+      "AO": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 1150,
+        "n_pred": 1150,
+        "n_gold": 1150
+      },
+      "ACO": {
+        "precision": 0.6330434782608696,
+        "recall": 0.629757785467128,
+        "f1": 0.6313963573287077,
+        "tp": 728,
+        "n_pred": 1150,
+        "n_gold": 1156
+      },
+      "AOS": {
+        "precision": 0.9130434782608695,
+        "recall": 0.9122502172024327,
+        "f1": 0.9126466753585397,
+        "tp": 1050,
+        "n_pred": 1150,
+        "n_gold": 1151
+      },
+      "ACOS": {
+        "precision": 0.58,
+        "recall": 0.5769896193771626,
+        "f1": 0.5784908933217692,
+        "tp": 667,
+        "n_pred": 1150,
+        "n_gold": 1156
+      }
+    },
+    "cascade_unconstrained": {
+      "AO": {
+        "precision": 0.7790055248618785,
+        "recall": 0.6130434782608696,
+        "f1": 0.6861313868613139,
+        "tp": 705,
+        "n_pred": 905,
+        "n_gold": 1150
+      },
+      "ACO": {
+        "precision": 0.5292817679558011,
+        "recall": 0.4143598615916955,
+        "f1": 0.46482290150412425,
+        "tp": 479,
+        "n_pred": 905,
+        "n_gold": 1156
+      },
+      "AOS": {
+        "precision": 0.7270718232044199,
+        "recall": 0.5716768027801912,
+        "f1": 0.6400778210116732,
+        "tp": 658,
+        "n_pred": 905,
+        "n_gold": 1151
+      },
+      "ACOS": {
+        "precision": 0.4994475138121547,
+        "recall": 0.39100346020761245,
+        "f1": 0.4386220281416788,
+        "tp": 452,
+        "n_pred": 905,
+        "n_gold": 1156
+      }
+    },
+    "gold_pairs_unconstrained": {
+      "AO": {
+        "precision": 1.0,
+        "recall": 0.88,
+        "f1": 0.9361702127659575,
+        "tp": 1012,
+        "n_pred": 1012,
+        "n_gold": 1150
+      },
+      "ACO": {
+        "precision": 0.6452569169960475,
+        "recall": 0.5648788927335641,
+        "f1": 0.6023985239852399,
+        "tp": 653,
+        "n_pred": 1012,
+        "n_gold": 1156
+      },
+      "AOS": {
+        "precision": 0.9199604743083004,
+        "recall": 0.8088618592528236,
+        "f1": 0.8608414239482199,
+        "tp": 931,
+        "n_pred": 1012,
+        "n_gold": 1151
+      },
+      "ACOS": {
+        "precision": 0.5968379446640316,
+        "recall": 0.5224913494809689,
+        "f1": 0.5571955719557196,
+        "tp": 604,
+        "n_pred": 1012,
+        "n_gold": 1156
+      }
+    }
+  },
+  "test_gold_pairs_discarded": {
+    "n_gold_pairs_unique": 1150,
+    "n_discarded": 138,
+    "rate_discarded": 0.12
+  },
+  "crosscheck_evaluator": {
+    "cascade": {
+      "max_abs_diff": {
+        "AO": 0.0,
+        "ACO": 0.0,
+        "ACOS": 0.0
+      },
+      "evaluator_levels": [
+        "AO",
+        "ACO",
+        "ACOS"
+      ]
+    },
+    "gold_pairs": {
+      "max_abs_diff": {
+        "AO": 0.0,
+        "ACO": 0.0,
+        "ACOS": 0.0
+      },
+      "evaluator_levels": [
+        "AO",
+        "ACO",
+        "ACOS"
+      ]
+    }
+  },
+  "laptop_extras": {
+    "macro_f1_entities": {
+      "cascade": 0.3823471618491713,
+      "gold_pairs": 0.659275867666424,
+      "cascade_unconstrained": 0.3823471618491713,
+      "gold_pairs_unconstrained": 0.659311826187168
+    },
+    "macro_f1_attributes": {
+      "cascade": 0.3857386758604649,
+      "gold_pairs": 0.5187786841334913,
+      "cascade_unconstrained": 0.38302436250494204,
+      "gold_pairs_unconstrained": 0.517906643540343
+    },
+    "aco_f1_by_train_frequency": {
+      "cascade": {
+        "mai vista (0)": 0.0,
+        "rara (1-9)": 0.22471910112359553,
+        "media (10-49)": 0.32085561497326204,
+        "frequente (50+)": 0.5144291091593476
+      },
+      "gold_pairs": {
+        "mai vista (0)": 0.0,
+        "rara (1-9)": 0.4536082474226804,
+        "media (10-49)": 0.46715328467153283,
+        "frequente (50+)": 0.6473429951690821
+      },
+      "cascade_unconstrained": {
+        "mai vista (0)": 0.0,
+        "rara (1-9)": 0.20454545454545456,
+        "media (10-49)": 0.32171581769437,
+        "frequente (50+)": 0.5147520401757689
+      },
+      "gold_pairs_unconstrained": {
+        "mai vista (0)": 0.0,
+        "rara (1-9)": 0.4375,
+        "media (10-49)": 0.46943765281173594,
+        "frequente (50+)": 0.6477341389728096
+      }
+    },
+    "unseen": {
+      "cascade": {
+        "n_gold_quads_unseen_category": 4,
+        "recovered_ACOS": 0
+      },
+      "gold_pairs": {
+        "n_gold_quads_unseen_category": 4,
+        "recovered_ACOS": 0
+      },
+      "cascade_unconstrained": {
+        "n_gold_quads_unseen_category": 4,
+        "recovered_ACOS": 0
+      },
+      "gold_pairs_unconstrained": {
+        "n_gold_quads_unseen_category": 4,
+        "recovered_ACOS": 0
+      }
+    },
+    "C_vs_A": {
+      "cascade": {
+        "n_pairs_kept": 905,
+        "A_not_allowed_rate": 0.0033149171270718232,
+        "C_differs_from_A_rate": 0.0033149171270718232,
+        "C_outside_allowed": 0
+      },
+      "gold_pairs": {
+        "n_pairs_kept": 1012,
+        "A_not_allowed_rate": 0.003952569169960474,
+        "C_differs_from_A_rate": 0.003952569169960474,
+        "C_outside_allowed": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,1104 @@
+{
+  "threshold": 0.4,
+  "threshold_cart": 0.95,
+  "marking_stats": {
+    "stage1_pairs": 2356,
+    "ambiguous_pairs": 56,
+    "combos_total": 125,
+    "not_found_in_text": 2,
+    "cart_pairs_classified": 1599
+  },
+  "reports": {
+    "cascade": {
+      "AO": {
+        "precision": 0.6631689401888772,
+        "recall": 0.7053571428571429,
+        "f1": 0.6836127636560303,
+        "tp": 632,
+        "n_pred": 953,
+        "n_gold": 896
+      },
+      "ACO": {
+        "precision": 0.6128016789087093,
+        "recall": 0.6375545851528385,
+        "f1": 0.6249331193151418,
+        "tp": 584,
+        "n_pred": 953,
+        "n_gold": 916
+      },
+      "AOS": {
+        "precision": 0.621196222455404,
+        "recall": 0.6607142857142857,
+        "f1": 0.6403461330448891,
+        "tp": 592,
+        "n_pred": 953,
+        "n_gold": 896
+      },
+      "ACOS": {
+        "precision": 0.5729275970619098,
+        "recall": 0.5960698689956332,
+        "f1": 0.5842696629213484,
+        "tp": 546,
+        "n_pred": 953,
+        "n_gold": 916
+      },
+      "A-ENT-O": {
+        "precision": 0.6358866736621196,
+        "recall": 0.6733333333333333,
+        "f1": 0.6540744738262277,
+        "tp": 606,
+        "n_pred": 953,
+        "n_gold": 900
+      },
+      "A-ATTR-O": {
+        "precision": 0.6190975865687304,
+        "recall": 0.644808743169399,
+        "f1": 0.6316916488222699,
+        "tp": 590,
+        "n_pred": 953,
+        "n_gold": 915
+      },
+      "breakdown_AO": {
+        "EA & EO": {
+          "precision": 0.7081413210445469,
+          "recall": 0.7893835616438356,
+          "f1": 0.7465587044534413,
+          "tp": 461,
+          "n_pred": 651,
+          "n_gold": 584
+        },
+        "IA & EO": {
+          "precision": 0.5592105263157895,
+          "recall": 0.7142857142857143,
+          "f1": 0.6273062730627307,
+          "tp": 85,
+          "n_pred": 152,
+          "n_gold": 119
+        },
+        "EA & IO": {
+          "precision": 0.3815789473684211,
+          "recall": 0.2815533980582524,
+          "f1": 0.324022346368715,
+          "tp": 29,
+          "n_pred": 76,
+          "n_gold": 103
+        },
+        "IA & IO": {
+          "precision": 0.7702702702702703,
+          "recall": 0.6333333333333333,
+          "f1": 0.6951219512195123,
+          "tp": 57,
+          "n_pred": 74,
+          "n_gold": 90
+        }
+      },
+      "breakdown_ACOS": {
+        "EA & EO": {
+          "precision": 0.6282642089093702,
+          "recall": 0.6862416107382551,
+          "f1": 0.6559743384121892,
+          "tp": 409,
+          "n_pred": 651,
+          "n_gold": 596
+        },
+        "IA & EO": {
+          "precision": 0.4605263157894737,
+          "recall": 0.5737704918032787,
+          "f1": 0.510948905109489,
+          "tp": 70,
+          "n_pred": 152,
+          "n_gold": 122
+        },
+        "EA & IO": {
+          "precision": 0.3026315789473684,
+          "recall": 0.21495327102803738,
+          "f1": 0.2513661202185793,
+          "tp": 23,
+          "n_pred": 76,
+          "n_gold": 107
+        },
+        "IA & IO": {
+          "precision": 0.5945945945945946,
+          "recall": 0.4835164835164835,
+          "f1": 0.5333333333333334,
+          "tp": 44,
+          "n_pred": 74,
+          "n_gold": 91
+        }
+      },
+      "category_errors_on_correct_pairs": {
+        "n_pairs_ao_correct": 632,
+        "category_exact": 584,
+        "entity_ok_attribute_wrong": 22,
+        "attribute_ok_entity_wrong": 6,
+        "both_wrong": 20,
+        "sentiment_ok": 592,
+        "rates": {
+          "category_exact": 0.9240506329113924,
+          "entity_ok_attribute_wrong": 0.03481012658227848,
+          "attribute_ok_entity_wrong": 0.00949367088607595,
+          "both_wrong": 0.03164556962025317,
+          "sentiment_ok": 0.9367088607594937
+        },
+        "entity_accuracy": 0.9588607594936709,
+        "attribute_accuracy": 0.9335443037974683
+      },
+      "macro_categories": {
+        "macro_f1_all": 0.5161812239390858,
+        "macro_f1_gold_categories": 0.5161812239390858,
+        "n_categories": 12,
+        "per_category": {
+          "AMBIENCE#GENERAL": {
+            "precision": 0.6421052631578947,
+            "recall": 0.7625,
+            "f1": 0.6971428571428572,
+            "tp": 61,
+            "n_pred": 95,
+            "n_gold": 80
+          },
+          "DRINKS#PRICES": {
+            "precision": 0.25,
+            "recall": 0.25,
+            "f1": 0.25,
+            "tp": 1,
+            "n_pred": 4,
+            "n_gold": 4
+          },
+          "DRINKS#QUALITY": {
+            "precision": 0.6363636363636364,
+            "recall": 0.6666666666666666,
+            "f1": 0.6511627906976744,
+            "tp": 14,
+            "n_pred": 22,
+            "n_gold": 21
+          },
+          "DRINKS#STYLE_OPTIONS": {
+            "precision": 0.5625,
+            "recall": 0.6428571428571429,
+            "f1": 0.6000000000000001,
+            "tp": 9,
+            "n_pred": 16,
+            "n_gold": 14
+          },
+          "FOOD#PRICES": {
+            "precision": 0.42857142857142855,
+            "recall": 0.2608695652173913,
+            "f1": 0.3243243243243243,
+            "tp": 6,
+            "n_pred": 14,
+            "n_gold": 23
+          },
+          "FOOD#QUALITY": {
+            "precision": 0.7350993377483444,
+            "recall": 0.6510263929618768,
+            "f1": 0.6905132192846034,
+            "tp": 222,
+            "n_pred": 302,
+            "n_gold": 341
+          },
+          "FOOD#STYLE_OPTIONS": {
+            "precision": 0.25882352941176473,
+            "recall": 0.4074074074074074,
+            "f1": 0.3165467625899281,
+            "tp": 22,
+            "n_pred": 85,
+            "n_gold": 54
+          },
+          "LOCATION#GENERAL": {
+            "precision": 0.3333333333333333,
+            "recall": 0.5384615384615384,
+            "f1": 0.41176470588235287,
+            "tp": 7,
+            "n_pred": 21,
+            "n_gold": 13
+          },
+          "RESTAURANT#GENERAL": {
+            "precision": 0.65,
+            "recall": 0.6275862068965518,
+            "f1": 0.6385964912280702,
+            "tp": 91,
+            "n_pred": 140,
+            "n_gold": 145
+          },
+          "RESTAURANT#MISCELLANEOUS": {
+            "precision": 0.18604651162790697,
+            "recall": 0.24242424242424243,
+            "f1": 0.2105263157894737,
+            "tp": 8,
+            "n_pred": 43,
+            "n_gold": 33
+          },
+          "RESTAURANT#PRICES": {
+            "precision": 0.6666666666666666,
+            "recall": 0.7,
+            "f1": 0.6829268292682926,
+            "tp": 14,
+            "n_pred": 21,
+            "n_gold": 20
+          },
+          "SERVICE#GENERAL": {
+            "precision": 0.6789473684210526,
+            "recall": 0.7678571428571429,
+            "f1": 0.7206703910614526,
+            "tp": 129,
+            "n_pred": 190,
+            "n_gold": 168
+          }
+        }
+      },
+      "cardinality": {
+        "mae": 0.4716981132075472,
+        "exact_rate": 0.692967409948542,
+        "mean_gold": 1.5711835334476845,
+        "mean_pred": 1.634648370497427,
+        "prf_by_gold_count": {
+          "1": {
+            "precision": 0.5349887133182845,
+            "recall": 0.6405405405405405,
+            "f1": 0.5830258302583026,
+            "tp": 237,
+            "n_pred": 443,
+            "n_gold": 370,
+            "n_sentences": 370
+          },
+          "2": {
+            "precision": 0.5847750865051903,
+            "recall": 0.5709459459459459,
+            "f1": 0.5777777777777778,
+            "tp": 169,
+            "n_pred": 289,
+            "n_gold": 296,
+            "n_sentences": 148
+          },
+          "3+": {
+            "precision": 0.6334841628959276,
+            "recall": 0.56,
+            "f1": 0.5944798301486199,
+            "tp": 140,
+            "n_pred": 221,
+            "n_gold": 250,
+            "n_sentences": 65
+          }
+        },
+        "table_gold_rows_x_pred_cols": {
+          "0": {
+            "0": 0,
+            "1": 0,
+            "2": 0,
+            "3+": 0
+          },
+          "1": {
+            "0": 14,
+            "1": 297,
+            "2": 42,
+            "3+": 17
+          },
+          "2": {
+            "0": 2,
+            "1": 41,
+            "2": 82,
+            "3+": 23
+          },
+          "3+": {
+            "0": 1,
+            "1": 5,
+            "2": 9,
+            "3+": 50
+          }
+        },
+        "labels": [
+          "0",
+          "1",
+          "2",
+          "3+"
+        ]
+      }
+    },
+    "cascade_no_linked": {
+      "AO": {
+        "precision": 0.2939677145284622,
+        "recall": 0.7723214285714286,
+        "f1": 0.4258461538461538,
+        "tp": 692,
+        "n_pred": 2354,
+        "n_gold": 896
+      },
+      "ACO": {
+        "precision": 0.26932880203908244,
+        "recall": 0.6921397379912664,
+        "f1": 0.38776758409785933,
+        "tp": 634,
+        "n_pred": 2354,
+        "n_gold": 916
+      },
+      "AOS": {
+        "precision": 0.2740016992353441,
+        "recall": 0.7198660714285714,
+        "f1": 0.396923076923077,
+        "tp": 645,
+        "n_pred": 2354,
+        "n_gold": 896
+      },
+      "ACOS": {
+        "precision": 0.25191163976210706,
+        "recall": 0.6473799126637555,
+        "f1": 0.362691131498471,
+        "tp": 593,
+        "n_pred": 2354,
+        "n_gold": 916
+      },
+      "A-ENT-O": {
+        "precision": 0.2807986406117247,
+        "recall": 0.7344444444444445,
+        "f1": 0.40626920712968656,
+        "tp": 661,
+        "n_pred": 2354,
+        "n_gold": 900
+      },
+      "A-ATTR-O": {
+        "precision": 0.27187765505522515,
+        "recall": 0.6994535519125683,
+        "f1": 0.39155705108595895,
+        "tp": 640,
+        "n_pred": 2354,
+        "n_gold": 915
+      },
+      "breakdown_AO": {
+        "EA & EO": {
+          "precision": 0.48466257668711654,
+          "recall": 0.8116438356164384,
+          "f1": 0.6069142125480155,
+          "tp": 474,
+          "n_pred": 978,
+          "n_gold": 584
+        },
+        "IA & EO": {
+          "precision": 0.14326241134751774,
+          "recall": 0.8487394957983193,
+          "f1": 0.2451456310679612,
+          "tp": 101,
+          "n_pred": 705,
+          "n_gold": 119
+        },
+        "EA & IO": {
+          "precision": 0.10050251256281408,
+          "recall": 0.5825242718446602,
+          "f1": 0.17142857142857143,
+          "tp": 60,
+          "n_pred": 597,
+          "n_gold": 103
+        },
+        "IA & IO": {
+          "precision": 0.7702702702702703,
+          "recall": 0.6333333333333333,
+          "f1": 0.6951219512195123,
+          "tp": 57,
+          "n_pred": 74,
+          "n_gold": 90
+        }
+      },
+      "breakdown_ACOS": {
+        "EA & EO": {
+          "precision": 0.43047034764826175,
+          "recall": 0.7063758389261745,
+          "f1": 0.5349428208386277,
+          "tp": 421,
+          "n_pred": 978,
+          "n_gold": 596
+        },
+        "IA & EO": {
+          "precision": 0.11631205673758865,
+          "recall": 0.6721311475409836,
+          "f1": 0.1983071342200725,
+          "tp": 82,
+          "n_pred": 705,
+          "n_gold": 122
+        },
+        "EA & IO": {
+          "precision": 0.07705192629815745,
+          "recall": 0.42990654205607476,
+          "f1": 0.13068181818181818,
+          "tp": 46,
+          "n_pred": 597,
+          "n_gold": 107
+        },
+        "IA & IO": {
+          "precision": 0.5945945945945946,
+          "recall": 0.4835164835164835,
+          "f1": 0.5333333333333334,
+          "tp": 44,
+          "n_pred": 74,
+          "n_gold": 91
+        }
+      },
+      "category_errors_on_correct_pairs": {
+        "n_pairs_ao_correct": 692,
+        "category_exact": 634,
+        "entity_ok_attribute_wrong": 27,
+        "attribute_ok_entity_wrong": 6,
+        "both_wrong": 25,
+        "sentiment_ok": 645,
+        "rates": {
+          "category_exact": 0.9161849710982659,
+          "entity_ok_attribute_wrong": 0.03901734104046243,
+          "attribute_ok_entity_wrong": 0.008670520231213872,
+          "both_wrong": 0.036127167630057806,
+          "sentiment_ok": 0.9320809248554913
+        },
+        "entity_accuracy": 0.9552023121387283,
+        "attribute_accuracy": 0.9248554913294798
+      },
+      "macro_categories": {
+        "macro_f1_all": 0.33423313244484715,
+        "macro_f1_gold_categories": 0.33423313244484715,
+        "n_categories": 12,
+        "per_category": {
+          "AMBIENCE#GENERAL": {
+            "precision": 0.22939068100358423,
+            "recall": 0.8,
+            "f1": 0.3565459610027855,
+            "tp": 64,
+            "n_pred": 279,
+            "n_gold": 80
+          },
+          "DRINKS#PRICES": {
+            "precision": 0.25,
+            "recall": 0.25,
+            "f1": 0.25,
+            "tp": 1,
+            "n_pred": 4,
+            "n_gold": 4
+          },
+          "DRINKS#QUALITY": {
+            "precision": 0.24615384615384617,
+            "recall": 0.7619047619047619,
+            "f1": 0.37209302325581395,
+            "tp": 16,
+            "n_pred": 65,
+            "n_gold": 21
+          },
+          "DRINKS#STYLE_OPTIONS": {
+            "precision": 0.1836734693877551,
+            "recall": 0.6428571428571429,
+            "f1": 0.28571428571428575,
+            "tp": 9,
+            "n_pred": 49,
+            "n_gold": 14
+          },
+          "FOOD#PRICES": {
+            "precision": 0.18604651162790697,
+            "recall": 0.34782608695652173,
+            "f1": 0.24242424242424243,
+            "tp": 8,
+            "n_pred": 43,
+            "n_gold": 23
+          },
+          "FOOD#QUALITY": {
+            "precision": 0.28841607565011823,
+            "recall": 0.7155425219941349,
+            "f1": 0.41112047177759065,
+            "tp": 244,
+            "n_pred": 846,
+            "n_gold": 341
+          },
+          "FOOD#STYLE_OPTIONS": {
+            "precision": 0.11320754716981132,
+            "recall": 0.4444444444444444,
+            "f1": 0.18045112781954886,
+            "tp": 24,
+            "n_pred": 212,
+            "n_gold": 54
+          },
+          "LOCATION#GENERAL": {
+            "precision": 0.1320754716981132,
+            "recall": 0.5384615384615384,
+            "f1": 0.2121212121212121,
+            "tp": 7,
+            "n_pred": 53,
+            "n_gold": 13
+          },
+          "RESTAURANT#GENERAL": {
+            "precision": 0.38645418326693226,
+            "recall": 0.6689655172413793,
+            "f1": 0.48989898989898994,
+            "tp": 97,
+            "n_pred": 251,
+            "n_gold": 145
+          },
+          "RESTAURANT#MISCELLANEOUS": {
+            "precision": 0.1527777777777778,
+            "recall": 0.3333333333333333,
+            "f1": 0.20952380952380956,
+            "tp": 11,
+            "n_pred": 72,
+            "n_gold": 33
+          },
+          "RESTAURANT#PRICES": {
+            "precision": 0.42105263157894735,
+            "recall": 0.8,
+            "f1": 0.5517241379310345,
+            "tp": 16,
+            "n_pred": 38,
+            "n_gold": 20
+          },
+          "SERVICE#GENERAL": {
+            "precision": 0.30995475113122173,
+            "recall": 0.8154761904761905,
+            "f1": 0.4491803278688524,
+            "tp": 137,
+            "n_pred": 442,
+            "n_gold": 168
+          }
+        }
+      },
+      "cardinality": {
+        "mae": 2.5660377358490565,
+        "exact_rate": 0.2950257289879931,
+        "mean_gold": 1.5711835334476845,
+        "mean_pred": 4.037735849056604,
+        "prf_by_gold_count": {
+          "1": {
+            "precision": 0.29515938606847697,
+            "recall": 0.6756756756756757,
+            "f1": 0.4108463434675431,
+            "tp": 250,
+            "n_pred": 847,
+            "n_gold": 370,
+            "n_sentences": 370
+          },
+          "2": {
+            "precision": 0.23195876288659795,
+            "recall": 0.6081081081081081,
+            "f1": 0.33582089552238803,
+            "tp": 180,
+            "n_pred": 776,
+            "n_gold": 296,
+            "n_sentences": 148
+          },
+          "3+": {
+            "precision": 0.22298221614227087,
+            "recall": 0.652,
+            "f1": 0.3323139653414883,
+            "tp": 163,
+            "n_pred": 731,
+            "n_gold": 250,
+            "n_sentences": 65
+          }
+        },
+        "table_gold_rows_x_pred_cols": {
+          "0": {
+            "0": 0,
+            "1": 0,
+            "2": 0,
+            "3+": 0
+          },
+          "1": {
+            "0": 1,
+            "1": 160,
+            "2": 21,
+            "3+": 188
+          },
+          "2": {
+            "0": 1,
+            "1": 13,
+            "2": 10,
+            "3+": 124
+          },
+          "3+": {
+            "0": 0,
+            "1": 2,
+            "2": 0,
+            "3+": 63
+          }
+        },
+        "labels": [
+          "0",
+          "1",
+          "2",
+          "3+"
+        ]
+      }
+    },
+    "gold_pairs": {
+      "AO": {
+        "precision": 1.0,
+        "recall": 0.8928571428571429,
+        "f1": 0.9433962264150945,
+        "tp": 800,
+        "n_pred": 800,
+        "n_gold": 896
+      },
+      "ACO": {
+        "precision": 0.90125,
+        "recall": 0.787117903930131,
+        "f1": 0.8403263403263402,
+        "tp": 721,
+        "n_pred": 800,
+        "n_gold": 916
+      },
+      "AOS": {
+        "precision": 0.925,
+        "recall": 0.8258928571428571,
+        "f1": 0.8726415094339623,
+        "tp": 740,
+        "n_pred": 800,
+        "n_gold": 896
+      },
+      "ACOS": {
+        "precision": 0.8375,
+        "recall": 0.7314410480349345,
+        "f1": 0.780885780885781,
+        "tp": 670,
+        "n_pred": 800,
+        "n_gold": 916
+      },
+      "A-ENT-O": {
+        "precision": 0.9425,
+        "recall": 0.8377777777777777,
+        "f1": 0.8870588235294119,
+        "tp": 754,
+        "n_pred": 800,
+        "n_gold": 900
+      },
+      "A-ATTR-O": {
+        "precision": 0.9175,
+        "recall": 0.8021857923497268,
+        "f1": 0.8559766763848397,
+        "tp": 734,
+        "n_pred": 800,
+        "n_gold": 915
+      },
+      "breakdown_AO": {
+        "EA & EO": {
+          "precision": 1.0,
+          "recall": 0.9708904109589042,
+          "f1": 0.9852302345786274,
+          "tp": 567,
+          "n_pred": 567,
+          "n_gold": 584
+        },
+        "IA & EO": {
+          "precision": 1.0,
+          "recall": 0.8319327731092437,
+          "f1": 0.908256880733945,
+          "tp": 99,
+          "n_pred": 99,
+          "n_gold": 119
+        },
+        "EA & IO": {
+          "precision": 1.0,
+          "recall": 0.42718446601941745,
+          "f1": 0.5986394557823129,
+          "tp": 44,
+          "n_pred": 44,
+          "n_gold": 103
+        },
+        "IA & IO": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 90,
+          "n_pred": 90,
+          "n_gold": 90
+        }
+      },
+      "breakdown_ACOS": {
+        "EA & EO": {
+          "precision": 0.8765432098765432,
+          "recall": 0.8338926174496645,
+          "f1": 0.8546861564918316,
+          "tp": 497,
+          "n_pred": 567,
+          "n_gold": 596
+        },
+        "IA & EO": {
+          "precision": 0.7777777777777778,
+          "recall": 0.6311475409836066,
+          "f1": 0.6968325791855203,
+          "tp": 77,
+          "n_pred": 99,
+          "n_gold": 122
+        },
+        "EA & IO": {
+          "precision": 0.7954545454545454,
+          "recall": 0.32710280373831774,
+          "f1": 0.46357615894039733,
+          "tp": 35,
+          "n_pred": 44,
+          "n_gold": 107
+        },
+        "IA & IO": {
+          "precision": 0.6777777777777778,
+          "recall": 0.6703296703296703,
+          "f1": 0.6740331491712707,
+          "tp": 61,
+          "n_pred": 90,
+          "n_gold": 91
+        }
+      },
+      "category_errors_on_correct_pairs": {
+        "n_pairs_ao_correct": 800,
+        "category_exact": 721,
+        "entity_ok_attribute_wrong": 33,
+        "attribute_ok_entity_wrong": 13,
+        "both_wrong": 33,
+        "sentiment_ok": 740,
+        "rates": {
+          "category_exact": 0.90125,
+          "entity_ok_attribute_wrong": 0.04125,
+          "attribute_ok_entity_wrong": 0.01625,
+          "both_wrong": 0.04125,
+          "sentiment_ok": 0.925
+        },
+        "entity_accuracy": 0.9425,
+        "attribute_accuracy": 0.9175
+      },
+      "macro_categories": {
+        "macro_f1_all": 0.7402563294990223,
+        "macro_f1_gold_categories": 0.7402563294990223,
+        "n_categories": 12,
+        "per_category": {
+          "AMBIENCE#GENERAL": {
+            "precision": 0.922077922077922,
+            "recall": 0.8875,
+            "f1": 0.9044585987261146,
+            "tp": 71,
+            "n_pred": 77,
+            "n_gold": 80
+          },
+          "DRINKS#PRICES": {
+            "precision": 0.5,
+            "recall": 0.25,
+            "f1": 0.3333333333333333,
+            "tp": 1,
+            "n_pred": 2,
+            "n_gold": 4
+          },
+          "DRINKS#QUALITY": {
+            "precision": 0.9411764705882353,
+            "recall": 0.7619047619047619,
+            "f1": 0.8421052631578947,
+            "tp": 16,
+            "n_pred": 17,
+            "n_gold": 21
+          },
+          "DRINKS#STYLE_OPTIONS": {
+            "precision": 0.8,
+            "recall": 0.8571428571428571,
+            "f1": 0.8275862068965518,
+            "tp": 12,
+            "n_pred": 15,
+            "n_gold": 14
+          },
+          "FOOD#PRICES": {
+            "precision": 0.9166666666666666,
+            "recall": 0.4782608695652174,
+            "f1": 0.6285714285714286,
+            "tp": 11,
+            "n_pred": 12,
+            "n_gold": 23
+          },
+          "FOOD#QUALITY": {
+            "precision": 0.978494623655914,
+            "recall": 0.8005865102639296,
+            "f1": 0.8806451612903226,
+            "tp": 273,
+            "n_pred": 279,
+            "n_gold": 341
+          },
+          "FOOD#STYLE_OPTIONS": {
+            "precision": 0.6666666666666666,
+            "recall": 0.6666666666666666,
+            "f1": 0.6666666666666666,
+            "tp": 36,
+            "n_pred": 54,
+            "n_gold": 54
+          },
+          "LOCATION#GENERAL": {
+            "precision": 0.7333333333333333,
+            "recall": 0.8461538461538461,
+            "f1": 0.7857142857142856,
+            "tp": 11,
+            "n_pred": 15,
+            "n_gold": 13
+          },
+          "RESTAURANT#GENERAL": {
+            "precision": 0.8778625954198473,
+            "recall": 0.7931034482758621,
+            "f1": 0.8333333333333334,
+            "tp": 115,
+            "n_pred": 131,
+            "n_gold": 145
+          },
+          "RESTAURANT#MISCELLANEOUS": {
+            "precision": 0.4230769230769231,
+            "recall": 0.3333333333333333,
+            "f1": 0.3728813559322034,
+            "tp": 11,
+            "n_pred": 26,
+            "n_gold": 33
+          },
+          "RESTAURANT#PRICES": {
+            "precision": 0.9444444444444444,
+            "recall": 0.85,
+            "f1": 0.8947368421052632,
+            "tp": 17,
+            "n_pred": 18,
+            "n_gold": 20
+          },
+          "SERVICE#GENERAL": {
+            "precision": 0.9545454545454546,
+            "recall": 0.875,
+            "f1": 0.9130434782608695,
+            "tp": 147,
+            "n_pred": 154,
+            "n_gold": 168
+          }
+        }
+      },
+      "gold_pairs_discarded": {
+        "n_gold_pairs_unique": 896,
+        "n_discarded": 96,
+        "rate_discarded": 0.10714285714285714
+      }
+    },
+    "gold_pairs_no_linked": {
+      "AO": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 896,
+        "n_pred": 896,
+        "n_gold": 896
+      },
+      "ACO": {
+        "precision": 0.8962053571428571,
+        "recall": 0.8766375545851528,
+        "f1": 0.8863134657836645,
+        "tp": 803,
+        "n_pred": 896,
+        "n_gold": 916
+      },
+      "AOS": {
+        "precision": 0.921875,
+        "recall": 0.921875,
+        "f1": 0.921875,
+        "tp": 826,
+        "n_pred": 896,
+        "n_gold": 896
+      },
+      "ACOS": {
+        "precision": 0.8325892857142857,
+        "recall": 0.8144104803493449,
+        "f1": 0.8233995584988962,
+        "tp": 746,
+        "n_pred": 896,
+        "n_gold": 916
+      },
+      "A-ENT-O": {
+        "precision": 0.9419642857142857,
+        "recall": 0.9377777777777778,
+        "f1": 0.9398663697104678,
+        "tp": 844,
+        "n_pred": 896,
+        "n_gold": 900
+      },
+      "A-ATTR-O": {
+        "precision": 0.9118303571428571,
+        "recall": 0.892896174863388,
+        "f1": 0.9022639425731639,
+        "tp": 817,
+        "n_pred": 896,
+        "n_gold": 915
+      },
+      "breakdown_AO": {
+        "EA & EO": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 584,
+          "n_pred": 584,
+          "n_gold": 584
+        },
+        "IA & EO": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 119,
+          "n_pred": 119,
+          "n_gold": 119
+        },
+        "EA & IO": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 103,
+          "n_pred": 103,
+          "n_gold": 103
+        },
+        "IA & IO": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 90,
+          "n_pred": 90,
+          "n_gold": 90
+        }
+      },
+      "breakdown_ACOS": {
+        "EA & EO": {
+          "precision": 0.8767123287671232,
+          "recall": 0.8590604026845637,
+          "f1": 0.8677966101694914,
+          "tp": 512,
+          "n_pred": 584,
+          "n_gold": 596
+        },
+        "IA & EO": {
+          "precision": 0.7647058823529411,
+          "recall": 0.7459016393442623,
+          "f1": 0.7551867219917013,
+          "tp": 91,
+          "n_pred": 119,
+          "n_gold": 122
+        },
+        "EA & IO": {
+          "precision": 0.7961165048543689,
+          "recall": 0.7663551401869159,
+          "f1": 0.780952380952381,
+          "tp": 82,
+          "n_pred": 103,
+          "n_gold": 107
+        },
+        "IA & IO": {
+          "precision": 0.6777777777777778,
+          "recall": 0.6703296703296703,
+          "f1": 0.6740331491712707,
+          "tp": 61,
+          "n_pred": 90,
+          "n_gold": 91
+        }
+      },
+      "category_errors_on_correct_pairs": {
+        "n_pairs_ao_correct": 896,
+        "category_exact": 803,
+        "entity_ok_attribute_wrong": 41,
+        "attribute_ok_entity_wrong": 14,
+        "both_wrong": 38,
+        "sentiment_ok": 826,
+        "rates": {
+          "category_exact": 0.8962053571428571,
+          "entity_ok_attribute_wrong": 0.04575892857142857,
+          "attribute_ok_entity_wrong": 0.015625,
+          "both_wrong": 0.04241071428571429,
+          "sentiment_ok": 0.921875
+        },
+        "entity_accuracy": 0.9419642857142857,
+        "attribute_accuracy": 0.9118303571428571
+      },
+      "macro_categories": {
+        "macro_f1_all": 0.7797371710128079,
+        "macro_f1_gold_categories": 0.7797371710128079,
+        "n_categories": 12,
+        "per_category": {
+          "AMBIENCE#GENERAL": {
+            "precision": 0.9036144578313253,
+            "recall": 0.9375,
+            "f1": 0.920245398773006,
+            "tp": 75,
+            "n_pred": 83,
+            "n_gold": 80
+          },
+          "DRINKS#PRICES": {
+            "precision": 0.5,
+            "recall": 0.25,
+            "f1": 0.3333333333333333,
+            "tp": 1,
+            "n_pred": 2,
+            "n_gold": 4
+          },
+          "DRINKS#QUALITY": {
+            "precision": 0.9473684210526315,
+            "recall": 0.8571428571428571,
+            "f1": 0.9,
+            "tp": 18,
+            "n_pred": 19,
+            "n_gold": 21
+          },
+          "DRINKS#STYLE_OPTIONS": {
+            "precision": 0.8,
+            "recall": 0.8571428571428571,
+            "f1": 0.8275862068965518,
+            "tp": 12,
+            "n_pred": 15,
+            "n_gold": 14
+          },
+          "FOOD#PRICES": {
+            "precision": 0.875,
+            "recall": 0.6086956521739131,
+            "f1": 0.717948717948718,
+            "tp": 14,
+            "n_pred": 16,
+            "n_gold": 23
+          },
+          "FOOD#QUALITY": {
+            "precision": 0.9722222222222222,
+            "recall": 0.9237536656891495,
+            "f1": 0.9473684210526316,
+            "tp": 315,
+            "n_pred": 324,
+            "n_gold": 341
+          },
+          "FOOD#STYLE_OPTIONS": {
+            "precision": 0.6557377049180327,
+            "recall": 0.7407407407407407,
+            "f1": 0.6956521739130433,
+            "tp": 40,
+            "n_pred": 61,
+            "n_gold": 54
+          },
+          "LOCATION#GENERAL": {
+            "precision": 0.6875,
+            "recall": 0.8461538461538461,
+            "f1": 0.7586206896551724,
+            "tp": 11,
+            "n_pred": 16,
+            "n_gold": 13
+          },
+          "RESTAURANT#GENERAL": {
+            "precision": 0.875,
+            "recall": 0.8689655172413793,
+            "f1": 0.8719723183391003,
+            "tp": 126,
+            "n_pred": 144,
+            "n_gold": 145
+          },
+          "RESTAURANT#MISCELLANEOUS": {
+            "precision": 0.4838709677419355,
+            "recall": 0.45454545454545453,
+            "f1": 0.46874999999999994,
+            "tp": 15,
+            "n_pred": 31,
+            "n_gold": 33
+          },
+          "RESTAURANT#PRICES": {
+            "precision": 0.9523809523809523,
+            "recall": 1.0,
+            "f1": 0.975609756097561,
+            "tp": 20,
+            "n_pred": 21,
+            "n_gold": 20
+          },
+          "SERVICE#GENERAL": {
+            "precision": 0.9512195121951219,
+            "recall": 0.9285714285714286,
+            "f1": 0.9397590361445782,
+            "tp": 156,
+            "n_pred": 164,
+            "n_gold": 168
+          }
+        }
+      }
+    }
+  }
+}

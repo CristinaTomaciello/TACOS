@@ -1,0 +1,789 @@
+{
+  "settings": {
+    "seed": 42,
+    "n_boot": 10000,
+    "n_perm": 10000,
+    "alpha": 0.05,
+    "levels": [
+      "AO",
+      "ACO",
+      "AOS",
+      "ACOS"
+    ],
+    "main_level": "ACOS",
+    "variant": "cascade",
+    "method": "bootstrap appaiato sulle frasi (IC percentile 95%) + test di permutazione appaiato (approximate randomization, bilaterale); Holm sui test principali"
+  },
+  "comparisons": [
+    {
+      "domain": "restaurant",
+      "A": {
+        "name": "GLiNER2.5+Decide, soglie attuali",
+        "dir": "/content/drive/MyDrive/tesi_colab/pipeline_gliner25/results_pipeline_full/restaurant/seed_42",
+        "origin": "/content/drive/MyDrive/tesi_colab/pipeline_gliner25/results_pipeline_full/restaurant/seed_42/test/predictions_cascade.jsonl",
+        "stage1_threshold": null,
+        "linked_threshold": 0.4
+      },
+      "B": {
+        "name": "GLiNER2.5+Decide, s1sweep",
+        "dir": "/content/drive/MyDrive/tesi_colab/pipeline_gliner25/results_pipeline_full/restaurant/seed_42_flat_s1sweep",
+        "origin": "/content/drive/MyDrive/tesi_colab/pipeline_gliner25/results_pipeline_full/restaurant/seed_42_flat_s1sweep/test/predictions_cascade.jsonl",
+        "stage1_threshold": 0.3,
+        "linked_threshold": 0.05
+      }
+    },
+    {
+      "domain": "restaurant",
+      "A": {
+        "name": "ModernBERT",
+        "origin": "/content/drive/MyDrive/tesi_colab/baseline_moderbert_seed42/results/pred_e2e_restaurant.pt",
+        "sentiment_map": {
+          "2": "positive",
+          "1": "neutral",
+          "0": "negative"
+        },
+        "stage1_threshold": "n.d.",
+        "linked_threshold": "n.d."
+      },
+      "B": {
+        "name": "GLiNER2.5+Decide, soglie attuali",
+        "dir": "/content/drive/MyDrive/tesi_colab/pipeline_gliner25/results_pipeline_full/restaurant/seed_42",
+        "origin": "/content/drive/MyDrive/tesi_colab/pipeline_gliner25/results_pipeline_full/restaurant/seed_42/test/predictions_cascade.jsonl",
+        "stage1_threshold": null,
+        "linked_threshold": 0.4
+      }
+    },
+    {
+      "domain": "restaurant",
+      "A": {
+        "name": "ModernBERT",
+        "origin": "/content/drive/MyDrive/tesi_colab/baseline_moderbert_seed42/results/pred_e2e_restaurant.pt",
+        "sentiment_map": {
+          "2": "positive",
+          "1": "neutral",
+          "0": "negative"
+        },
+        "stage1_threshold": "n.d.",
+        "linked_threshold": "n.d."
+      },
+      "B": {
+        "name": "GLiNER2.5+Decide, s1sweep",
+        "dir": "/content/drive/MyDrive/tesi_colab/pipeline_gliner25/results_pipeline_full/restaurant/seed_42_flat_s1sweep",
+        "origin": "/content/drive/MyDrive/tesi_colab/pipeline_gliner25/results_pipeline_full/restaurant/seed_42_flat_s1sweep/test/predictions_cascade.jsonl",
+        "stage1_threshold": 0.3,
+        "linked_threshold": 0.05
+      }
+    },
+    {
+      "domain": "laptop",
+      "A": {
+        "name": "GLiNER2.5+Decide, soglie attuali",
+        "dir": "/content/drive/MyDrive/tesi_colab/pipeline_gliner25/results_pipeline_full/laptop/seed_42_hier",
+        "origin": "/content/drive/MyDrive/tesi_colab/pipeline_gliner25/results_pipeline_full/laptop/seed_42_hier/test/predictions_cascade.jsonl",
+        "stage1_threshold": null,
+        "linked_threshold": 0.5
+      },
+      "B": {
+        "name": "GLiNER2.5+Decide, s1sweep",
+        "dir": "/content/drive/MyDrive/tesi_colab/pipeline_gliner25/results_pipeline_full/laptop/seed_42_hier_s1sweep",
+        "origin": "/content/drive/MyDrive/tesi_colab/pipeline_gliner25/results_pipeline_full/laptop/seed_42_hier_s1sweep/test/predictions_cascade.jsonl",
+        "stage1_threshold": 0.2,
+        "linked_threshold": 0.4
+      }
+    },
+    {
+      "domain": "laptop",
+      "A": {
+        "name": "ModernBERT",
+        "origin": "/content/drive/MyDrive/tesi_colab/baseline_moderbert_seed42/results/pred_e2e_laptop.pt",
+        "sentiment_map": {
+          "0": "negative",
+          "1": "neutral",
+          "2": "positive"
+        },
+        "stage1_threshold": "n.d.",
+        "linked_threshold": "n.d."
+      },
+      "B": {
+        "name": "GLiNER2.5+Decide, soglie attuali",
+        "dir": "/content/drive/MyDrive/tesi_colab/pipeline_gliner25/results_pipeline_full/laptop/seed_42_hier",
+        "origin": "/content/drive/MyDrive/tesi_colab/pipeline_gliner25/results_pipeline_full/laptop/seed_42_hier/test/predictions_cascade.jsonl",
+        "stage1_threshold": null,
+        "linked_threshold": 0.5
+      }
+    },
+    {
+      "domain": "laptop",
+      "A": {
+        "name": "ModernBERT",
+        "origin": "/content/drive/MyDrive/tesi_colab/baseline_moderbert_seed42/results/pred_e2e_laptop.pt",
+        "sentiment_map": {
+          "0": "negative",
+          "1": "neutral",
+          "2": "positive"
+        },
+        "stage1_threshold": "n.d.",
+        "linked_threshold": "n.d."
+      },
+      "B": {
+        "name": "GLiNER2.5+Decide, s1sweep",
+        "dir": "/content/drive/MyDrive/tesi_colab/pipeline_gliner25/results_pipeline_full/laptop/seed_42_hier_s1sweep",
+        "origin": "/content/drive/MyDrive/tesi_colab/pipeline_gliner25/results_pipeline_full/laptop/seed_42_hier_s1sweep/test/predictions_cascade.jsonl",
+        "stage1_threshold": 0.2,
+        "linked_threshold": 0.4
+      }
+    }
+  ],
+  "results": [
+    {
+      "dominio": "restaurant",
+      "A": "GLiNER2.5+Decide, soglie attuali",
+      "B": "GLiNER2.5+Decide, s1sweep",
+      "livello": "AO",
+      "F1 A": 0.6785034876,
+      "IC95 A": [
+        0.6384071132,
+        0.7157232704
+      ],
+      "F1 B": 0.6871980676,
+      "IC95 B": [
+        0.6483963625,
+        0.7239269412
+      ],
+      "delta (B-A)": 0.00869458,
+      "IC95 delta": [
+        -0.003982856,
+        0.021548127
+      ],
+      "P(delta>0) bootstrap": 0.909,
+      "p permutazione": 0.1770822918,
+      "p Holm (test principali)": null,
+      "significativa (alpha 0.05)": false
+    },
+    {
+      "dominio": "restaurant",
+      "A": "GLiNER2.5+Decide, soglie attuali",
+      "B": "GLiNER2.5+Decide, s1sweep",
+      "livello": "ACO",
+      "F1 A": 0.6186599875,
+      "IC95 A": [
+        0.5793697392,
+        0.6568146916
+      ],
+      "F1 B": 0.6264916468,
+      "IC95 B": [
+        0.5875217836,
+        0.6642292398
+      ],
+      "delta (B-A)": 0.0078316593,
+      "IC95 delta": [
+        -0.0045407357,
+        0.0207071425
+      ],
+      "P(delta>0) bootstrap": 0.8907,
+      "p permutazione": 0.2337766223,
+      "p Holm (test principali)": null,
+      "significativa (alpha 0.05)": false
+    },
+    {
+      "dominio": "restaurant",
+      "A": "GLiNER2.5+Decide, soglie attuali",
+      "B": "GLiNER2.5+Decide, s1sweep",
+      "livello": "AOS",
+      "F1 A": 0.6366518706,
+      "IC95 A": [
+        0.596153547,
+        0.6738476804
+      ],
+      "F1 B": 0.6449275362,
+      "IC95 B": [
+        0.6049906538,
+        0.6826104308
+      ],
+      "delta (B-A)": 0.0082756656,
+      "IC95 delta": [
+        -0.0040449672,
+        0.0208217055
+      ],
+      "P(delta>0) bootstrap": 0.9043,
+      "p permutazione": 0.1910808919,
+      "p Holm (test principali)": null,
+      "significativa (alpha 0.05)": false
+    },
+    {
+      "dominio": "restaurant",
+      "A": "GLiNER2.5+Decide, soglie attuali",
+      "B": "GLiNER2.5+Decide, s1sweep",
+      "livello": "ACOS",
+      "F1 A": 0.5798371947,
+      "IC95 A": [
+        0.5408884002,
+        0.6181818182
+      ],
+      "F1 B": 0.5871121718,
+      "IC95 B": [
+        0.5477915286,
+        0.6251455522
+      ],
+      "delta (B-A)": 0.0072749771,
+      "IC95 delta": [
+        -0.0047960112,
+        0.0192991029
+      ],
+      "P(delta>0) bootstrap": 0.8796,
+      "p permutazione": 0.2477752225,
+      "p Holm (test principali)": 0.3945605439,
+      "significativa (alpha 0.05)": false
+    },
+    {
+      "dominio": "restaurant",
+      "A": "ModernBERT",
+      "B": "GLiNER2.5+Decide, soglie attuali",
+      "livello": "AO",
+      "F1 A": 0.5832320778,
+      "IC95 A": [
+        0.5438705482,
+        0.6204289817
+      ],
+      "F1 B": 0.6785034876,
+      "IC95 B": [
+        0.6376798443,
+        0.7151366534
+      ],
+      "delta (B-A)": 0.0952714099,
+      "IC95 delta": [
+        0.0627776137,
+        0.1278331631
+      ],
+      "P(delta>0) bootstrap": 1.0,
+      "p permutazione": 9.999e-05,
+      "p Holm (test principali)": null,
+      "significativa (alpha 0.05)": true
+    },
+    {
+      "dominio": "restaurant",
+      "A": "ModernBERT",
+      "B": "GLiNER2.5+Decide, soglie attuali",
+      "livello": "ACO",
+      "F1 A": 0.5190839695,
+      "IC95 A": [
+        0.4808121516,
+        0.5560979695
+      ],
+      "F1 B": 0.6186599875,
+      "IC95 B": [
+        0.5792384241,
+        0.6555699401
+      ],
+      "delta (B-A)": 0.099576018,
+      "IC95 delta": [
+        0.0656880732,
+        0.132952609
+      ],
+      "P(delta>0) bootstrap": 1.0,
+      "p permutazione": 9.999e-05,
+      "p Holm (test principali)": null,
+      "significativa (alpha 0.05)": true
+    },
+    {
+      "dominio": "restaurant",
+      "A": "ModernBERT",
+      "B": "GLiNER2.5+Decide, soglie attuali",
+      "livello": "AOS",
+      "F1 A": 0.5324439054,
+      "IC95 A": [
+        0.4917452289,
+        0.5717704804
+      ],
+      "F1 B": 0.6366518706,
+      "IC95 B": [
+        0.5962491642,
+        0.6741158037
+      ],
+      "delta (B-A)": 0.1042079652,
+      "IC95 delta": [
+        0.0700270963,
+        0.1385412371
+      ],
+      "P(delta>0) bootstrap": 1.0,
+      "p permutazione": 9.999e-05,
+      "p Holm (test principali)": null,
+      "significativa (alpha 0.05)": true
+    },
+    {
+      "dominio": "restaurant",
+      "A": "ModernBERT",
+      "B": "GLiNER2.5+Decide, soglie attuali",
+      "livello": "ACOS",
+      "F1 A": 0.4768056371,
+      "IC95 A": [
+        0.4384056966,
+        0.5148868042
+      ],
+      "F1 B": 0.5798371947,
+      "IC95 B": [
+        0.5404388715,
+        0.6180690837
+      ],
+      "delta (B-A)": 0.1030315576,
+      "IC95 delta": [
+        0.069186518,
+        0.1370784422
+      ],
+      "P(delta>0) bootstrap": 1.0,
+      "p permutazione": 9.999e-05,
+      "p Holm (test principali)": 0.00059994,
+      "significativa (alpha 0.05)": true
+    },
+    {
+      "dominio": "restaurant",
+      "A": "ModernBERT",
+      "B": "GLiNER2.5+Decide, s1sweep",
+      "livello": "AO",
+      "F1 A": 0.5832320778,
+      "IC95 A": [
+        0.5441608057,
+        0.6211034899
+      ],
+      "F1 B": 0.6871980676,
+      "IC95 B": [
+        0.6483161942,
+        0.7233009709
+      ],
+      "delta (B-A)": 0.1039659899,
+      "IC95 delta": [
+        0.0740361381,
+        0.1345218444
+      ],
+      "P(delta>0) bootstrap": 1.0,
+      "p permutazione": 9.999e-05,
+      "p Holm (test principali)": null,
+      "significativa (alpha 0.05)": true
+    },
+    {
+      "dominio": "restaurant",
+      "A": "ModernBERT",
+      "B": "GLiNER2.5+Decide, s1sweep",
+      "livello": "ACO",
+      "F1 A": 0.5190839695,
+      "IC95 A": [
+        0.4811854443,
+        0.5560919742
+      ],
+      "F1 B": 0.6264916468,
+      "IC95 B": [
+        0.5872726737,
+        0.663567828
+      ],
+      "delta (B-A)": 0.1074076773,
+      "IC95 delta": [
+        0.0755911128,
+        0.139474118
+      ],
+      "P(delta>0) bootstrap": 1.0,
+      "p permutazione": 9.999e-05,
+      "p Holm (test principali)": null,
+      "significativa (alpha 0.05)": true
+    },
+    {
+      "dominio": "restaurant",
+      "A": "ModernBERT",
+      "B": "GLiNER2.5+Decide, s1sweep",
+      "livello": "AOS",
+      "F1 A": 0.5324439054,
+      "IC95 A": [
+        0.4930345245,
+        0.5703972201
+      ],
+      "F1 B": 0.6449275362,
+      "IC95 B": [
+        0.6058477398,
+        0.6823387583
+      ],
+      "delta (B-A)": 0.1124836308,
+      "IC95 delta": [
+        0.0789347732,
+        0.1466504987
+      ],
+      "P(delta>0) bootstrap": 1.0,
+      "p permutazione": 9.999e-05,
+      "p Holm (test principali)": null,
+      "significativa (alpha 0.05)": true
+    },
+    {
+      "dominio": "restaurant",
+      "A": "ModernBERT",
+      "B": "GLiNER2.5+Decide, s1sweep",
+      "livello": "ACOS",
+      "F1 A": 0.4768056371,
+      "IC95 A": [
+        0.43894327,
+        0.5153802625
+      ],
+      "F1 B": 0.5871121718,
+      "IC95 B": [
+        0.5476326298,
+        0.6259829711
+      ],
+      "delta (B-A)": 0.1103065347,
+      "IC95 delta": [
+        0.0767027885,
+        0.1438721893
+      ],
+      "P(delta>0) bootstrap": 1.0,
+      "p permutazione": 9.999e-05,
+      "p Holm (test principali)": 0.00059994,
+      "significativa (alpha 0.05)": true
+    },
+    {
+      "dominio": "laptop",
+      "A": "GLiNER2.5+Decide, soglie attuali",
+      "B": "GLiNER2.5+Decide, s1sweep",
+      "livello": "AO",
+      "F1 A": 0.6861313869,
+      "IC95 A": [
+        0.6582401556,
+        0.7141444358
+      ],
+      "F1 B": 0.6922390723,
+      "IC95 B": [
+        0.6652191372,
+        0.7190195981
+      ],
+      "delta (B-A)": 0.0061076854,
+      "IC95 delta": [
+        -0.0090553504,
+        0.0212529551
+      ],
+      "P(delta>0) bootstrap": 0.7911,
+      "p permutazione": 0.4262573743,
+      "p Holm (test principali)": null,
+      "significativa (alpha 0.05)": false
+    },
+    {
+      "dominio": "laptop",
+      "A": "GLiNER2.5+Decide, soglie attuali",
+      "B": "GLiNER2.5+Decide, s1sweep",
+      "livello": "ACO",
+      "F1 A": 0.4657933042,
+      "IC95 A": [
+        0.4337231969,
+        0.4975991472
+      ],
+      "F1 B": 0.4617437722,
+      "IC95 B": [
+        0.4300400041,
+        0.492920354
+      ],
+      "delta (B-A)": -0.004049532,
+      "IC95 delta": [
+        -0.0165775689,
+        0.0083592672
+      ],
+      "P(delta>0) bootstrap": 0.2689,
+      "p permutazione": 0.5386461354,
+      "p Holm (test principali)": null,
+      "significativa (alpha 0.05)": false
+    },
+    {
+      "dominio": "laptop",
+      "A": "GLiNER2.5+Decide, soglie attuali",
+      "B": "GLiNER2.5+Decide, s1sweep",
+      "livello": "AOS",
+      "F1 A": 0.640077821,
+      "IC95 A": [
+        0.6106857543,
+        0.6686362127
+      ],
+      "F1 B": 0.6446723139,
+      "IC95 B": [
+        0.6158561966,
+        0.6722074617
+      ],
+      "delta (B-A)": 0.0045944929,
+      "IC95 delta": [
+        -0.0103302925,
+        0.0192734996
+      ],
+      "P(delta>0) bootstrap": 0.7303,
+      "p permutazione": 0.5443455654,
+      "p Holm (test principali)": null,
+      "significativa (alpha 0.05)": false
+    },
+    {
+      "dominio": "laptop",
+      "A": "GLiNER2.5+Decide, soglie attuali",
+      "B": "GLiNER2.5+Decide, s1sweep",
+      "livello": "ACOS",
+      "F1 A": 0.4395924309,
+      "IC95 A": [
+        0.4077665201,
+        0.4715616948
+      ],
+      "F1 B": 0.4314946619,
+      "IC95 B": [
+        0.4007060125,
+        0.4622124319
+      ],
+      "delta (B-A)": -0.0080977689,
+      "IC95 delta": [
+        -0.0199147018,
+        0.0042045829
+      ],
+      "P(delta>0) bootstrap": 0.0961,
+      "p permutazione": 0.197280272,
+      "p Holm (test principali)": 0.3945605439,
+      "significativa (alpha 0.05)": false
+    },
+    {
+      "dominio": "laptop",
+      "A": "ModernBERT",
+      "B": "GLiNER2.5+Decide, soglie attuali",
+      "livello": "AO",
+      "F1 A": 0.5439739414,
+      "IC95 A": [
+        0.5131504569,
+        0.575356954
+      ],
+      "F1 B": 0.6861313869,
+      "IC95 B": [
+        0.6584193682,
+        0.7136060894
+      ],
+      "delta (B-A)": 0.1421574455,
+      "IC95 delta": [
+        0.1142346045,
+        0.1707813918
+      ],
+      "P(delta>0) bootstrap": 1.0,
+      "p permutazione": 9.999e-05,
+      "p Holm (test principali)": null,
+      "significativa (alpha 0.05)": true
+    },
+    {
+      "dominio": "laptop",
+      "A": "ModernBERT",
+      "B": "GLiNER2.5+Decide, soglie attuali",
+      "livello": "ACO",
+      "F1 A": 0.4008416623,
+      "IC95 A": [
+        0.3698924731,
+        0.4309806306
+      ],
+      "F1 B": 0.4657933042,
+      "IC95 B": [
+        0.4339344256,
+        0.4968864672
+      ],
+      "delta (B-A)": 0.0649516419,
+      "IC95 delta": [
+        0.0375379825,
+        0.0922811084
+      ],
+      "P(delta>0) bootstrap": 1.0,
+      "p permutazione": 0.00019998,
+      "p Holm (test principali)": null,
+      "significativa (alpha 0.05)": true
+    },
+    {
+      "dominio": "laptop",
+      "A": "ModernBERT",
+      "B": "GLiNER2.5+Decide, soglie attuali",
+      "livello": "AOS",
+      "F1 A": 0.5111231687,
+      "IC95 A": [
+        0.4795695954,
+        0.542826156
+      ],
+      "F1 B": 0.640077821,
+      "IC95 B": [
+        0.6104216568,
+        0.6695530884
+      ],
+      "delta (B-A)": 0.1289546523,
+      "IC95 delta": [
+        0.099308746,
+        0.1580341823
+      ],
+      "P(delta>0) bootstrap": 1.0,
+      "p permutazione": 9.999e-05,
+      "p Holm (test principali)": null,
+      "significativa (alpha 0.05)": true
+    },
+    {
+      "dominio": "laptop",
+      "A": "ModernBERT",
+      "B": "GLiNER2.5+Decide, soglie attuali",
+      "livello": "ACOS",
+      "F1 A": 0.3766438716,
+      "IC95 A": [
+        0.3454533524,
+        0.4075246124
+      ],
+      "F1 B": 0.4395924309,
+      "IC95 B": [
+        0.4075730223,
+        0.4703065134
+      ],
+      "delta (B-A)": 0.0629485592,
+      "IC95 delta": [
+        0.0353453533,
+        0.0908677342
+      ],
+      "P(delta>0) bootstrap": 1.0,
+      "p permutazione": 9.999e-05,
+      "p Holm (test principali)": 0.00059994,
+      "significativa (alpha 0.05)": true
+    },
+    {
+      "dominio": "laptop",
+      "A": "ModernBERT",
+      "B": "GLiNER2.5+Decide, s1sweep",
+      "livello": "AO",
+      "F1 A": 0.5439739414,
+      "IC95 A": [
+        0.5133030336,
+        0.5749471309
+      ],
+      "F1 B": 0.6922390723,
+      "IC95 B": [
+        0.6651901872,
+        0.7197480065
+      ],
+      "delta (B-A)": 0.1482651309,
+      "IC95 delta": [
+        0.1212622868,
+        0.1759592461
+      ],
+      "P(delta>0) bootstrap": 1.0,
+      "p permutazione": 9.999e-05,
+      "p Holm (test principali)": null,
+      "significativa (alpha 0.05)": true
+    },
+    {
+      "dominio": "laptop",
+      "A": "ModernBERT",
+      "B": "GLiNER2.5+Decide, s1sweep",
+      "livello": "ACO",
+      "F1 A": 0.4008416623,
+      "IC95 A": [
+        0.3702118785,
+        0.4315109106
+      ],
+      "F1 B": 0.4617437722,
+      "IC95 B": [
+        0.4311841581,
+        0.4928060783
+      ],
+      "delta (B-A)": 0.06090211,
+      "IC95 delta": [
+        0.0337006298,
+        0.0883946112
+      ],
+      "P(delta>0) bootstrap": 1.0,
+      "p permutazione": 9.999e-05,
+      "p Holm (test principali)": null,
+      "significativa (alpha 0.05)": true
+    },
+    {
+      "dominio": "laptop",
+      "A": "ModernBERT",
+      "B": "GLiNER2.5+Decide, s1sweep",
+      "livello": "AOS",
+      "F1 A": 0.5111231687,
+      "IC95 A": [
+        0.4792147174,
+        0.5428109855
+      ],
+      "F1 B": 0.6446723139,
+      "IC95 B": [
+        0.615644627,
+        0.6731707317
+      ],
+      "delta (B-A)": 0.1335491451,
+      "IC95 delta": [
+        0.104269106,
+        0.1629379181
+      ],
+      "P(delta>0) bootstrap": 1.0,
+      "p permutazione": 9.999e-05,
+      "p Holm (test principali)": null,
+      "significativa (alpha 0.05)": true
+    },
+    {
+      "dominio": "laptop",
+      "A": "ModernBERT",
+      "B": "GLiNER2.5+Decide, s1sweep",
+      "livello": "ACOS",
+      "F1 A": 0.3766438716,
+      "IC95 A": [
+        0.3457840538,
+        0.4074654928
+      ],
+      "F1 B": 0.4314946619,
+      "IC95 B": [
+        0.4006900585,
+        0.4616813872
+      ],
+      "delta (B-A)": 0.0548507903,
+      "IC95 delta": [
+        0.0277298862,
+        0.0825207865
+      ],
+      "P(delta>0) bootstrap": 1.0,
+      "p permutazione": 0.00019998,
+      "p Holm (test principali)": 0.00059994,
+      "significativa (alpha 0.05)": true
+    }
+  ],
+  "sentence_stats": {
+    "restaurant: GLiNER2.5+Decide, s1sweep vs GLiNER2.5+Decide, soglie attuali": {
+      "frasi": 583,
+      "frasi con predizioni diverse": 80,
+      "frasi con piu' quadruple giuste in B": 28,
+      "frasi con meno quadruple giuste in B": 3,
+      "quadruple giuste in piu' (B-A)": 29,
+      "quadruple predette in piu' (B-A)": 79
+    },
+    "restaurant: GLiNER2.5+Decide, soglie attuali vs ModernBERT": {
+      "frasi": 583,
+      "frasi con predizioni diverse": 370,
+      "frasi con piu' quadruple giuste in B": 126,
+      "frasi con meno quadruple giuste in B": 66,
+      "quadruple giuste in piu' (B-A)": 57,
+      "quadruple predette in piu' (B-A)": -106
+    },
+    "restaurant: GLiNER2.5+Decide, s1sweep vs ModernBERT": {
+      "frasi": 583,
+      "frasi con predizioni diverse": 379,
+      "frasi con piu' quadruple giuste in B": 138,
+      "frasi con meno quadruple giuste in B": 56,
+      "quadruple giuste in piu' (B-A)": 86,
+      "quadruple predette in piu' (B-A)": -27
+    },
+    "laptop: GLiNER2.5+Decide, s1sweep vs GLiNER2.5+Decide, soglie attuali": {
+      "frasi": 816,
+      "frasi con predizioni diverse": 145,
+      "frasi con piu' quadruple giuste in B": 34,
+      "frasi con meno quadruple giuste in B": 7,
+      "quadruple giuste in piu' (B-A)": 32,
+      "quadruple predette in piu' (B-A)": 187
+    },
+    "laptop: GLiNER2.5+Decide, soglie attuali vs ModernBERT": {
+      "frasi": 816,
+      "frasi con predizioni diverse": 540,
+      "frasi con piu' quadruple giuste in B": 151,
+      "frasi con meno quadruple giuste in B": 62,
+      "quadruple giuste in piu' (B-A)": 95,
+      "quadruple predette in piu' (B-A)": 160
+    },
+    "laptop: GLiNER2.5+Decide, s1sweep vs ModernBERT": {
+      "frasi": 816,
+      "frasi con predizioni diverse": 564,
+      "frasi con piu' quadruple giuste in B": 166,
+      "frasi con meno quadruple giuste in B": 52,
+      "quadruple giuste in piu' (B-A)": 127,
+      "quadruple predette in piu' (B-A)": 347
+    }
+  }
+}

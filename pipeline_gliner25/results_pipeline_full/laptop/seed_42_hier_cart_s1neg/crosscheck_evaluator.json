@@ -1,0 +1,26 @@
+{
+  "cascade": {
+    "max_abs_diff": {
+      "AO": 0.0,
+      "ACO": 0.0,
+      "ACOS": 0.0
+    },
+    "evaluator_levels": [
+      "AO",
+      "ACO",
+      "ACOS"
+    ]
+  },
+  "gold_pairs": {
+    "max_abs_diff": {
+      "AO": 0.0,
+      "ACO": 0.0,
+      "ACOS": 0.0
+    },
+    "evaluator_levels": [
+      "AO",
+      "ACO",
+      "ACOS"
+    ]
+  }
+}

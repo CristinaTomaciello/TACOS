@@ -1,0 +1,68 @@
+{
+  "selection_split": "dev",
+  "selection_mode": "cascade (coppie Stage 1: relazione + cartesiane)",
+  "selection_metric": "ACOS micro-F1 (stringhe)",
+  "rule": "migliore senza cartesiane (regola originale); cartesiane tenute solo se guadagnano >= 0.005",
+  "tie_break": [
+    "closest_to_0.5",
+    "higher",
+    "higher threshold_cart"
+  ],
+  "best_without_cart": {
+    "threshold": 0.7,
+    "threshold_cart": 1.01,
+    "AO_precision": 0.8369230769230769,
+    "AO_recall": 0.6210045662100456,
+    "AO_f1": 0.7129750982961992,
+    "ACOS_precision": 0.5938461538461538,
+    "ACOS_recall": 0.4396355353075171,
+    "ACOS_f1": 0.5052356020942408,
+    "n_pred": 325
+  },
+  "best_with_cart": {
+    "threshold": 0.7,
+    "threshold_cart": 0.8,
+    "AO_precision": 0.7797927461139896,
+    "AO_recall": 0.6872146118721462,
+    "AO_f1": 0.7305825242718447,
+    "ACOS_precision": 0.5466321243523317,
+    "ACOS_recall": 0.4806378132118451,
+    "ACOS_f1": 0.5115151515151516,
+    "n_pred": 386
+  },
+  "gain_with_cart": 0.006279549420910802,
+  "selected_threshold": 0.7,
+  "selected_threshold_cart": 0.8,
+  "selected_row": {
+    "threshold": 0.7,
+    "threshold_cart": 0.8,
+    "AO_precision": 0.7797927461139896,
+    "AO_recall": 0.6872146118721462,
+    "AO_f1": 0.7305825242718447,
+    "ACOS_precision": 0.5466321243523317,
+    "ACOS_recall": 0.4806378132118451,
+    "ACOS_f1": 0.5115151515151516,
+    "n_pred": 386
+  },
+  "stage1_threshold": 0.5,
+  "entity_threshold": 0.5,
+  "candidate_stats": {
+    "dev": {
+      "rel": 379,
+      "cart": 651
+    },
+    "test": {
+      "rel": 1007,
+      "cart": 1658
+    }
+  },
+  "stage1_reproducibility": {
+    "dev": {
+      "sentences_with_different_relation_pairs": 0
+    },
+    "test": {
+      "sentences_with_different_relation_pairs": 0
+    }
+  },
+  "test_used_for_selection": false
+}
