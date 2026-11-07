@@ -1,0 +1,19 @@
+{
+  "json_structures": [],
+  "classifications": [],
+  "entities": {
+    "aspect": "",
+    "opinion": ""
+  },
+  "relations": [
+    {
+      "aspect_opinion": {
+        "head": "",
+        "tail": ""
+      }
+    }
+  ],
+  "json_descriptions": {},
+  "entity_descriptions": {},
+  "relation_descriptions": {}
+}

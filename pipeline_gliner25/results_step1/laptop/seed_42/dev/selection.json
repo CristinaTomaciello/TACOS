@@ -1,0 +1,20 @@
+{
+  "selection_split": "dev",
+  "selection_metric": "AO exact-match F1",
+  "tie_break_1": "closest_to_0.5",
+  "tie_break_2": "higher_threshold",
+  "selected_threshold": 0.5,
+  "selected_row": {
+    "threshold": 0.5,
+    "ao_precision": 0.7730870712401056,
+    "ao_recall": 0.6689497716894978,
+    "ao_f1": 0.7172582619339045,
+    "n_pred": 379,
+    "n_gold": 438,
+    "card_mae": 0.34049079754601225,
+    "card_exact_rate": 0.7515337423312883,
+    "marker_broken": 0,
+    "pred_not_in_text": 0
+  },
+  "test_used_for_selection": false
+}

@@ -1,0 +1,429 @@
+{
+  "stage": 1,
+  "domain": "restaurant",
+  "model_name": "fastino/gliner2.5-base-v1",
+  "seed": 42,
+  "schema": {
+    "entities": [
+      "aspect",
+      "opinion"
+    ],
+    "relation": "aspect_opinion",
+    "input_prefix": "[ASP-NULL] [OPI-NULL] "
+  },
+  "protocol": {
+    "train_split_for_weight_updates": "train",
+    "checkpoint_selection_split": "dev",
+    "checkpoint_selection_metric": "dev_ao_f1",
+    "threshold_selection_split": "dev",
+    "threshold_selection_metric": "AO exact-match F1",
+    "test_used_for_training": false,
+    "test_used_for_checkpoint_selection": false,
+    "test_used_for_threshold_selection": false,
+    "test_evaluated_once": true
+  },
+  "data_stats": {
+    "train": {
+      "sentences": 1530,
+      "quadruples": 2482,
+      "ao_pairs_unique": 2418,
+      "max_pairs_per_sentence": 8
+    },
+    "dev": {
+      "sentences": 171,
+      "quadruples": 260,
+      "ao_pairs_unique": 250,
+      "max_pairs_per_sentence": 5
+    },
+    "test": {
+      "sentences": 583,
+      "quadruples": 916,
+      "ao_pairs_unique": 896,
+      "max_pairs_per_sentence": 26
+    }
+  },
+  "effective_config": {
+    "bs": 8,
+    "acc": 2,
+    "gc": false,
+    "max_len": 256
+  },
+  "oom_report": {
+    "ran": false
+  },
+  "best_checkpoint": "/content/drive/MyDrive/tesi_colab/pipeline_gliner25/results_step1/restaurant/seed_42/training/best",
+  "best_checkpoint_info": {
+    "checkpoint_path": "/content/drive/MyDrive/tesi_colab/pipeline_gliner25/results_step1/restaurant/seed_42/training/best",
+    "metric_for_best": "dev_ao_f1",
+    "greater_is_better": true,
+    "best_metric_value": 0.7101123595505618,
+    "total_epochs_run": 15,
+    "total_steps": 1440,
+    "total_time_seconds": 1128.599753856659,
+    "dev_ao_f1_by_epoch": [
+      [
+        1,
+        0.4615384615384615
+      ],
+      [
+        2,
+        0.4948453608247423
+      ],
+      [
+        3,
+        0.6696629213483145
+      ],
+      [
+        4,
+        0.650103519668737
+      ],
+      [
+        5,
+        0.6851851851851852
+      ],
+      [
+        6,
+        0.6791666666666667
+      ],
+      [
+        7,
+        0.6768558951965067
+      ],
+      [
+        8,
+        0.6932773109243697
+      ],
+      [
+        9,
+        0.7066974595842956
+      ],
+      [
+        10,
+        0.7101123595505618
+      ],
+      [
+        11,
+        0.7076923076923077
+      ],
+      [
+        12,
+        0.7004219409282701
+      ],
+      [
+        13,
+        0.7071583514099783
+      ],
+      [
+        14,
+        0.7058823529411765
+      ],
+      [
+        15,
+        0.7076923076923077
+      ]
+    ],
+    "best_epoch_by_dev_ao_f1": 10,
+    "best_dev_ao_f1_in_history": 0.7101123595505618
+  },
+  "dev_selection": {
+    "selection_split": "dev",
+    "selection_metric": "AO exact-match F1",
+    "tie_break_1": "closest_to_0.5",
+    "tie_break_2": "higher_threshold",
+    "selected_threshold": 0.4,
+    "selected_row": {
+      "threshold": 0.4,
+      "ao_precision": 0.7647058823529411,
+      "ao_recall": 0.676,
+      "ao_f1": 0.7176220806794055,
+      "n_pred": 221,
+      "n_gold": 250,
+      "card_mae": 0.3216374269005848,
+      "card_exact_rate": 0.7309941520467836,
+      "marker_broken": 0,
+      "pred_not_in_text": 0
+    },
+    "test_used_for_selection": false
+  },
+  "dev_selected_metrics": {
+    "protocol": "exact_match_strings_AO",
+    "n_sentences": 171,
+    "primary": {
+      "precision": 0.7647058823529411,
+      "recall": 0.676,
+      "f1": 0.7176220806794055,
+      "tp": 169,
+      "n_pred": 221,
+      "n_gold": 250
+    },
+    "breakdown_implicit_explicit": {
+      "EA & EO": {
+        "precision": 0.8104575163398693,
+        "recall": 0.7380952380952381,
+        "f1": 0.7725856697819315,
+        "tp": 124,
+        "n_pred": 153,
+        "n_gold": 168
+      },
+      "IA & EO": {
+        "precision": 0.6363636363636364,
+        "recall": 0.6363636363636364,
+        "f1": 0.6363636363636364,
+        "tp": 21,
+        "n_pred": 33,
+        "n_gold": 33
+      },
+      "EA & IO": {
+        "precision": 0.5,
+        "recall": 0.4,
+        "f1": 0.4444444444444445,
+        "tp": 10,
+        "n_pred": 20,
+        "n_gold": 25
+      },
+      "IA & IO": {
+        "precision": 0.9333333333333333,
+        "recall": 0.5833333333333334,
+        "f1": 0.7179487179487181,
+        "tp": 14,
+        "n_pred": 15,
+        "n_gold": 24
+      }
+    },
+    "cardinality": {
+      "n_sentences": 171,
+      "mean_absolute_cardinality_error": 0.3216374269005848,
+      "exact_cardinality_rate": 0.7309941520467836,
+      "mean_gold_pairs": 1.4619883040935673,
+      "mean_pred_pairs": 1.2923976608187135,
+      "table_labels": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5+"
+      ],
+      "table_annotated_rows_x_predicted_cols": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          6,
+          103,
+          5,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          16,
+          17,
+          6,
+          0,
+          0
+        ],
+        [
+          2,
+          1,
+          3,
+          4,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ]
+      ]
+    }
+  },
+  "test": {
+    "checkpoint": "/content/drive/MyDrive/tesi_colab/pipeline_gliner25/results_step1/restaurant/seed_42/training/best",
+    "threshold": 0.4,
+    "threshold_source": "DEV exact-match AO F1",
+    "n_pred_pairs": 757,
+    "n_sentences_with_pred": 556,
+    "diagnostics": {
+      "marker_broken": 2
+    },
+    "metrics": {
+      "protocol": "exact_match_strings_AO",
+      "n_sentences": 583,
+      "primary": {
+        "precision": 0.7384412153236459,
+        "recall": 0.6238839285714286,
+        "f1": 0.676346037507562,
+        "tp": 559,
+        "n_pred": 757,
+        "n_gold": 896
+      },
+      "breakdown_implicit_explicit": {
+        "EA & EO": {
+          "precision": 0.7678916827852998,
+          "recall": 0.6797945205479452,
+          "f1": 0.7211625794732063,
+          "tp": 397,
+          "n_pred": 517,
+          "n_gold": 584
+        },
+        "IA & EO": {
+          "precision": 0.6785714285714286,
+          "recall": 0.6386554621848739,
+          "f1": 0.6580086580086579,
+          "tp": 76,
+          "n_pred": 112,
+          "n_gold": 119
+        },
+        "EA & IO": {
+          "precision": 0.5370370370370371,
+          "recall": 0.2815533980582524,
+          "f1": 0.36942675159235666,
+          "tp": 29,
+          "n_pred": 54,
+          "n_gold": 103
+        },
+        "IA & IO": {
+          "precision": 0.7702702702702703,
+          "recall": 0.6333333333333333,
+          "f1": 0.6951219512195123,
+          "tp": 57,
+          "n_pred": 74,
+          "n_gold": 90
+        }
+      },
+      "cardinality": {
+        "n_sentences": 583,
+        "mean_absolute_cardinality_error": 0.4236706689536878,
+        "exact_cardinality_rate": 0.6998284734133791,
+        "mean_gold_pairs": 1.536878216123499,
+        "mean_pred_pairs": 1.2984562607204118,
+        "table_labels": [
+          "0",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5+"
+        ],
+        "table_annotated_rows_x_predicted_cols": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            15,
+            338,
+            32,
+            0,
+            0,
+            0
+          ],
+          [
+            6,
+            56,
+            57,
+            14,
+            2,
+            0
+          ],
+          [
+            3,
+            10,
+            19,
+            7,
+            2,
+            1
+          ],
+          [
+            1,
+            4,
+            0,
+            4,
+            5,
+            0
+          ],
+          [
+            2,
+            0,
+            1,
+            3,
+            0,
+            1
+          ]
+        ]
+      }
+    }
+  },
+  "crosscheck_evaluator": {
+    "dev": {
+      "evaluator_AO": {
+        "precision": 0.7647058823529411,
+        "recall": 0.676,
+        "f1": 0.7176220806794055,
+        "tp": 169,
+        "n_pred": 221,
+        "n_gold": 250
+      },
+      "stage1_AO": {
+        "precision": 0.7647058823529411,
+        "recall": 0.676,
+        "f1": 0.7176220806794055,
+        "tp": 169,
+        "n_pred": 221,
+        "n_gold": 250
+      },
+      "abs_diff": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "test": {
+      "evaluator_AO": {
+        "precision": 0.7384412153236459,
+        "recall": 0.6238839285714286,
+        "f1": 0.676346037507562,
+        "tp": 559,
+        "n_pred": 757,
+        "n_gold": 896
+      },
+      "stage1_AO": {
+        "precision": 0.7384412153236459,
+        "recall": 0.6238839285714286,
+        "f1": 0.676346037507562,
+        "tp": 559,
+        "n_pred": 757,
+        "n_gold": 896
+      },
+      "abs_diff": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    }
+  },
+  "wandb_run_id": "hr46lp27"
+}

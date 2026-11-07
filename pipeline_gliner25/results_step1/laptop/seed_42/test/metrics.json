@@ -1,0 +1,121 @@
+{
+  "checkpoint": "/content/drive/MyDrive/tesi_colab/pipeline_gliner25/results_step1/laptop/seed_42/training/best",
+  "threshold": 0.5,
+  "threshold_source": "DEV exact-match AO F1",
+  "n_pred_pairs": 1007,
+  "n_sentences_with_pred": 784,
+  "diagnostics": {
+    "marker_broken": 6
+  },
+  "metrics": {
+    "protocol": "exact_match_strings_AO",
+    "n_sentences": 816,
+    "primary": {
+      "precision": 0.7408142999006951,
+      "recall": 0.648695652173913,
+      "f1": 0.6917014371812703,
+      "tp": 746,
+      "n_pred": 1007,
+      "n_gold": 1150
+    },
+    "breakdown_implicit_explicit": {
+      "EA & EO": {
+        "precision": 0.7313915857605178,
+        "recall": 0.6766467065868264,
+        "f1": 0.7029548989113531,
+        "tp": 452,
+        "n_pred": 618,
+        "n_gold": 668
+      },
+      "IA & EO": {
+        "precision": 0.7862068965517242,
+        "recall": 0.6867469879518072,
+        "f1": 0.7331189710610932,
+        "tp": 114,
+        "n_pred": 145,
+        "n_gold": 166
+      },
+      "EA & IO": {
+        "precision": 0.7419354838709677,
+        "recall": 0.5476190476190477,
+        "f1": 0.6301369863013699,
+        "tp": 138,
+        "n_pred": 186,
+        "n_gold": 252
+      },
+      "IA & IO": {
+        "precision": 0.7241379310344828,
+        "recall": 0.65625,
+        "f1": 0.6885245901639345,
+        "tp": 42,
+        "n_pred": 58,
+        "n_gold": 64
+      }
+    },
+    "cardinality": {
+      "n_sentences": 816,
+      "mean_absolute_cardinality_error": 0.3075980392156863,
+      "exact_cardinality_rate": 0.7683823529411765,
+      "mean_gold_pairs": 1.4093137254901962,
+      "mean_pred_pairs": 1.2340686274509804,
+      "table_labels": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5+"
+      ],
+      "table_annotated_rows_x_predicted_cols": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          16,
+          533,
+          35,
+          2,
+          0,
+          0
+        ],
+        [
+          8,
+          63,
+          77,
+          11,
+          1,
+          0
+        ],
+        [
+          6,
+          12,
+          11,
+          14,
+          2,
+          0
+        ],
+        [
+          1,
+          2,
+          8,
+          6,
+          3,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          2,
+          1,
+          0
+        ]
+      ]
+    }
+  }
+}

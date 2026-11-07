@@ -1,0 +1,121 @@
+{
+  "checkpoint": "/content/drive/MyDrive/tesi_colab/pipeline_gliner25/results_step1/restaurant/seed_42/training/best",
+  "threshold": 0.4,
+  "threshold_source": "DEV exact-match AO F1",
+  "n_pred_pairs": 757,
+  "n_sentences_with_pred": 556,
+  "diagnostics": {
+    "marker_broken": 2
+  },
+  "metrics": {
+    "protocol": "exact_match_strings_AO",
+    "n_sentences": 583,
+    "primary": {
+      "precision": 0.7384412153236459,
+      "recall": 0.6238839285714286,
+      "f1": 0.676346037507562,
+      "tp": 559,
+      "n_pred": 757,
+      "n_gold": 896
+    },
+    "breakdown_implicit_explicit": {
+      "EA & EO": {
+        "precision": 0.7678916827852998,
+        "recall": 0.6797945205479452,
+        "f1": 0.7211625794732063,
+        "tp": 397,
+        "n_pred": 517,
+        "n_gold": 584
+      },
+      "IA & EO": {
+        "precision": 0.6785714285714286,
+        "recall": 0.6386554621848739,
+        "f1": 0.6580086580086579,
+        "tp": 76,
+        "n_pred": 112,
+        "n_gold": 119
+      },
+      "EA & IO": {
+        "precision": 0.5370370370370371,
+        "recall": 0.2815533980582524,
+        "f1": 0.36942675159235666,
+        "tp": 29,
+        "n_pred": 54,
+        "n_gold": 103
+      },
+      "IA & IO": {
+        "precision": 0.7702702702702703,
+        "recall": 0.6333333333333333,
+        "f1": 0.6951219512195123,
+        "tp": 57,
+        "n_pred": 74,
+        "n_gold": 90
+      }
+    },
+    "cardinality": {
+      "n_sentences": 583,
+      "mean_absolute_cardinality_error": 0.4236706689536878,
+      "exact_cardinality_rate": 0.6998284734133791,
+      "mean_gold_pairs": 1.536878216123499,
+      "mean_pred_pairs": 1.2984562607204118,
+      "table_labels": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5+"
+      ],
+      "table_annotated_rows_x_predicted_cols": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          15,
+          338,
+          32,
+          0,
+          0,
+          0
+        ],
+        [
+          6,
+          56,
+          57,
+          14,
+          2,
+          0
+        ],
+        [
+          3,
+          10,
+          19,
+          7,
+          2,
+          1
+        ],
+        [
+          1,
+          4,
+          0,
+          4,
+          5,
+          0
+        ],
+        [
+          2,
+          0,
+          1,
+          3,
+          0,
+          1
+        ]
+      ]
+    }
+  }
+}

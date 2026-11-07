@@ -1,0 +1,583 @@
+{"id": 0, "text": "yum !", "pairs": [{"aspect": null, "opinion": "yum"}]}
+{"id": 1, "text": "serves really good sushi .", "pairs": [{"aspect": "sushi", "opinion": "good"}]}
+{"id": 2, "text": "not the biggest portions but adequate .", "pairs": [{"aspect": null, "opinion": "adequate"}]}
+{"id": 3, "text": "green tea creme brulee is a must !", "pairs": [{"aspect": "green tea creme brulee", "opinion": "must"}]}
+{"id": 4, "text": "it has great sushi and even better service .", "pairs": [{"aspect": "service", "opinion": "better"}, {"aspect": "service", "opinion": "great"}, {"aspect": "sushi", "opinion": "great"}]}
+{"id": 5, "text": "the entire staff was extremely accomodating and tended to my every need .", "pairs": [{"aspect": "staff", "opinion": "accomodating"}]}
+{"id": 6, "text": "i ' ve been to this restaurant over a dozen times with no complaints to date .", "pairs": [{"aspect": "restaurant", "opinion": null}, {"aspect": "restaurant", "opinion": "no complaints"}]}
+{"id": 7, "text": "the owner is belligerent to guests that have a complaint .", "pairs": [{"aspect": "owner", "opinion": "belligerent"}]}
+{"id": 8, "text": "good food !", "pairs": [{"aspect": "food", "opinion": "good"}]}
+{"id": 9, "text": "this is a great place to get a delicious meal .", "pairs": [{"aspect": "meal", "opinion": "delicious"}]}
+{"id": 10, "text": "the staff is pretty friendly .", "pairs": [{"aspect": "staff", "opinion": "friendly"}]}
+{"id": 11, "text": "the onion rings are great !", "pairs": [{"aspect": "onion rings", "opinion": "great"}]}
+{"id": 12, "text": "the lemon chicken tasted like sticky sweet donuts and the honey walnut prawns , the few they actually give you . . . . . were not good .", "pairs": [{"aspect": "honey walnut prawns", "opinion": "not good"}]}
+{"id": 13, "text": "nice ambience , but highly overrated place .", "pairs": [{"aspect": "ambience", "opinion": "nice"}, {"aspect": "place", "opinion": "overrated"}]}
+{"id": 14, "text": "worst service i ever had", "pairs": [{"aspect": "service", "opinion": "worst"}]}
+{"id": 15, "text": "everyone that sat in the back outside agreed that it was the worst service we had ever received .", "pairs": [{"aspect": "service", "opinion": "worst"}]}
+{"id": 16, "text": "our waiter was non - existent and after our food finally arrived over an hour after we ordered , we were not given any water or utensils .", "pairs": [{"aspect": "waiter", "opinion": "non - existent"}]}
+{"id": 17, "text": "i complained to the manager , but he was not even apologetic .", "pairs": [{"aspect": "manager", "opinion": "not even apologetic"}]}
+{"id": 18, "text": "fabulous italian food !", "pairs": [{"aspect": "italian food", "opinion": "fabulous"}]}
+{"id": 19, "text": "– i highly recommend mioposto .", "pairs": [{"aspect": "mioposto", "opinion": "recommend"}]}
+{"id": 20, "text": "i am so happy to have a wonderful italian restaurant in my neighborhood .", "pairs": [{"aspect": "italian restaurant", "opinion": "wonderful"}]}
+{"id": 21, "text": "the wine list is wonderful and the food reminds me of my recent trip to italy .", "pairs": [{"aspect": "food", "opinion": "wonderful"}, {"aspect": "wine list", "opinion": "wonderful"}]}
+{"id": 22, "text": "i love this restaurant", "pairs": [{"aspect": "restaurant", "opinion": "love"}]}
+{"id": 23, "text": "– i will never forget the amazing meal , service , and ambiance i experience at this restaurant .", "pairs": [{"aspect": "ambiance", "opinion": "amazing"}, {"aspect": "meal", "opinion": "amazing"}, {"aspect": "service", "opinion": "amazing"}]}
+{"id": 24, "text": "the wine list is incredible and extensive and diverse , the food is all incredible and the staff was all very nice , good at their jobs and cultured .", "pairs": [{"aspect": "food", "opinion": "incredible"}, {"aspect": "wine list", "opinion": "incredible"}]}
+{"id": 25, "text": "i have not a bad thing to say about this place .", "pairs": [{"aspect": "place", "opinion": "not a bad thing"}]}
+{"id": 26, "text": "the food was great !", "pairs": [{"aspect": "food", "opinion": "great"}]}
+{"id": 27, "text": "it ' s * very * reasonably priced , esp for the quality of the food .", "pairs": [{"aspect": null, "opinion": "reasonably priced"}]}
+{"id": 28, "text": "i had the kafta plate and it was perfect .", "pairs": [{"aspect": "kafta plate", "opinion": "perfect"}]}
+{"id": 29, "text": "– in a age of incremental cost cutting in restaurants , its nice to see a place that bucks that trend , and just plain delivers high quality food and good service , period .", "pairs": [{"aspect": "food", "opinion": "high quality"}, {"aspect": "service", "opinion": "good"}]}
+{"id": 30, "text": "this is the place to relax and enjoy the finest quality food the industry can offer .", "pairs": [{"aspect": "food", "opinion": "finest quality"}]}
+{"id": 31, "text": "caution - its real food for people who love the best .", "pairs": [{"aspect": "food", "opinion": "love"}, {"aspect": "food", "opinion": "real"}]}
+{"id": 32, "text": "i liked the atmosphere very much but the food was not worth the price .", "pairs": [{"aspect": "atmosphere", "opinion": "liked"}, {"aspect": "food", "opinion": "not worth"}]}
+{"id": 33, "text": "i may not be a sushi guru but i can tell you that the food here is just okay and that there is not much else to it .", "pairs": [{"aspect": "food", "opinion": "okay"}]}
+{"id": 34, "text": "rice is too dry , tuna was n ' t so fresh either .", "pairs": [{"aspect": "rice", "opinion": "too dry"}]}
+{"id": 35, "text": "i have eaten here three times and have found the quality and variety of the fish to be excellent .", "pairs": [{"aspect": "fish", "opinion": "excellent"}]}
+{"id": 36, "text": "however , the value and service are both severely lacking .", "pairs": [{"aspect": null, "opinion": "lacking"}]}
+{"id": 37, "text": "furthermore , while the fish is unquestionably fresh , rolls tend to be inexplicably bland .", "pairs": [{"aspect": "fish", "opinion": "fresh"}, {"aspect": "rolls", "opinion": "bland"}]}
+{"id": 38, "text": "the service ranges from mediocre to offensive .", "pairs": [{"aspect": "service", "opinion": "mediocre"}, {"aspect": "service", "opinion": "offensive"}]}
+{"id": 39, "text": "on a recent trip , our waiter was extremely dismissive , while no less than three staff members waited hand - and - foot on a pair of japanese girls seated nearby .", "pairs": [{"aspect": "waiter", "opinion": "dismissive"}]}
+{"id": 40, "text": "freshest sushi – i love this restaurant .", "pairs": [{"aspect": "sushi", "opinion": "freshest"}]}
+{"id": 41, "text": "they pay such detail to everything from miso soup to complex rolls .", "pairs": [{"aspect": null, "opinion": "detail"}]}
+{"id": 42, "text": "the sashimi was the freshest and most tender i have ever tasted .", "pairs": [{"aspect": "sashimi", "opinion": "freshest"}, {"aspect": "sashimi", "opinion": "tender"}]}
+{"id": 43, "text": "their apps are all delicious .", "pairs": [{"aspect": "apps", "opinion": "delicious"}]}
+{"id": 44, "text": "the only drawback is that this place is really expensive and the portions are on the small side .", "pairs": [{"aspect": "place", "opinion": "expensive"}, {"aspect": "place", "opinion": "small"}, {"aspect": "portions", "opinion": "small"}]}
+{"id": 45, "text": "but the space is small and lovely , and the service is helpful .", "pairs": [{"aspect": "service", "opinion": "helpful"}, {"aspect": "service", "opinion": "lovely"}, {"aspect": "space", "opinion": "lovely"}, {"aspect": "space", "opinion": "small"}]}
+{"id": 46, "text": "– the food was not great & the waiters were rude .", "pairs": [{"aspect": "food", "opinion": "not great"}, {"aspect": "waiters", "opinion": "not great"}, {"aspect": "waiters", "opinion": "rude"}]}
+{"id": 47, "text": "great service", "pairs": [{"aspect": "service", "opinion": "great"}]}
+{"id": 48, "text": "my service was stellar !", "pairs": [{"aspect": "service", "opinion": "stellar"}]}
+{"id": 49, "text": "the bus boy even spotted that my table was shaking a stabilized it for me .", "pairs": [{"aspect": "bus boy", "opinion": null}]}
+{"id": 50, "text": "food was fine , with a some little - tastier - than - normal salsa .", "pairs": [{"aspect": "food", "opinion": "fine"}]}
+{"id": 51, "text": "the food was great , the margaritas too but the waitress was too busy being nice to her other larger party than to take better care of my friend and me .", "pairs": [{"aspect": "food", "opinion": null}, {"aspect": "food", "opinion": "great"}, {"aspect": "margaritas", "opinion": null}, {"aspect": "margaritas", "opinion": "great"}, {"aspect": "waitress", "opinion": null}]}
+{"id": 52, "text": "mama mia – i live in the neighborhood and feel lucky to live by such a great pizza place .", "pairs": [{"aspect": "pizza place", "opinion": "great"}]}
+{"id": 53, "text": "the only problem is you really have to warm up the pizza before it ' s edible , even when you order ahead .", "pairs": [{"aspect": "pizza", "opinion": null}]}
+{"id": 54, "text": "but once done , it ' s not too much dough , not too much cheese , not too much sauce .", "pairs": [{"aspect": null, "opinion": "not too much"}]}
+{"id": 55, "text": "best sushi in town .", "pairs": [{"aspect": "sushi", "opinion": "best"}]}
+{"id": 56, "text": "the best calamari in seattle !", "pairs": [{"aspect": "calamari", "opinion": "best"}]}
+{"id": 57, "text": "– . . . and the best summertime deck experience - - they will even bring you a blanket if you get cold in the seattle evening weather .", "pairs": [{"aspect": null, "opinion": "best"}]}
+{"id": 58, "text": "a perfect place to take out of town guests any time of the year .", "pairs": [{"aspect": "place", "opinion": "perfect"}]}
+{"id": 59, "text": "endless fun , awesome music , great staff ! ! !", "pairs": [{"aspect": "staff", "opinion": "awesome"}, {"aspect": "staff", "opinion": "great"}]}
+{"id": 60, "text": "– by far the best bar in the east village . . .", "pairs": [{"aspect": "bar", "opinion": "best"}]}
+{"id": 61, "text": "great draft and bottle selection and the pizza rocks .", "pairs": [{"aspect": "draft and bottle selection", "opinion": "great"}]}
+{"id": 62, "text": "definitely has one of the best jukebox ' s i ' ve seen in a long long time .", "pairs": [{"aspect": "jukebox ' s", "opinion": "best"}]}
+{"id": 63, "text": "the food is great , the bartenders go that extra mile .", "pairs": [{"aspect": "bartenders", "opinion": "great"}, {"aspect": "food", "opinion": "great"}]}
+{"id": 64, "text": "the owners are great fun and the beer selection is worth staying for .", "pairs": [{"aspect": "beer selection", "opinion": "worth"}, {"aspect": "owners", "opinion": "great fun"}]}
+{"id": 65, "text": "and the upstairs is a great place to hang out .", "pairs": [{"aspect": "upstairs", "opinion": "great"}]}
+{"id": 66, "text": "not alot of smoking places left in new york , but i have found my favorite smoking balconey in the city .", "pairs": [{"aspect": "smoking balconey", "opinion": "favorite"}]}
+{"id": 67, "text": "the sushi here is delicious !", "pairs": [{"aspect": "sushi", "opinion": "delicious"}]}
+{"id": 68, "text": "they have a wide variety of fish and they even list which oceans they come from ; atlantic or pacific .", "pairs": []}
+{"id": 69, "text": "i ' ve had the jellyfish , horse mackerel , blue fin tuna and the sake ikura roll among others , and they were all good .", "pairs": [{"aspect": "blue fin tuna", "opinion": "good"}, {"aspect": "horse mackerel", "opinion": "good"}, {"aspect": "jellyfish", "opinion": "good"}, {"aspect": "sake ikura roll", "opinion": "good"}]}
+{"id": 70, "text": "my only negative comment is that i wish the pieces were a little bigger .", "pairs": [{"aspect": null, "opinion": "negative"}]}
+{"id": 71, "text": "the decor is rustic , traditional japanese .", "pairs": [{"aspect": "decor", "opinion": "rustic"}, {"aspect": "decor", "opinion": "traditional"}]}
+{"id": 72, "text": "the crowd is mixed yuppies , young and old .", "pairs": [{"aspect": "crowd", "opinion": null}]}
+{"id": 73, "text": "the service was courteous and attentive .", "pairs": [{"aspect": "service", "opinion": "attentive"}, {"aspect": "service", "opinion": "courteous"}]}
+{"id": 74, "text": "mediocre food", "pairs": [{"aspect": "food", "opinion": "mediocre"}]}
+{"id": 75, "text": "the outside patio area has an abbreviated menu .", "pairs": [{"aspect": "abbreviated menu", "opinion": "abbreviated"}]}
+{"id": 76, "text": "my g / f and i both agreed the food was very mediocre especially considering the price .", "pairs": [{"aspect": "food", "opinion": "mediocre"}]}
+{"id": 77, "text": "we are locals , and get the feeling the only way this place survives with such average food is because most customers are probably one - time customer tourists .", "pairs": [{"aspect": "food", "opinion": "average"}]}
+{"id": 78, "text": "service was decent .", "pairs": [{"aspect": "service", "opinion": "decent"}]}
+{"id": 79, "text": "drinks were good .", "pairs": [{"aspect": "drinks", "opinion": "good"}]}
+{"id": 80, "text": "excellent food , nice ambience , fairly expensive", "pairs": [{"aspect": "ambience", "opinion": "expensive"}, {"aspect": "food", "opinion": "excellent"}]}
+{"id": 81, "text": "– i loved the pumpkin ravioli and the goat cheese gnocchi ( 5 big ones to a plate instead of 20 or so little gnocchis ) and my sister loved her filet mignon on top of spinach and mashed potatoes .", "pairs": [{"aspect": "filet mignon on top of spinach and mashed potatoes", "opinion": "loved"}, {"aspect": "goat cheese gnocchi", "opinion": "loved"}, {"aspect": "pumpkin ravioli", "opinion": "loved"}]}
+{"id": 82, "text": "the ambiance was a peaceful and relaxing break amongst all the kids running around in downtown disney .", "pairs": [{"aspect": "ambiance", "opinion": "peaceful"}, {"aspect": "ambiance", "opinion": "relaxing"}]}
+{"id": 83, "text": "best indian food in l . a .", "pairs": [{"aspect": "indian food", "opinion": "best"}]}
+{"id": 84, "text": "the chicken curry and chicken tikka masala are my favorite meat dishes .", "pairs": [{"aspect": "chicken curry and chicken tikka", "opinion": "favorite"}, {"aspect": "chicken tikka masala", "opinion": "favorite"}]}
+{"id": 85, "text": "the chana masala ( garbanzo beans ) are also excellent .", "pairs": [{"aspect": "chana masala ( garbanzo beans )", "opinion": "excellent"}]}
+{"id": 86, "text": "it ' s located in a strip mall near the beverly center , not the greatest location , but the food keeps me coming back for more .", "pairs": []}
+{"id": 87, "text": "never too crowded and always great service .", "pairs": [{"aspect": "service", "opinion": "great"}]}
+{"id": 88, "text": "i think i have probably tried each item on their menu at least once it is all excellent .", "pairs": [{"aspect": "menu", "opinion": "excellent"}]}
+{"id": 89, "text": "i can highly recommend their various saag and paneer and korma .", "pairs": [{"aspect": "korma", "opinion": "recommend"}, {"aspect": "saag and paneer", "opinion": "recommend"}]}
+{"id": 90, "text": "i appreciate their delivery too .", "pairs": [{"aspect": "delivery", "opinion": "appreciate"}]}
+{"id": 91, "text": "nice food but no spice !", "pairs": [{"aspect": "food", "opinion": "nice"}]}
+{"id": 92, "text": "– i really enjoyed my meal here .", "pairs": [{"aspect": "meal", "opinion": "enjoyed"}]}
+{"id": 93, "text": "i had yummy lamb korma , saag paneer , samosas , naan , etc .", "pairs": [{"aspect": "lamb korma", "opinion": "yummy"}, {"aspect": "naan", "opinion": "yummy"}, {"aspect": "saag paneer", "opinion": "yummy"}, {"aspect": "samosas", "opinion": "yummy"}]}
+{"id": 94, "text": "the food was all good but it was way too mild .", "pairs": [{"aspect": "food", "opinion": "good"}, {"aspect": "food", "opinion": "mild"}]}
+{"id": 95, "text": "the naan was some of the best i ' ve had and i really enjoyed the bhartha , not too tomatoey .", "pairs": [{"aspect": "naan", "opinion": "best"}]}
+{"id": 96, "text": "even the chickpeas , which i normally find too dry , were good .", "pairs": [{"aspect": "chickpeas", "opinion": "good"}]}
+{"id": 97, "text": "– i do n ' t understand how i was a stranger to this place for so long . . . the fajita salad , the colorado , the fajitas - everything is delicious .", "pairs": [{"aspect": "colorado", "opinion": "delicious"}, {"aspect": "fajita salad", "opinion": "delicious"}, {"aspect": "fajitas", "opinion": "delicious"}]}
+{"id": 98, "text": "i love the warm & cosy environment .", "pairs": [{"aspect": "environment", "opinion": "cosy"}, {"aspect": "environment", "opinion": "love"}, {"aspect": "environment", "opinion": "warm"}]}
+{"id": 99, "text": "i just found out that you can have the place to yourself on nights and weekends for a private party - ca n ' t wait to celebrate my next birthday there .", "pairs": [{"aspect": "place", "opinion": null}]}
+{"id": 100, "text": "best restaurant in the world , great decor , great customer service , friendly manager", "pairs": [{"aspect": "decor", "opinion": "great"}, {"aspect": "restaurant", "opinion": "best"}, {"aspect": "restaurant", "opinion": "great"}]}
+{"id": 101, "text": "i am never disappointed with there food .", "pairs": [{"aspect": "food", "opinion": "never disappointed"}]}
+{"id": 102, "text": "the atmosphere is great .", "pairs": [{"aspect": "atmosphere", "opinion": "great"}]}
+{"id": 103, "text": "great lunch spot", "pairs": [{"aspect": "lunch spot", "opinion": "great"}]}
+{"id": 104, "text": "– great financial district mexican spot .", "pairs": [{"aspect": "financial district mexican spot", "opinion": "great"}]}
+{"id": 105, "text": "always busy , but they are good at seating you promptly and have quick service .", "pairs": [{"aspect": null, "opinion": "good"}, {"aspect": "service", "opinion": "quick"}]}
+{"id": 106, "text": "everything i ' ve had here is good , taco salads , burritos , enchiladas i love this place .", "pairs": [{"aspect": "burritos", "opinion": "love"}, {"aspect": "enchiladas", "opinion": "love"}, {"aspect": "taco salads", "opinion": "love"}]}
+{"id": 107, "text": "also have great margaritas !", "pairs": [{"aspect": "margaritas", "opinion": "great"}]}
+{"id": 108, "text": "the food is simply unforgettable !", "pairs": [{"aspect": "food", "opinion": "unforgettable"}]}
+{"id": 109, "text": "the presentation of the food was an added bonus , it looked just as great as it tasted !", "pairs": [{"aspect": "food", "opinion": "great"}]}
+{"id": 110, "text": "my best friend had the chicken shawarma and she still raves about it being the best anywhere !", "pairs": [{"aspect": "chicken shawarma", "opinion": "best"}]}
+{"id": 111, "text": "the staff are friendly and the decor was ethic and colorful .", "pairs": [{"aspect": "decor", "opinion": "colorful"}, {"aspect": "staff", "opinion": "friendly"}]}
+{"id": 112, "text": "go to open sesame ! ! !", "pairs": [{"aspect": "open sesame", "opinion": null}]}
+{"id": 113, "text": "holy hummus !", "pairs": [{"aspect": "hummus", "opinion": "holy"}]}
+{"id": 114, "text": "– the food is here is incredible , though the quality is inconsistent during lunch .", "pairs": [{"aspect": "food", "opinion": "incredible"}]}
+{"id": 115, "text": "dinners have always been excellent , in terms of food quality .", "pairs": [{"aspect": "dinners", "opinion": "excellent"}]}
+{"id": 116, "text": "the open sesame combo plate is a bargain for the heap of food given .", "pairs": [{"aspect": "open sesame combo plate", "opinion": "bargain"}]}
+{"id": 117, "text": "the side of potatoes is to die for , as is the labne ( yogurt dip ) .", "pairs": [{"aspect": "side of potatoes", "opinion": "die for"}]}
+{"id": 118, "text": "also , they serve the best hummus in america , with a drizzle of fragrant olive oil ( which , i believe is the traditional way ) !", "pairs": [{"aspect": "hummus", "opinion": "best"}, {"aspect": "hummus", "opinion": "fragrant"}]}
+{"id": 119, "text": "the only drawback is the crowded seating and the slow service .", "pairs": [{"aspect": "seating", "opinion": "crowded"}, {"aspect": "seating", "opinion": "drawback"}, {"aspect": "service", "opinion": "slow"}]}
+{"id": 120, "text": "however , this place is a gem , and i wo n ' t stop going back .", "pairs": [{"aspect": "place", "opinion": "gem"}]}
+{"id": 121, "text": "great beer", "pairs": [{"aspect": "beer", "opinion": "great"}]}
+{"id": 122, "text": "– my first time to dine at this restaurant was with my son and it was absolutely horrible !", "pairs": [{"aspect": "restaurant", "opinion": "horrible"}]}
+{"id": 123, "text": "i swore never to return for a warm beer and mediocre meal .", "pairs": [{"aspect": "beer", "opinion": "warm"}, {"aspect": "meal", "opinion": "mediocre"}]}
+{"id": 124, "text": "the band was very good and the service was attentive .", "pairs": [{"aspect": "band", "opinion": "good"}, {"aspect": "service", "opinion": "attentive"}]}
+{"id": 125, "text": "we ordered a selection of the small plates , and the shoe string onions , goat cheese pizza , grilled asparagus and fried brie with fruit were all very good .", "pairs": [{"aspect": "fried brie with fruit", "opinion": "good"}, {"aspect": "goat cheese pizza", "opinion": "good"}, {"aspect": "grilled asparagus", "opinion": "good"}, {"aspect": "shoe string onions", "opinion": "good"}]}
+{"id": 126, "text": "seattle ' s best winelist", "pairs": [{"aspect": "winelist", "opinion": "best"}]}
+{"id": 127, "text": "– ray ' s ( suprisingly ) has the city ' s best & most diverse wine list .", "pairs": [{"aspect": "wine list", "opinion": "best"}, {"aspect": "wine list", "opinion": "diverse"}]}
+{"id": 128, "text": "the sommelier is fantastic , down - to - earth , & extremely knowlegable .", "pairs": [{"aspect": "sommelier", "opinion": "down - to - earth"}, {"aspect": "sommelier", "opinion": "fantastic"}]}
+{"id": 129, "text": "i would go back for the wine experience alone .", "pairs": [{"aspect": "wine", "opinion": null}]}
+{"id": 130, "text": "not the place it once was", "pairs": [{"aspect": "place", "opinion": null}]}
+{"id": 131, "text": "perhaps now , scooner or later falls into the ` ` dive ' ' category .", "pairs": [{"aspect": null, "opinion": null}]}
+{"id": 132, "text": "– it is sad to see a place that was once ` ` the ' ' place to meet and eat for bfast or lunch , now be the place that is a big ` ` dont bother . ' '", "pairs": [{"aspect": "place", "opinion": "sad"}]}
+{"id": 133, "text": "the food is not what it once was ( potions have seriously seen downsizing ) prices have gone up , and the service is the worst i have experienced anywhere ( including mainland europe ) .", "pairs": [{"aspect": "service", "opinion": "worst"}]}
+{"id": 134, "text": "what may be interesting to most is the worst sevice / attitude comes from the owners of this establishment .", "pairs": []}
+{"id": 135, "text": "this establishment really made a marked decline after ( and this is recurring story ) the airing of food televisions ` ` diners , drive - ins , and dives ' ' hosted by guy fieri , in which schooner or later was subject of .", "pairs": [{"aspect": "food televisions ` ` diners , drive - ins , and dives", "opinion": "decline"}]}
+{"id": 136, "text": "open & cool place with the best pizza and coffee", "pairs": [{"aspect": "coffee", "opinion": "best"}, {"aspect": "pizza", "opinion": "best"}]}
+{"id": 137, "text": "– mioposto has a very creative & delicious pizza menu .", "pairs": [{"aspect": "pizza menu", "opinion": "creative"}, {"aspect": "pizza menu", "opinion": "delicious"}]}
+{"id": 138, "text": "the coffe is very good , too .", "pairs": [{"aspect": "coffe", "opinion": "good"}]}
+{"id": 139, "text": "great open and friendly ambience .", "pairs": [{"aspect": "ambience", "opinion": "friendly"}, {"aspect": "ambience", "opinion": "open"}]}
+{"id": 140, "text": "this place is charming and relaxing .", "pairs": [{"aspect": "place", "opinion": "charming"}, {"aspect": "place", "opinion": "relaxing"}]}
+{"id": 141, "text": "the servers behind the counter are always friendly and helpful .", "pairs": [{"aspect": "servers behind the counter", "opinion": "friendly"}, {"aspect": "servers behind the counter", "opinion": "helpful"}]}
+{"id": 142, "text": "it ' s a great place to enjoy food and meet friends .", "pairs": [{"aspect": "place", "opinion": "great"}]}
+{"id": 143, "text": "great food , spectacular location , and friendly service keep us coming back year after year .", "pairs": [{"aspect": "food", "opinion": "great"}, {"aspect": "location", "opinion": "friendly"}, {"aspect": "service", "opinion": "friendly"}]}
+{"id": 144, "text": "enjoyed the food", "pairs": [{"aspect": "food", "opinion": "enjoyed"}]}
+{"id": 145, "text": "food was good and cheap .", "pairs": [{"aspect": "food", "opinion": "cheap"}, {"aspect": "food", "opinion": "good"}]}
+{"id": 146, "text": "i had the kafta plate and i enjoyed it .", "pairs": [{"aspect": "kafta plate", "opinion": "enjoyed"}]}
+{"id": 147, "text": "atmosphere was nice .", "pairs": [{"aspect": "atmosphere", "opinion": "nice"}]}
+{"id": 148, "text": "service was kind of slow , our waitress took forever to give us our check even though it was n ' t that busy .", "pairs": [{"aspect": "service", "opinion": "slow"}, {"aspect": "waitress", "opinion": "slow"}]}
+{"id": 149, "text": "still i would recommend this place .", "pairs": [{"aspect": "place", "opinion": "recommend"}]}
+{"id": 150, "text": "what else can you say nice people amazing food wow", "pairs": [{"aspect": "food", "opinion": "amazing"}]}
+{"id": 151, "text": "great food with an awesome atmosphere !", "pairs": [{"aspect": "atmosphere", "opinion": "awesome"}, {"aspect": "atmosphere", "opinion": "great"}, {"aspect": "food", "opinion": "awesome"}, {"aspect": "food", "opinion": "great"}]}
+{"id": 152, "text": "– eggs , pancakes , potatoes , fresh fruit and yogurt - - everything they serve is delicious .", "pairs": [{"aspect": null, "opinion": "delicious"}, {"aspect": "eggs", "opinion": "delicious"}, {"aspect": "fresh fruit", "opinion": "delicious"}, {"aspect": "pancakes", "opinion": "delicious"}, {"aspect": "potatoes", "opinion": "delicious"}, {"aspect": "yogurt", "opinion": "delicious"}]}
+{"id": 153, "text": "the best place for a leisure sunday breakfast amidst yachts , then take a stroll through the nearby farmer ' s market .", "pairs": [{"aspect": "place", "opinion": "best"}]}
+{"id": 154, "text": "great meal – the fish on the omikase platter was absolutely decadent - - there was none of the stringiness that sometimes accompanies fair sushi - - this fish was perfect ! ! ! !", "pairs": [{"aspect": "fish", "opinion": "decadent"}, {"aspect": "fish", "opinion": "perfect"}, {"aspect": "omikase platter", "opinion": "decadent"}]}
+{"id": 155, "text": "plus , i am allergic to rice , and the waitstaff was unbelievably accomodating - - did n ' t even bat an eye !", "pairs": [{"aspect": "waitstaff", "opinion": "accomodating"}]}
+{"id": 156, "text": "and the waiter suggested a perfect sake ! !", "pairs": [{"aspect": "sake", "opinion": "perfect"}]}
+{"id": 157, "text": "unbeatable sushi !", "pairs": [{"aspect": "sushi", "opinion": "unbeatable"}]}
+{"id": 158, "text": "melt in your mouth nigiri and sashmi , and very tasty rolls too .", "pairs": [{"aspect": "nigiri", "opinion": "melt"}, {"aspect": "rolls", "opinion": "tasty"}]}
+{"id": 159, "text": "be sure to try the oyster roll .", "pairs": [{"aspect": "oyster roll", "opinion": null}]}
+{"id": 160, "text": "– how to describe the best sushi in nyc : hmmmm , delicious , amazing , fantastic , suculent , perfect , nah , all of the above .", "pairs": [{"aspect": "sushi", "opinion": "amazing"}, {"aspect": "sushi", "opinion": "delicious"}, {"aspect": "sushi", "opinion": "fantastic"}]}
+{"id": 161, "text": "i ca n ' t saybenough good things about this restaurant , and i ca n ' t wait for my next several visits .", "pairs": [{"aspect": "restaurant", "opinion": "good"}]}
+{"id": 162, "text": "the best chuwam mushi i have ever had .", "pairs": [{"aspect": "chuwam mushi", "opinion": "best"}]}
+{"id": 163, "text": "good sushi , high price", "pairs": [{"aspect": "sushi", "opinion": "good"}, {"aspect": "sushi", "opinion": "high"}]}
+{"id": 164, "text": "one of the best sushi place in town .", "pairs": [{"aspect": null, "opinion": "best"}]}
+{"id": 165, "text": "the house special roll is really good .", "pairs": [{"aspect": "house special roll", "opinion": "good"}]}
+{"id": 166, "text": "brunch at murphy ' s is to die for , my specialty . . . egg white omelet , the food is always freshly prepared .", "pairs": [{"aspect": "brunch", "opinion": "freshly prepared"}, {"aspect": "food", "opinion": "freshly prepared"}]}
+{"id": 167, "text": "it ' s the perfect spot for a romantic date for 2 or a secret rendezvous !", "pairs": [{"aspect": "spot", "opinion": "perfect"}]}
+{"id": 168, "text": "save room for scrumptious desserts .", "pairs": [{"aspect": "desserts", "opinion": "scrumptious"}]}
+{"id": 169, "text": "the restaurant offers an extensive wine list and an ambiance you wo n ' t forget !", "pairs": [{"aspect": "ambiance", "opinion": "extensive"}, {"aspect": "wine list", "opinion": "extensive"}]}
+{"id": 170, "text": "– best mexican place for lunch in the financial district .", "pairs": [{"aspect": "mexican place", "opinion": "best"}]}
+{"id": 171, "text": "love the enchiladas and chicken soup - and be sure to check out their specials .", "pairs": [{"aspect": "chicken soup", "opinion": "love"}, {"aspect": "enchiladas", "opinion": "love"}]}
+{"id": 172, "text": "the cooks have been at the restaurant for years and cook family recipes .", "pairs": [{"aspect": "cooks", "opinion": null}]}
+{"id": 173, "text": "can get busy on fridays for a table but once seated , the service is so efficient you can be in and out of there quickly .", "pairs": [{"aspect": "service", "opinion": "efficient"}]}
+{"id": 174, "text": "the sushi was excellent and the wait staff was quick .", "pairs": [{"aspect": "sushi", "opinion": "excellent"}, {"aspect": "wait staff", "opinion": "excellent"}, {"aspect": "wait staff", "opinion": "quick"}]}
+{"id": 175, "text": "the atmosphere was just okay .", "pairs": [{"aspect": "atmosphere", "opinion": "okay"}]}
+{"id": 176, "text": "space was limited , but the food made up for it .", "pairs": [{"aspect": "food", "opinion": "limited"}, {"aspect": "food", "opinion": "made up"}, {"aspect": "space", "opinion": "limited"}, {"aspect": "space", "opinion": "made up"}]}
+{"id": 177, "text": "we stood there for 10 minutes while employees walked back and forth ignoring us .", "pairs": [{"aspect": null, "opinion": null}]}
+{"id": 178, "text": "finally , my wife stood face to face in front of one of the staff and she asked , ` ` are you waiting for a table ? ' '", "pairs": [{"aspect": "staff", "opinion": null}]}
+{"id": 179, "text": "the caesar salad i ordered had so much lemon i could n ' t eat it .", "pairs": [{"aspect": "caesar salad", "opinion": null}]}
+{"id": 180, "text": "great food , better margaritas !", "pairs": [{"aspect": "food", "opinion": "great"}, {"aspect": "margaritas", "opinion": "better"}]}
+{"id": 181, "text": "– this is one of my top lunch spots , huge portions , fast service and amazing margaritas ! !", "pairs": [{"aspect": "margaritas", "opinion": "amazing"}]}
+{"id": 182, "text": "it gets really busy , so get there on the early side so you can grab a seat , if you do have to wait , its not bad because the service is quick !", "pairs": [{"aspect": "service", "opinion": "quick"}]}
+{"id": 183, "text": "check out the art on the walls , very colorful !", "pairs": [{"aspect": "art", "opinion": "colorful"}]}
+{"id": 184, "text": "i love this place !", "pairs": [{"aspect": "place", "opinion": "love"}]}
+{"id": 185, "text": "– i have been eating at this place for over 8 years now and i have never had one bad meal .", "pairs": [{"aspect": "meal", "opinion": "bad"}]}
+{"id": 186, "text": "i highly recommend this place to all that want to try indain food for the first time .", "pairs": [{"aspect": "indain food", "opinion": "recommend"}]}
+{"id": 187, "text": "the lunch menu is an awesome deal !", "pairs": [{"aspect": "lunch menu", "opinion": "awesome deal"}]}
+{"id": 188, "text": "plenty of food , trust me .", "pairs": [{"aspect": "food", "opinion": "plenty of"}]}
+{"id": 189, "text": "fresh ingrediants and super tasty .", "pairs": [{"aspect": "ingrediants", "opinion": "fresh"}, {"aspect": "ingrediants", "opinion": "tasty"}]}
+{"id": 190, "text": "best food , phenominal service", "pairs": [{"aspect": "food", "opinion": "best"}, {"aspect": "service", "opinion": "phenominal"}]}
+{"id": 191, "text": "for the finicky sushi eater and those who have sampled the best nyc has to offer , the fish is the freshest and the service is superb .", "pairs": [{"aspect": "service", "opinion": "superb"}]}
+{"id": 192, "text": "not only can the selection be innovative , but there ' s a nice balance of traditional sushi as well .", "pairs": [{"aspect": "selection", "opinion": "innovative"}]}
+{"id": 193, "text": "the nicest waiters in town .", "pairs": [{"aspect": "waiters", "opinion": "nicest"}]}
+{"id": 194, "text": "– this place is unbelievably over - rated .", "pairs": [{"aspect": "place", "opinion": "over - rated"}]}
+{"id": 195, "text": "if i want to stand in line on sunday for an hour to get average brunch food , then i would put murphy ' s at the top of the list .", "pairs": [{"aspect": "brunch food", "opinion": null}, {"aspect": "brunch food", "opinion": "average"}]}
+{"id": 196, "text": "the regular menu here is slightly above average that is not worth the snotty attitude that you receive .", "pairs": []}
+{"id": 197, "text": "your a sushi fan , you love expertly cut fish , great sake , a killer soho location , and of course : salmon , tuna , fluke , yellow tail , cod , mackeral , jellyfish , sea urchin , shrimp , lobster , sea bream , trout , milk fish , blue fin tuna , eel , crab , sardine , monk fish , roe , scallop , oysters , and a varity of toro .", "pairs": []}
+{"id": 198, "text": "there is only one place on the east coast that has it all , plus a lot more .", "pairs": []}
+{"id": 199, "text": "bring your cell phone cause you may have to wait to get into the best sushi restaurant in the world : blue ribbon sushi .", "pairs": [{"aspect": "sushi restaurant", "opinion": "best"}]}
+{"id": 200, "text": "hands down , the best tuna i have ever had .", "pairs": [{"aspect": "tuna", "opinion": "best"}]}
+{"id": 201, "text": "blue ribbon lives up to it ' s fantastic reputation .", "pairs": [{"aspect": "blue ribbon", "opinion": "fantastic"}]}
+{"id": 202, "text": "great value sushi with high quality & nice setting .", "pairs": [{"aspect": "setting", "opinion": "nice"}, {"aspect": "sushi", "opinion": "great value"}, {"aspect": "sushi", "opinion": "high quality"}]}
+{"id": 203, "text": "try the chef ' s choice for sushi as the smoked yellowtail was incredible and the rolls were also tasty .", "pairs": [{"aspect": "rolls", "opinion": "incredible"}, {"aspect": "rolls", "opinion": "tasty"}, {"aspect": "smoked yellowtail", "opinion": "incredible"}]}
+{"id": 204, "text": "poor customer service / poor pizza .", "pairs": [{"aspect": "customer service", "opinion": "poor"}, {"aspect": "pizza", "opinion": "poor"}]}
+{"id": 205, "text": "– as with most restaurants in seattle , mioposto ' s service was bad and the food was overpriced .", "pairs": [{"aspect": "food", "opinion": "bad"}, {"aspect": "food", "opinion": "overpriced"}, {"aspect": "service", "opinion": "bad"}]}
+{"id": 206, "text": "i know many people have their favorite types of pizza and pizza places , but mioposto ' s pizza lacks quality and good taste .", "pairs": [{"aspect": "pizza", "opinion": "lacks quality"}]}
+{"id": 207, "text": "to be honest , i ' ve had better frozen pizza .", "pairs": [{"aspect": "frozen pizza", "opinion": "better"}]}
+{"id": 208, "text": "the only positive thing about mioposto is the nice location .", "pairs": [{"aspect": "location", "opinion": "nice"}, {"aspect": "location", "opinion": "positive"}]}
+{"id": 209, "text": "i was frankly shocked when i read the bad reviews - this place is fantastic ; it has not let us down in any way , and we ' ve eaten here more than 10 times .", "pairs": [{"aspect": "place", "opinion": "fantastic"}]}
+{"id": 210, "text": "the food is fantastic , and the waiting staff has been perfect every single time we ' ve been there .", "pairs": [{"aspect": "food", "opinion": "fantastic"}, {"aspect": "waiting staff", "opinion": "fantastic"}, {"aspect": "waiting staff", "opinion": "perfect"}]}
+{"id": 211, "text": "the only problem would be the wait , but we usually just have a drink in the front while waiting .", "pairs": [{"aspect": null, "opinion": null}]}
+{"id": 212, "text": "seabass on lobster risotto was the best .", "pairs": [{"aspect": "seabass on lobster risotto", "opinion": "best"}]}
+{"id": 213, "text": "caesar salad was superb .", "pairs": [{"aspect": "caesar salad", "opinion": "superb"}]}
+{"id": 214, "text": "great bottle of wine .", "pairs": [{"aspect": "bottle of wine", "opinion": "great"}]}
+{"id": 215, "text": "leave room for dessert .", "pairs": [{"aspect": null, "opinion": null}]}
+{"id": 216, "text": "i waited for 10 - 15 minutes for service ordered a beer & was never served again .", "pairs": [{"aspect": null, "opinion": null}]}
+{"id": 217, "text": "the food was ok , but the service was so poor that the food was cold buy the time everyone in my party was served .", "pairs": [{"aspect": "food", "opinion": "ok"}, {"aspect": "food", "opinion": "poor"}, {"aspect": "service", "opinion": "poor"}]}
+{"id": 218, "text": "avoid the place", "pairs": [{"aspect": "place", "opinion": "avoid"}]}
+{"id": 219, "text": "when i got there i sat up stairs where the atmosphere was cozy & the service was horrible !", "pairs": [{"aspect": "atmosphere", "opinion": "cozy"}, {"aspect": "service", "opinion": "cozy"}, {"aspect": "service", "opinion": "horrible"}]}
+{"id": 220, "text": "we left without ever getting service .", "pairs": [{"aspect": "service", "opinion": null}]}
+{"id": 221, "text": "best crab cakes in town", "pairs": [{"aspect": "crab cakes", "opinion": "best"}]}
+{"id": 222, "text": "– thats a big statement considering i ' ve been pulling crab traps and making the cakes myself since i was about seven - but something about these little devils gets better every time .", "pairs": [{"aspect": null, "opinion": "better"}]}
+{"id": 223, "text": "if you can , come to this place by boat and make it a whole evening .", "pairs": [{"aspect": "place", "opinion": null}]}
+{"id": 224, "text": "great seasonal fish and seafood , with a classy waterfront setting .", "pairs": [{"aspect": "fish and seafood", "opinion": "great"}, {"aspect": "waterfront setting", "opinion": "classy"}]}
+{"id": 225, "text": "great pizza , poor service", "pairs": [{"aspect": "pizza", "opinion": "great"}, {"aspect": "service", "opinion": "poor"}]}
+{"id": 226, "text": "– love their pizza , especially the mushroom pizza .", "pairs": [{"aspect": "mushroom pizza", "opinion": "love"}]}
+{"id": 227, "text": "also love their caeser salad .", "pairs": [{"aspect": "caeser salad", "opinion": "love"}]}
+{"id": 228, "text": "prefer to order it and pick it up though because i do n ' t like the servers , one young woman in particular .", "pairs": []}
+{"id": 229, "text": "– this place is famous for their breakfast .", "pairs": [{"aspect": "breakfast", "opinion": "famous"}]}
+{"id": 230, "text": "many people talk about the great pizza and poor service , so it ca n ' t just be the rantings of a few dissatisfied customers .", "pairs": [{"aspect": "pizza", "opinion": "great"}, {"aspect": "pizza", "opinion": "poor"}, {"aspect": "service", "opinion": "poor"}]}
+{"id": 231, "text": "it ' s a great little place with tons of potential to be a neighborhood joint if the service were n ' t so impersonal and corporate - like .", "pairs": [{"aspect": "place", "opinion": "great"}]}
+{"id": 232, "text": "great breakfast", "pairs": [{"aspect": "breakfast", "opinion": "great"}]}
+{"id": 233, "text": "the food is great and they make a mean bloody mary .", "pairs": [{"aspect": "bloody mary", "opinion": "great"}, {"aspect": "bloody mary", "opinion": "mean"}, {"aspect": "food", "opinion": "great"}]}
+{"id": 234, "text": "i love breakfast here .", "pairs": [{"aspect": "breakfast", "opinion": "love"}]}
+{"id": 235, "text": "their crab eggs benedict is addicting .", "pairs": [{"aspect": "crab eggs benedict", "opinion": "addicting"}]}
+{"id": 236, "text": "all their menu items are a hit , and they serve mimosas .", "pairs": [{"aspect": "menu items", "opinion": "hit"}, {"aspect": "mimosas", "opinion": "hit"}]}
+{"id": 237, "text": "best chinese food i have tasted in a long time", "pairs": [{"aspect": "chinese food", "opinion": "best"}]}
+{"id": 238, "text": "the ambiance of the restaurant was nice and good for fine dinning .", "pairs": [{"aspect": "ambiance", "opinion": "nice"}]}
+{"id": 239, "text": "the staff was very nice and courteous and obviously chinese .", "pairs": [{"aspect": "staff", "opinion": "courteous"}, {"aspect": "staff", "opinion": "nice"}]}
+{"id": 240, "text": "so about the prawns , they were fresh and had a slight crispiness about the batter . . . soooo good . . . the walnuts were cut in smaller pieces and very crunchy and tasty .", "pairs": [{"aspect": "prawns", "opinion": "fresh"}]}
+{"id": 241, "text": "best honey walnyt prawns that we have every tasted .", "pairs": [{"aspect": "honey walnyt prawns", "opinion": "best"}]}
+{"id": 242, "text": "the brocollis were so fresh and tasty .", "pairs": [{"aspect": "brocollis", "opinion": "fresh"}, {"aspect": "brocollis", "opinion": "tasty"}]}
+{"id": 243, "text": "i would normally not finish the brocolli when i order these kinds of food but for the first time , every piece was as eventful as the first one . . . the scallops and prawns was so fresh and nicely cooked .", "pairs": []}
+{"id": 244, "text": "chintzy portions", "pairs": [{"aspect": "portions", "opinion": "chintzy"}]}
+{"id": 245, "text": "– the sushi here is perfectly good , but for $ 5 a piece , either the slices of fish should be larger , or there should be no pretense that this is a moderately priced restaurant ( even for nyc ) .", "pairs": [{"aspect": "sushi", "opinion": "good"}]}
+{"id": 246, "text": "terrible service , food ok , pricey", "pairs": [{"aspect": "service", "opinion": "terrible"}]}
+{"id": 247, "text": "food wise , its ok but a bit pricey for what you get considering the restaurant is n ' t a fancy place .", "pairs": [{"aspect": "food", "opinion": "ok"}]}
+{"id": 248, "text": "if i needed to name some they would include the location to the beach or golden gate park .", "pairs": [{"aspect": "golden gate park", "opinion": null}]}
+{"id": 249, "text": "another plus is the open feel of the restaurant with glass walls on all sides .", "pairs": [{"aspect": "glass walls", "opinion": "plus"}, {"aspect": "restaurant", "opinion": "plus"}]}
+{"id": 250, "text": "amazing spanish mackeral special appetizer and perfect box sushi ( that eel with avodcao - - um um um ) .", "pairs": [{"aspect": "box sushi", "opinion": "amazing"}, {"aspect": "box sushi", "opinion": "perfect"}, {"aspect": "spanish mackeral special appetizer", "opinion": "amazing"}, {"aspect": "spanish mackeral special appetizer", "opinion": "perfect"}]}
+{"id": 251, "text": "as usual the omikase did n ' t disappoint in freshness , although it scored low on creativity and selection .", "pairs": []}
+{"id": 252, "text": "their specialty rolls are impressive , though i ca n ' t remember what we had .", "pairs": [{"aspect": "specialty rolls", "opinion": "impressive"}]}
+{"id": 253, "text": "green tea creme brulee gets better each time i have it .", "pairs": [{"aspect": "green tea creme brulee", "opinion": "better"}]}
+{"id": 254, "text": "great selection of sakes .", "pairs": [{"aspect": "selection of sakes", "opinion": "great"}]}
+{"id": 255, "text": "it is n ' t the cheapest sushi but has been worth it every time .", "pairs": [{"aspect": null, "opinion": "worth"}]}
+{"id": 256, "text": "very poor customer service .", "pairs": [{"aspect": "customer service", "opinion": "poor"}]}
+{"id": 257, "text": "– schooner or later ' s charming location along the marina in long beach and average food does not , unfortunately , compensate for its very poor customer service .", "pairs": [{"aspect": "customer service", "opinion": "poor"}]}
+{"id": 258, "text": "while this diner had reasonably good food , the restaurant staff seemed completely indifferent to our presence , and this attitude was reflected in the lack of service .", "pairs": []}
+{"id": 259, "text": "the fish was fresh , though it was cut very thin .", "pairs": [{"aspect": "fish", "opinion": "fresh"}, {"aspect": "fish", "opinion": "thin"}]}
+{"id": 260, "text": "great service .", "pairs": [{"aspect": "service", "opinion": "great"}]}
+{"id": 261, "text": "good sake selection .", "pairs": [{"aspect": "sake selection", "opinion": "good"}]}
+{"id": 262, "text": "dungeness crabs here !", "pairs": [{"aspect": "dungeness crabs", "opinion": null}]}
+{"id": 263, "text": "– ray ' s is the place to go for high quality seafood dinners .", "pairs": [{"aspect": "seafood dinners", "opinion": "high quality"}]}
+{"id": 264, "text": "i love dungeness crabs and at ray ' s you can get them served in about 6 different ways !", "pairs": [{"aspect": "dungeness crabs", "opinion": "love"}]}
+{"id": 265, "text": "we shared the family platter and i especially enjoyed the black cod in sake kasu .", "pairs": [{"aspect": "black cod in sake kasu", "opinion": "enjoyed"}, {"aspect": "family platter", "opinion": "enjoyed"}]}
+{"id": 266, "text": "i ended the meal with the unusual dessert of a port and chocolate tasting . . . . yummy !", "pairs": []}
+{"id": 267, "text": "and the service was simply spendid - quite a delight .", "pairs": [{"aspect": "service", "opinion": "delight"}]}
+{"id": 268, "text": "– great drinks , corn beef hash , coffee , b fast burritos , gluten free menu .", "pairs": [{"aspect": "coffee", "opinion": "great"}, {"aspect": "corn beef hash", "opinion": "great"}, {"aspect": "drinks", "opinion": "great"}]}
+{"id": 269, "text": "the service is fantastic at this fun place .", "pairs": [{"aspect": "service", "opinion": "fantastic"}]}
+{"id": 270, "text": "if there is a line very day of the week for the entire time a place is open , you know it is great .", "pairs": [{"aspect": "line", "opinion": "great"}, {"aspect": "place", "opinion": "great"}]}
+{"id": 271, "text": "best neighborhood standby .", "pairs": [{"aspect": null, "opinion": "best"}]}
+{"id": 272, "text": "in grammercy / union square / east village this is my neighbors and my favorite spot .", "pairs": []}
+{"id": 273, "text": "the music is great , no night better or worse , the bar tenders are generous with the pouring , and the lighthearted atmosphere will lifts you spirits .", "pairs": [{"aspect": "bar tenders", "opinion": "generous"}, {"aspect": "music", "opinion": "great"}]}
+{"id": 274, "text": "oh , and the cheese fries are awesome !", "pairs": [{"aspect": "cheese fries", "opinion": "awesome"}]}
+{"id": 275, "text": "good food , great service , average prices ( for the strip )", "pairs": [{"aspect": "food", "opinion": "good"}, {"aspect": "food", "opinion": "great"}]}
+{"id": 276, "text": "when i walked in , i was taken aback by their incredible wood decor .", "pairs": [{"aspect": "wood decor", "opinion": "incredible"}]}
+{"id": 277, "text": "the music playing was very hip , 20 - 30 something pop music , but the subwoofer to the sound system was located under my seat , which became annoying midway through dinner .", "pairs": [{"aspect": "music", "opinion": "hip"}, {"aspect": "subwoofer", "opinion": "annoying"}]}
+{"id": 278, "text": "i got the shellfish and shrimp appetizer and it was alright .", "pairs": [{"aspect": "shellfish and shrimp appetizer", "opinion": "alright"}]}
+{"id": 279, "text": "it was n ' t the freshest seafood ever , but the taste and presentation was ok .", "pairs": [{"aspect": null, "opinion": "ok"}]}
+{"id": 280, "text": "i picked the asparagus , which turned out to be incredible and perfectly prepared .", "pairs": [{"aspect": "asparagus", "opinion": "incredible"}]}
+{"id": 281, "text": "the 9 oz steak came next and it tasted great , at least initially .", "pairs": [{"aspect": "9 oz steak", "opinion": "great"}]}
+{"id": 282, "text": "the steak was done to my exact liking ( medium rare ) and was nice and juicy .", "pairs": [{"aspect": "steak", "opinion": "juicy"}]}
+{"id": 283, "text": "it ? s served with either a peppercorn sauce or red wine reduction , though both were indistinguishable in taste .", "pairs": [{"aspect": null, "opinion": "indistinguishable"}]}
+{"id": 284, "text": "though , one thing i realized later on was that the restaurant either used msg or a meat tenderizer on the steak .", "pairs": [{"aspect": "steak", "opinion": null}]}
+{"id": 285, "text": "the desert was the perfect ending to an almost perfect dinner .", "pairs": [{"aspect": "desert", "opinion": "perfect"}]}
+{"id": 286, "text": "overall , i would go back and eat at the restaurant again .", "pairs": [{"aspect": "restaurant", "opinion": null}]}
+{"id": 287, "text": "but the servers were extremely attentive and very friendly .", "pairs": [{"aspect": "servers", "opinion": "attentive"}, {"aspect": "servers", "opinion": "friendly"}]}
+{"id": 288, "text": "good sake , good food – i honestly do n ' t know much about japanese food at all .", "pairs": [{"aspect": "food", "opinion": "good"}, {"aspect": "sake", "opinion": "good"}]}
+{"id": 289, "text": "server made several sake suggestions which were very good .", "pairs": [{"aspect": "sake suggestions", "opinion": "good"}]}
+{"id": 290, "text": "had many dishes but the best was the lobster 3 ways .", "pairs": [{"aspect": "lobster 3 ways", "opinion": "best"}]}
+{"id": 291, "text": "the waiter was a bit unfriendly and the feel of the restaurant was crowded .", "pairs": [{"aspect": "waiter", "opinion": "unfriendly"}]}
+{"id": 292, "text": "also , there was only one bathroom stall - probably need more for such big crowds .", "pairs": [{"aspect": "bathroom stall", "opinion": null}]}
+{"id": 293, "text": "most importantly , we were so excited about the food after seeing the very creative menu .", "pairs": [{"aspect": "food", "opinion": "excited"}, {"aspect": "menu", "opinion": "creative"}]}
+{"id": 294, "text": "at best , the food was good and definately overpriced .", "pairs": [{"aspect": "food", "opinion": "good"}, {"aspect": "food", "opinion": "overpriced"}]}
+{"id": 295, "text": "for the amount of food we got the prices should have been lower .", "pairs": [{"aspect": null, "opinion": null}, {"aspect": "food", "opinion": null}]}
+{"id": 296, "text": "my favortie pizza joint in seattle", "pairs": [{"aspect": "pizza joint", "opinion": "favortie"}]}
+{"id": 297, "text": "– this is my ` ` must bring out of town guests to ' ' restaurant and they always enjoy and rave about it .", "pairs": [{"aspect": null, "opinion": "enjoy"}]}
+{"id": 298, "text": "the pizza is delicious and the salads are fantastic .", "pairs": [{"aspect": "pizza", "opinion": "delicious"}, {"aspect": "salads", "opinion": "fantastic"}]}
+{"id": 299, "text": "i ' ve always found the wait staff and , if you sit at the bar , the cooks very friendly .", "pairs": [{"aspect": "cooks", "opinion": "friendly"}, {"aspect": "wait staff", "opinion": "friendly"}]}
+{"id": 300, "text": "i also really enjoy the simplicity of the decor and intimate feeling of a small restaurant .", "pairs": [{"aspect": "decor", "opinion": "enjoy"}]}
+{"id": 301, "text": "– my husband and i love eating at mioposto cafe .", "pairs": [{"aspect": "mioposto cafe", "opinion": "love"}]}
+{"id": 302, "text": "we ' re ca n ' t say enough about their delicious gourmet pizza ’ s !", "pairs": [{"aspect": "pizza ’ s", "opinion": "delicious"}]}
+{"id": 303, "text": "you won ’ t be disappointed by their menu .", "pairs": [{"aspect": "menu", "opinion": "disappointed"}]}
+{"id": 304, "text": "the pizza ' s are thin crust and the menu offers very creative combinations and toppings .", "pairs": [{"aspect": "menu", "opinion": "creative"}, {"aspect": "pizza ' s", "opinion": "thin crust"}]}
+{"id": 305, "text": "try the pizza ensalata !", "pairs": [{"aspect": "pizza ensalata", "opinion": "[OPI-NULL] try"}]}
+{"id": 306, "text": "the pizza ' s are not huge and the crust is thin … keep that in mind when you ’ re ordering .", "pairs": [{"aspect": "crust", "opinion": "not huge"}, {"aspect": "crust", "opinion": "thin"}, {"aspect": "pizza ' s", "opinion": "not huge"}]}
+{"id": 307, "text": "the food is sinful .", "pairs": [{"aspect": "food", "opinion": "sinful"}]}
+{"id": 308, "text": "the staff was really friendly .", "pairs": [{"aspect": "staff", "opinion": "friendly"}]}
+{"id": 309, "text": "the atmosphere was great .", "pairs": [{"aspect": "atmosphere", "opinion": "great"}]}
+{"id": 310, "text": "the specialty here is decadent pancakes , but i ' ve been back now four times , and i ' ve been wowed every time .", "pairs": [{"aspect": "pancakes", "opinion": "decadent"}, {"aspect": "pancakes", "opinion": "wowed"}]}
+{"id": 311, "text": "nothing on the menu is less than amazing .", "pairs": [{"aspect": "menu", "opinion": "amazing"}]}
+{"id": 312, "text": "good eats .", "pairs": [{"aspect": "eats", "opinion": "good"}]}
+{"id": 313, "text": "i have been to this place , folks and it is bad .", "pairs": [{"aspect": "place", "opinion": "bad"}]}
+{"id": 314, "text": "maybe it is good for that one night once in a blue moon when the chefs decide to use fish that ' s half - way decent .", "pairs": [{"aspect": "fish", "opinion": "decent"}]}
+{"id": 315, "text": "i have been here , spent tons of money on a chef special dinner and it was a major dissappointment .", "pairs": [{"aspect": "chef special dinner", "opinion": "dissappointment"}]}
+{"id": 316, "text": "– the atmosphere is great for any special occasion you might want to celebrate .", "pairs": [{"aspect": "atmosphere", "opinion": "great"}]}
+{"id": 317, "text": "the best dish are the honwy walnut prawns - just outstanding .", "pairs": [{"aspect": "honwy walnut prawns", "opinion": "best"}]}
+{"id": 318, "text": "fancy pieces of exotic fish on a $ 100 dollar plate and not one was eatable .", "pairs": []}
+{"id": 319, "text": "the service is really attentive and charming .", "pairs": [{"aspect": "service", "opinion": "attentive"}, {"aspect": "service", "opinion": "charming"}]}
+{"id": 320, "text": "the service was excellent , the coffee was good even by starbucks standards and the food was outstanding .", "pairs": [{"aspect": "food", "opinion": "outstanding"}, {"aspect": "service", "opinion": "excellent"}]}
+{"id": 321, "text": "– i recently had the pleasure of dining as this delightful restaurant on 2nd street and wow what a great evening we had .", "pairs": [{"aspect": "restaurant", "opinion": "delightful"}, {"aspect": "restaurant", "opinion": "great"}]}
+{"id": 322, "text": "the food is fantastic , authentic , delicious and very , very affordable .", "pairs": [{"aspect": "food", "opinion": "affordable"}, {"aspect": "food", "opinion": "authentic"}, {"aspect": "food", "opinion": "delicious"}, {"aspect": "food", "opinion": "fantastic"}]}
+{"id": 323, "text": "the decor was beautiful and unique .", "pairs": [{"aspect": "decor", "opinion": "beautiful"}, {"aspect": "decor", "opinion": "unique"}]}
+{"id": 324, "text": "there was a really nice vibe about the place . . . good music , atmosphere and happy looking people .", "pairs": [{"aspect": "vibe", "opinion": "nice"}]}
+{"id": 325, "text": "our server was very professional and friendly .", "pairs": [{"aspect": "server", "opinion": "friendly"}, {"aspect": "server", "opinion": "professional"}]}
+{"id": 326, "text": "to the owners of open sesame . . . bravo . . . i ca n ' t wait to come back to dine at your restaurant !", "pairs": [{"aspect": "open sesame", "opinion": null}]}
+{"id": 327, "text": "it ' s a tiny place so if you get there before 8pm on a weekend ( thurs ? sun ) you will find it easier to get a table or a seat at the sushi bar .", "pairs": [{"aspect": "place", "opinion": "tiny"}]}
+{"id": 328, "text": "everything , and i mean everything on the menu is delectable .", "pairs": [{"aspect": "menu", "opinion": "delectable"}]}
+{"id": 329, "text": "the waiters are very experienced and helpful with pairing your drink choice to your food tastes or vice versa .", "pairs": [{"aspect": "waiters", "opinion": "experienced"}, {"aspect": "waiters", "opinion": "helpful"}]}
+{"id": 330, "text": "the sushi is as fresh as it comes ? you ' d think ocean was in their backyard , no joke !", "pairs": [{"aspect": "sushi", "opinion": "fresh"}]}
+{"id": 331, "text": "if you ' re interested in good tasting ( without the fish taste or smell ) , large portions and creative sushi dishes this is your place . . .", "pairs": [{"aspect": "sushi dishes", "opinion": "creative"}]}
+{"id": 332, "text": "big thick pepperoni", "pairs": [{"aspect": "pepperoni", "opinion": "thick"}]}
+{"id": 333, "text": "– the pepperoni ' s cut real thick - - yum .", "pairs": [{"aspect": "pepperoni ' s cut", "opinion": "thick"}, {"aspect": "pepperoni ' s cut", "opinion": "yum"}]}
+{"id": 334, "text": "the pizza itself is not exactly the best i ' ve had ever , but still pretty good .", "pairs": [{"aspect": "pizza", "opinion": "good"}, {"aspect": "pizza", "opinion": "not exactly the best"}]}
+{"id": 335, "text": "food was good and appetizing .", "pairs": [{"aspect": "food", "opinion": "appetizing"}, {"aspect": "food", "opinion": "good"}]}
+{"id": 336, "text": "portions was just enough for me , but may not be for a big eater .", "pairs": []}
+{"id": 337, "text": "fair menu selection .", "pairs": [{"aspect": "menu selection", "opinion": "fair"}]}
+{"id": 338, "text": "the appetizer was interesting , but the creme brulee was very savory and delicious .", "pairs": [{"aspect": "appetizer", "opinion": "interesting"}, {"aspect": "creme brulee", "opinion": "delicious"}, {"aspect": "creme brulee", "opinion": "savory"}]}
+{"id": 339, "text": "indoor ambience was modern .", "pairs": [{"aspect": "indoor ambience", "opinion": "modern"}]}
+{"id": 340, "text": "if it ' s nice outside , request for a table in the balcony .", "pairs": [{"aspect": "balcony", "opinion": null}, {"aspect": "balcony", "opinion": "nice"}]}
+{"id": 341, "text": "it ' s a great place to people watch .", "pairs": [{"aspect": "place", "opinion": "great"}]}
+{"id": 342, "text": "late night dinning with exeptional food .", "pairs": [{"aspect": "food", "opinion": "exeptional"}]}
+{"id": 343, "text": "we were seated right away , the table was private and nice .", "pairs": [{"aspect": "table", "opinion": "nice"}, {"aspect": "table", "opinion": "private"}]}
+{"id": 344, "text": "the service was exceptional - sometime there was a feeling that we were served by the army of friendly waiters .", "pairs": [{"aspect": "service", "opinion": "exceptional"}, {"aspect": "waiters", "opinion": "friendly"}]}
+{"id": 345, "text": "the food was very good , filet mignon was probably the best i ' ve ever try .", "pairs": [{"aspect": "filet mignon", "opinion": "best"}, {"aspect": "food", "opinion": "good"}]}
+{"id": 346, "text": "the portions are big though , so do not order too much .", "pairs": [{"aspect": "portions", "opinion": "big"}]}
+{"id": 347, "text": "groovy music made the dinner casual .", "pairs": [{"aspect": "music", "opinion": "casual"}, {"aspect": "music", "opinion": "groovy"}]}
+{"id": 348, "text": "i have a but here - there was a bathroom attendant in the restroom which was odd .", "pairs": [{"aspect": "bathroom attendant", "opinion": "odd"}]}
+{"id": 349, "text": "the bathroom itself is very small with two toilets and only one sink , the girl was staying totally on the way hanging out paper towels from the dispenser .", "pairs": [{"aspect": "bathroom", "opinion": "small"}]}
+{"id": 350, "text": "– mercedes restaurant is so tasty , the service is undeniably awesome !", "pairs": [{"aspect": "mercedes restaurant", "opinion": "tasty"}, {"aspect": "service", "opinion": "awesome"}, {"aspect": "service", "opinion": "tasty"}]}
+{"id": 351, "text": "the catering is out of this world , and raouls chicken vegetable soup rocks my world ! ! !", "pairs": [{"aspect": "catering", "opinion": "out of this world"}, {"aspect": "raouls chicken vegetable soup", "opinion": "rocks"}]}
+{"id": 352, "text": "drinks are suberb , and i feel like i am in a third world country when i walk in the door .", "pairs": [{"aspect": "drinks", "opinion": "suberb"}]}
+{"id": 353, "text": "the presentation of snooze is excellent and it is one of those places that you feel more sophisticated just for being there ; but peel back the layers and you have an overpriced ihop with a high brow menu .", "pairs": []}
+{"id": 354, "text": "to start off , approximately 8 - 10 oz of orange juice will cost you $ 3 .", "pairs": [{"aspect": "orange juice", "opinion": null}]}
+{"id": 355, "text": "they serve it in a tall , skinny hour - glass shaped glass to disguise the fact that you a getting a small juice at the price of a half gallon in a supermarket .", "pairs": []}
+{"id": 356, "text": "i should have just asked for the check when i saw that ; but their menu was so unique that i continued .", "pairs": [{"aspect": "menu", "opinion": "unique"}]}
+{"id": 357, "text": "the pancakes were certainly inventive but $ 8 . 50 for 3 - 6 ' ' pancakes ( one of them was more like 5 ' ' ) in the pancake flight ( sample of 3 different pancakes ) is well over - priced .", "pairs": [{"aspect": "pancakes", "opinion": "inventive"}]}
+{"id": 358, "text": "the pancakes should be larger ( at least 8 ' ' ) to justify the expense even with the unique offerings .", "pairs": [{"aspect": "pancakes", "opinion": null}, {"aspect": "pancakes", "opinion": "unique"}]}
+{"id": 359, "text": "on my meal i had to send back my eggs for a simple request of breaking the yokes before cooking , and would have had to send them back again if i had n ' t rejected the meal all together .", "pairs": [{"aspect": null, "opinion": null}, {"aspect": "meal", "opinion": null}]}
+{"id": 360, "text": "i rejected it because in the process of attempting to fix the eggs they broke something else in the dish and i was too frustrated to continue .", "pairs": [{"aspect": null, "opinion": "frustrated"}]}
+{"id": 361, "text": "in the end our check came to $ 27 for 4 small pancakes , a breakfast burrito , an orange juice and an iced tea ( i had water ) .", "pairs": [{"aspect": null, "opinion": null}]}
+{"id": 362, "text": "much more than just a great view !", "pairs": [{"aspect": null, "opinion": "great"}, {"aspect": "view", "opinion": "great"}]}
+{"id": 363, "text": "– i am exceedingly pleased to report that my dinner at ray ' s boathouse last friday completely exceeded my expectations .", "pairs": [{"aspect": "dinner at ray ' s boathouse", "opinion": "exceeded"}]}
+{"id": 364, "text": "ray ' s is something of a seattle institution , but given its gorgeous sound views , i had suspected that the accolades were more due to the scenery than to the food and service .", "pairs": [{"aspect": "ray ' s", "opinion": "gorgeous"}, {"aspect": "ray ' s", "opinion": "institution"}]}
+{"id": 365, "text": "imagine my happy surprise upon finding that the views are only the third - best thing about ray ' s !", "pairs": [{"aspect": "views", "opinion": "best"}]}
+{"id": 366, "text": "to start things off , our lovely server brooke was quickly on hand to take my drink order .", "pairs": [{"aspect": "server brooke", "opinion": "lovely"}]}
+{"id": 367, "text": "my party of two was feeling particularly ambitious , and we splurged on the shilshole sampler . . . a beautiful assortment of enormous white gulf prawns , smoked albacore tuna , ray ' s fantastic manila clams seasoned with dill , scallops in a tasty soy dressing , and a tiny pile of dungeness crab atop a sublime butter sauce .", "pairs": []}
+{"id": 368, "text": "for my entr & eacute ; e , i completely enjoyed the seared alaskan sea scallops complemented by chard , artichoke hearts , fennel , and pecorino toscano .", "pairs": [{"aspect": "seared alaskan sea scallops", "opinion": "enjoyed"}]}
+{"id": 369, "text": "the scallops are apparently cooked in a black olive butter which really makes them unique ( not to mention tasty ) .", "pairs": [{"aspect": "scallops", "opinion": "unique"}]}
+{"id": 370, "text": "my friend enjoyed the grilled alaskan king salmon with delectable creamed washington russet potatoes and crisp green beans .", "pairs": [{"aspect": "grilled alaskan king salmon", "opinion": "enjoyed"}]}
+{"id": 371, "text": "i had a taste of all three items on her plate , and they were superb .", "pairs": [{"aspect": null, "opinion": "superb"}]}
+{"id": 372, "text": "our server continued to be attentive throughout the night , but i did remain puzzled by one issue : who thinks that ray ' s is an appropriate place to take young children for dinner ?", "pairs": [{"aspect": "server", "opinion": "attentive"}]}
+{"id": 373, "text": "while i could have done without the youth who shared the evening with us , our wonderful server and food made the experience a very positive one .", "pairs": [{"aspect": "food", "opinion": "positive"}, {"aspect": "food", "opinion": "wonderful"}, {"aspect": "server", "opinion": "wonderful"}]}
+{"id": 374, "text": "oh yeah . . . the view was good , too .", "pairs": [{"aspect": "view", "opinion": "good"}]}
+{"id": 375, "text": "yum !", "pairs": [{"aspect": null, "opinion": "yum"}]}
+{"id": 376, "text": "do n ' t leave the restaurant without it .", "pairs": [{"aspect": null, "opinion": null}]}
+{"id": 377, "text": "no comparison", "pairs": []}
+{"id": 378, "text": "– i ca n ' t say enough about this place .", "pairs": [{"aspect": "place", "opinion": null}]}
+{"id": 379, "text": "snotty attitude", "pairs": [{"aspect": null, "opinion": "snotty"}]}
+{"id": 380, "text": "– we were treated very rudely here one time for breakfast .", "pairs": [{"aspect": null, "opinion": "rudely"}]}
+{"id": 381, "text": "we never had to wait more than 5 minutes .", "pairs": [{"aspect": null, "opinion": null}]}
+{"id": 382, "text": "they are not greasy or anything .", "pairs": [{"aspect": null, "opinion": "not greasy"}]}
+{"id": 383, "text": "overrated", "pairs": [{"aspect": null, "opinion": "overrated"}]}
+{"id": 384, "text": "– i was highly disappointed in the food at pagoda .", "pairs": [{"aspect": "food", "opinion": "disappointed"}]}
+{"id": 385, "text": "i will not go back .", "pairs": [{"aspect": null, "opinion": null}]}
+{"id": 386, "text": "i will never return again .", "pairs": [{"aspect": null, "opinion": null}]}
+{"id": 387, "text": "it was absolutely amazing .", "pairs": [{"aspect": null, "opinion": "amazing"}]}
+{"id": 388, "text": "amazing .", "pairs": [{"aspect": null, "opinion": "amazing"}]}
+{"id": 389, "text": "i can not wait to go back again this coming weekend !", "pairs": [{"aspect": null, "opinion": null}]}
+{"id": 390, "text": "mmm . . . good !", "pairs": [{"aspect": null, "opinion": "good"}]}
+{"id": 391, "text": "we ' re going back . : d", "pairs": [{"aspect": null, "opinion": null}]}
+{"id": 392, "text": "finally a meal that you will remember for a long time !", "pairs": [{"aspect": "meal", "opinion": "remember"}]}
+{"id": 393, "text": "very disappointing", "pairs": [{"aspect": null, "opinion": "disappointing"}]}
+{"id": 394, "text": "– i took my parents here for their anniversary - very very disappointed ! ! !", "pairs": [{"aspect": null, "opinion": "disappointed"}]}
+{"id": 395, "text": "nothing really came across as outstanding .", "pairs": [{"aspect": null, "opinion": "outstanding"}]}
+{"id": 396, "text": "very disappointed .", "pairs": [{"aspect": null, "opinion": "disappointed"}]}
+{"id": 397, "text": "we were then charged for their most expensive sake ( $ 20 + per serving ) when we in fact drank a sake of less than half that price .", "pairs": [{"aspect": "sake", "opinion": null}, {"aspect": "sake", "opinion": "expensive"}]}
+{"id": 398, "text": "you are bound to have a very charming time .", "pairs": [{"aspect": null, "opinion": "charming"}]}
+{"id": 399, "text": "not recommanded ! ! !", "pairs": [{"aspect": null, "opinion": "not recommanded"}]}
+{"id": 400, "text": "it is not worth going at all and spend your money there ! ! !", "pairs": [{"aspect": null, "opinion": "not worth"}]}
+{"id": 401, "text": "– pretty cheap for sit down mexican and downtown .", "pairs": [{"aspect": null, "opinion": "cheap"}]}
+{"id": 402, "text": "if you ' re in the area you should n ' t be disappointed .", "pairs": [{"aspect": "area", "opinion": null}, {"aspect": "area", "opinion": "disappointed"}]}
+{"id": 403, "text": "ok . . . . – maybe i went in on someone ' s bad day . . . .", "pairs": [{"aspect": null, "opinion": null}, {"aspect": null, "opinion": "bad"}]}
+{"id": 404, "text": "took forever to get our order taken , water refills were too much to ask for and the only time she was fast was when we asked for our bill when we could get her attention .", "pairs": [{"aspect": null, "opinion": null}]}
+{"id": 405, "text": "i do n ' t know if i ' ll be back . . . .", "pairs": [{"aspect": null, "opinion": null}]}
+{"id": 406, "text": "everything you want and more , very fresh .", "pairs": [{"aspect": null, "opinion": "fresh"}]}
+{"id": 407, "text": "its worth the wait , especially since they ' ll give you a call when the table is ready .", "pairs": [{"aspect": null, "opinion": "worth"}]}
+{"id": 408, "text": "i went there with some friends one night to play bingo and watch the sox game and it was a blast !", "pairs": [{"aspect": "sox game", "opinion": "blast"}]}
+{"id": 409, "text": "every time ` ` 0 - sixtynine ' ' is called the bartender buys everyone drinks !", "pairs": [{"aspect": "bartender", "opinion": null}]}
+{"id": 410, "text": "been there lots since and its always a good time .", "pairs": [{"aspect": null, "opinion": "good"}]}
+{"id": 411, "text": "i found a new home on second avenue ! ! ! ! ! ! ! ! ! ! ! !", "pairs": [{"aspect": "home", "opinion": null}]}
+{"id": 412, "text": "just go there and see for yourself .", "pairs": [{"aspect": null, "opinion": null}]}
+{"id": 413, "text": "you need to watch your game , they will have it on for you .", "pairs": [{"aspect": null, "opinion": null}, {"aspect": "game", "opinion": null}]}
+{"id": 414, "text": "kudos to these guys .", "pairs": [{"aspect": null, "opinion": "kudos"}]}
+{"id": 415, "text": "i found a new home and just moved with a long lease .", "pairs": [{"aspect": null, "opinion": null}]}
+{"id": 416, "text": "unless you are just stopping in for a few drinks i would n ' t recommend going here .", "pairs": [{"aspect": null, "opinion": null}]}
+{"id": 417, "text": "you are likely to be disappointed .", "pairs": [{"aspect": null, "opinion": "disappointed"}]}
+{"id": 418, "text": "it was romantic - and even nice even with my sister , reminded me of italy , and had artwork and music that kept up the feeling of being in a mediterrean villa .", "pairs": [{"aspect": null, "opinion": "nice"}, {"aspect": null, "opinion": "romantic"}]}
+{"id": 419, "text": "i recommend it for a night when you want to splurge ! ( it was a bit expensive )", "pairs": [{"aspect": null, "opinion": "recommend"}]}
+{"id": 420, "text": "the best thing is , the prices are also quite reasonable .", "pairs": [{"aspect": null, "opinion": "reasonable"}]}
+{"id": 421, "text": "hidden little jem", "pairs": [{"aspect": null, "opinion": "hidden"}]}
+{"id": 422, "text": "– tucked away over by the beverly center .", "pairs": [{"aspect": null, "opinion": null}]}
+{"id": 423, "text": "you routinely see indian families and friends dining there , which is always a good sign .", "pairs": [{"aspect": null, "opinion": "good"}]}
+{"id": 424, "text": "normally , places ask how hot you want it , but they did n ' t .", "pairs": [{"aspect": null, "opinion": null}]}
+{"id": 425, "text": "i should have thought to bring it up but never expected the food to be that mild .", "pairs": [{"aspect": "food", "opinion": "mild"}]}
+{"id": 426, "text": "and they packaged everything nicely so it did n ' t spill .", "pairs": [{"aspect": null, "opinion": "nicely"}]}
+{"id": 427, "text": "awesome find", "pairs": [{"aspect": null, "opinion": "awesome"}]}
+{"id": 428, "text": "you can order to go if you have to get back to the office too !", "pairs": [{"aspect": null, "opinion": null}]}
+{"id": 429, "text": "lebanese food ! yum !", "pairs": [{"aspect": "lebanese food", "opinion": "yum"}]}
+{"id": 430, "text": "– i ' ve been to open sesame only once , but i ' m still reeling from the experience ! !", "pairs": [{"aspect": "sesame", "opinion": "reeling"}]}
+{"id": 431, "text": "what a tastly , flaky treat !", "pairs": []}
+{"id": 432, "text": "there have been several occasions when we ' ve just not gotten some side dishes we ' ve ordered .", "pairs": [{"aspect": "side dishes", "opinion": null}]}
+{"id": 433, "text": "we waited over 30 minutes for our drinks and over 1 1 / 2 hours for our food .", "pairs": [{"aspect": null, "opinion": null}, {"aspect": "food", "opinion": null}]}
+{"id": 434, "text": "however , one sunday afternoon my husband and i did go ( although with my loud protests ) and were pleasantly surprised .", "pairs": [{"aspect": null, "opinion": "pleasantly surprised"}]}
+{"id": 435, "text": "it was like dining at a completely different restaurant .", "pairs": [{"aspect": null, "opinion": null}]}
+{"id": 436, "text": "we have since returned and also had a great experience , sampling more small plates and a variety of the beer ( cold and good ) .", "pairs": [{"aspect": "beer", "opinion": "cold"}, {"aspect": "beer", "opinion": "good"}]}
+{"id": 437, "text": "we did have the same waiter the second time , so maybe the service is spotty and our luck is good .", "pairs": [{"aspect": "service", "opinion": "spotty"}, {"aspect": "waiter", "opinion": "spotty"}]}
+{"id": 438, "text": "sunday afternoons there is a band playing and it is lots of fun .", "pairs": [{"aspect": "band", "opinion": "fun"}]}
+{"id": 439, "text": "nice job !", "pairs": [{"aspect": null, "opinion": "nice"}]}
+{"id": 440, "text": "this is sad for what once was one of the best places you could ever eat .", "pairs": []}
+{"id": 441, "text": "i hope one day scooner or later returns to what it once was .", "pairs": [{"aspect": null, "opinion": null}]}
+{"id": 442, "text": "untill this happens , my advice is to stay away .", "pairs": [{"aspect": null, "opinion": null}]}
+{"id": 443, "text": "old reliable", "pairs": [{"aspect": null, "opinion": "old reliable"}]}
+{"id": 444, "text": "– after 12 years in seattle ray ' s rates as the place we always go back to .", "pairs": []}
+{"id": 445, "text": "i liked it .", "pairs": [{"aspect": null, "opinion": "liked"}]}
+{"id": 446, "text": "it was so much though that i could barely finish but i did , since it was delicious .", "pairs": [{"aspect": null, "opinion": "delicious"}]}
+{"id": 447, "text": "wow ! ! ! ! ! ! ! !", "pairs": [{"aspect": null, "opinion": null}]}
+{"id": 448, "text": "– it cant get any better ! ! ! ! !", "pairs": [{"aspect": null, "opinion": null}]}
+{"id": 449, "text": "absolutely fabulous ! ! !", "pairs": [{"aspect": null, "opinion": "fabulous"}]}
+{"id": 450, "text": "two thumbs up !", "pairs": [{"aspect": null, "opinion": "up"}]}
+{"id": 451, "text": "this is right up there with places in tokyo as far as the freshness is concerned .", "pairs": [{"aspect": null, "opinion": "freshness"}]}
+{"id": 452, "text": "splendid", "pairs": [{"aspect": null, "opinion": "splendid"}]}
+{"id": 453, "text": "perfect on a cold day .", "pairs": [{"aspect": null, "opinion": "perfect"}]}
+{"id": 454, "text": "$ 6 with tip .", "pairs": [{"aspect": null, "opinion": null}]}
+{"id": 455, "text": "perfection .", "pairs": [{"aspect": null, "opinion": "perfection"}]}
+{"id": 456, "text": "on weekends , you might have to wait for couple hours .", "pairs": [{"aspect": null, "opinion": null}]}
+{"id": 457, "text": "however , they do take your cellphone numbers so that you can go hang out somewhere else till they call you up on your cellphone .", "pairs": [{"aspect": null, "opinion": null}]}
+{"id": 458, "text": "that ' s a huge compliment , especially in the fickled restaurant business , . . . enough already !", "pairs": [{"aspect": null, "opinion": "compliment"}]}
+{"id": 459, "text": "i guarantee you wo n ' t be disappointed , there ' s also valet parking .", "pairs": [{"aspect": "valet parking", "opinion": null}, {"aspect": "valet parking", "opinion": "disappointed"}]}
+{"id": 460, "text": "a cozy spot for 2", "pairs": [{"aspect": "spot", "opinion": "cozy"}]}
+{"id": 461, "text": "– i ca n ' t believe murphy ' s has been around for over 25 years , amazing .", "pairs": [{"aspect": "murphy ' s", "opinion": "amazing"}]}
+{"id": 462, "text": "addicting !", "pairs": [{"aspect": null, "opinion": "addicting"}]}
+{"id": 463, "text": "i went there with a friend from out of town . . . and we were both very impressed !", "pairs": [{"aspect": null, "opinion": "impressed"}]}
+{"id": 464, "text": "the price was right too .", "pairs": [{"aspect": null, "opinion": "right"}]}
+{"id": 465, "text": "i ' d go back there in a heartbeat .", "pairs": [{"aspect": null, "opinion": null}]}
+{"id": 466, "text": "well i guess it ' s hard to be seated when one is invisible to the staff .", "pairs": [{"aspect": "staff", "opinion": "hard"}]}
+{"id": 467, "text": "once seated it took about 30 minutes to finally get the meal .", "pairs": [{"aspect": null, "opinion": null}]}
+{"id": 468, "text": "the prior reviews said kid friendly . . . give me a break with two young children that is light years .", "pairs": [{"aspect": null, "opinion": null}, {"aspect": null, "opinion": "kid friendly"}]}
+{"id": 469, "text": "it was decent but nothing exceptional .", "pairs": [{"aspect": null, "opinion": "decent"}, {"aspect": null, "opinion": "nothing exceptional"}]}
+{"id": 470, "text": "the place is the next best thing to my moms cooking .", "pairs": [{"aspect": "place", "opinion": "best"}]}
+{"id": 471, "text": "way over - rated ! ! ! !", "pairs": [{"aspect": null, "opinion": "over - rated"}]}
+{"id": 472, "text": "10 !", "pairs": [{"aspect": null, "opinion": null}]}
+{"id": 473, "text": "cut to the chase - this is amazing !", "pairs": [{"aspect": null, "opinion": "amazing"}]}
+{"id": 474, "text": "it ' s unpretentious and underground .", "pairs": [{"aspect": null, "opinion": "underground"}, {"aspect": null, "opinion": "unpretentious"}]}
+{"id": 475, "text": "it ' s fresh , welcoming , delicious , and relaxing .", "pairs": [{"aspect": null, "opinion": "delicious"}, {"aspect": null, "opinion": "fresh"}, {"aspect": null, "opinion": "relaxing"}, {"aspect": null, "opinion": "welcoming"}]}
+{"id": 476, "text": "i went here on a recommendation and will surely return time and time again .", "pairs": [{"aspect": null, "opinion": null}]}
+{"id": 477, "text": "what a find !", "pairs": [{"aspect": null, "opinion": null}]}
+{"id": 478, "text": "well worth it", "pairs": [{"aspect": null, "opinion": "worth"}]}
+{"id": 479, "text": "good for late night dining ( last minute planning ) without reservations .", "pairs": [{"aspect": null, "opinion": "good"}]}
+{"id": 480, "text": "love it every time", "pairs": [{"aspect": null, "opinion": "love"}]}
+{"id": 481, "text": "never had one single problem there .", "pairs": [{"aspect": null, "opinion": null}]}
+{"id": 482, "text": "seafood plus", "pairs": [{"aspect": "seafood plus", "opinion": null}]}
+{"id": 483, "text": "– this was great dining experience .", "pairs": [{"aspect": null, "opinion": "great"}]}
+{"id": 484, "text": "if you ' re going to see danny gans or just staying at the mirage , do n ' t miss this one .", "pairs": [{"aspect": "danny gans", "opinion": null}]}
+{"id": 485, "text": "completely over rated !", "pairs": [{"aspect": null, "opinion": "over rated"}]}
+{"id": 486, "text": "even then , the order was not correct and we were still waiting for a couple items .", "pairs": [{"aspect": null, "opinion": null}]}
+{"id": 487, "text": "we had a very hard time getting the waitress ' attention and finally had to get up and go inside to speak to a manager .", "pairs": [{"aspect": "waitress", "opinion": null}]}
+{"id": 488, "text": "as it turns out the owner was seated right next to us and when he came over to check on our problems was very dismissive and offered a token 20 % discount on our bill .", "pairs": [{"aspect": "owner", "opinion": "dismissive"}]}
+{"id": 489, "text": "when the bill came , he only took the discount off the food and not the drinks .", "pairs": [{"aspect": null, "opinion": null}, {"aspect": "food", "opinion": null}]}
+{"id": 490, "text": "it was clear he didn ’ t really care .", "pairs": [{"aspect": null, "opinion": null}]}
+{"id": 491, "text": "– save yourself the waste of time & do not visit .", "pairs": [{"aspect": null, "opinion": null}]}
+{"id": 492, "text": "after sitting there with my empty glass for over 20 minutes i left .", "pairs": [{"aspect": null, "opinion": null}]}
+{"id": 493, "text": "i went home & looked them up online again where i discovered there is a link for a give away that does n ' t work so emailed the restaurant about the non existent service & deceptive link .", "pairs": []}
+{"id": 494, "text": "i never heard back from anyone more than a month ago .", "pairs": [{"aspect": null, "opinion": null}]}
+{"id": 495, "text": "after sitting at the bar for over 20 minutes the bar keep had made only 2 drinks & kept telling us she ' d be right with us .", "pairs": [{"aspect": "bar keep", "opinion": null}]}
+{"id": 496, "text": "as of writing this i just tried their give away a link again & it still does n ' t work .", "pairs": [{"aspect": null, "opinion": null}]}
+{"id": 497, "text": "always a winner .", "pairs": [{"aspect": null, "opinion": "winner"}]}
+{"id": 498, "text": "she does n ' t make you feel welcome and treats you like an annoyance .", "pairs": [{"aspect": null, "opinion": "annoyance"}]}
+{"id": 499, "text": "but she is very friendly with certain people , making it even more annoying .", "pairs": [{"aspect": null, "opinion": "annoying"}, {"aspect": null, "opinion": "friendly"}]}
+{"id": 500, "text": "management should really take notice and train their waitstaff and teach them some proper manners .", "pairs": [{"aspect": "waitstaff", "opinion": "[OPI-NULL] management"}]}
+{"id": 501, "text": "they have been featured on the food network and they deserve it .", "pairs": [{"aspect": null, "opinion": null}]}
+{"id": 502, "text": "does n ' t get any better than that .", "pairs": [{"aspect": null, "opinion": null}]}
+{"id": 503, "text": "you can easily hear him though so it was a pleasant sound and not overbearing .", "pairs": [{"aspect": null, "opinion": "pleasant"}]}
+{"id": 504, "text": "not too fine thought that you feel uncomfortable and have to dress up .", "pairs": [{"aspect": null, "opinion": "not too fine"}, {"aspect": null, "opinion": "uncomfortable"}]}
+{"id": 505, "text": "first off , the food came fast and all together : ) i like that . . . i hate the pretentiousness of things coming in one after the other .", "pairs": [{"aspect": "food", "opinion": "fast"}, {"aspect": "food", "opinion": "like"}]}
+{"id": 506, "text": "yummy .", "pairs": [{"aspect": null, "opinion": "yummy"}]}
+{"id": 507, "text": "not chewy at all .", "pairs": [{"aspect": null, "opinion": "not chewy"}]}
+{"id": 508, "text": "for desert we had the mango ginger creme brulee . . . oh la la yummy ! ! !", "pairs": [{"aspect": "mango ginger creme brulee", "opinion": "yummy"}]}
+{"id": 509, "text": "melt in your mouth .", "pairs": [{"aspect": null, "opinion": "melt"}]}
+{"id": 510, "text": "we are for sure coming back to this restaurant .", "pairs": [{"aspect": "restaurant", "opinion": null}]}
+{"id": 511, "text": "it is sad there is not many people who frequent eating at places like these that look pricey because they are at the hotel . . . but they are definitely one you dont want to miss , esp if your in downtown san jose .", "pairs": []}
+{"id": 512, "text": "we easily spent more than $ 40 per person ( not including alcohol ) and were still hungry .", "pairs": [{"aspect": null, "opinion": null}]}
+{"id": 513, "text": "i ' m astonished that this restaurant is categorized as $ $ $ rather than $ $ $ $ .", "pairs": [{"aspect": "restaurant", "opinion": "astonished"}]}
+{"id": 514, "text": "we put out name down and although there were open tables we were told that it ' d be a 30 minute wait .", "pairs": [{"aspect": null, "opinion": null}]}
+{"id": 515, "text": "we went back to the restaurant and low and behold , we were seated at one of the tables that was available 30 minutes ago ! !", "pairs": [{"aspect": null, "opinion": null}, {"aspect": "tables", "opinion": null}]}
+{"id": 516, "text": "none that i can think of .", "pairs": [{"aspect": null, "opinion": null}]}
+{"id": 517, "text": "we put in our order and although we ordered 4 appetizers , the food did n ' t arrive until 45 minutes later . . . with our main course .", "pairs": [{"aspect": null, "opinion": null}]}
+{"id": 518, "text": "um so now what are appetizers for ? ? ?", "pairs": [{"aspect": "appetizers", "opinion": null}]}
+{"id": 519, "text": "oh i forgot to mention that they do n ' t have bread service .", "pairs": [{"aspect": "bread service", "opinion": null}]}
+{"id": 520, "text": "my wife also ordered a teapot of hot water ( she had a sore throat ) and i guess that since it was only water , it was n ' t a priority for them to actually bring it .", "pairs": [{"aspect": null, "opinion": null}]}
+{"id": 521, "text": "in other words , if they are n ' t making $ $ off of you then you do n ' t rate high on their ' service scale ' .", "pairs": [{"aspect": null, "opinion": null}]}
+{"id": 522, "text": "its great if you spent the day there and did n ' t want to drive to eat .", "pairs": [{"aspect": null, "opinion": "great"}]}
+{"id": 523, "text": "parking is reasonably good , they have their own lot and you can park in the park nearby .", "pairs": [{"aspect": "parking", "opinion": "good"}]}
+{"id": 524, "text": "always good .", "pairs": [{"aspect": null, "opinion": "good"}]}
+{"id": 525, "text": "6pm on a sat before a broadway play and we were quickly seated and served .", "pairs": [{"aspect": null, "opinion": null}]}
+{"id": 526, "text": "as part of a small party of four , our food was dropped off without comment ;", "pairs": [{"aspect": null, "opinion": null}]}
+{"id": 527, "text": "any further needs we may have had could not have been met since no one stopped by the table .", "pairs": [{"aspect": null, "opinion": null}]}
+{"id": 528, "text": "when we finally were able to flag someone down , it was someone entirely different from the person who had dropped off the food , who was also not the same person who had taken our order .", "pairs": [{"aspect": null, "opinion": null}]}
+{"id": 529, "text": "a brief conversation with the manager at the end of the meal was the greatest disappointment - - to say we had been ` ` blown off ' ' would be an understatement .", "pairs": [{"aspect": "manager", "opinion": "disappointment"}]}
+{"id": 530, "text": "the manager continually interrupted with ` ` is there anything else i can do for you ? ` ` , a strange comment because she had hardly listened , let alone responded to our expression of disappointment at our experience .", "pairs": [{"aspect": "manager", "opinion": null}, {"aspect": "manager", "opinion": "disappointment"}]}
+{"id": 531, "text": "she promised to speak to the waitress who had flown off in a rage , but we could hardly take her promise seriously , seeing as she had n ' t bothered to get the waitresses name .", "pairs": [{"aspect": "waitress", "opinion": null}]}
+{"id": 532, "text": "in short , schooner or later could n ' t have cared less about our being at their establishment .", "pairs": [{"aspect": "schooner", "opinion": null}]}
+{"id": 533, "text": "you are with a hot date and he / she has an urge for sushi . . . then this might be the place .", "pairs": []}
+{"id": 534, "text": "and they give good quantity for the price .", "pairs": [{"aspect": null, "opinion": "good"}]}
+{"id": 535, "text": "we were only in seattle for one night and i ' m so glad we picked rays for dinner !", "pairs": [{"aspect": "rays", "opinion": "glad"}]}
+{"id": 536, "text": "this is the case at this gem .", "pairs": []}
+{"id": 537, "text": "you ca n ' t go wrong here .", "pairs": [{"aspect": null, "opinion": null}]}
+{"id": 538, "text": "seriously , you ca n ' t go wrong , if it is unpretentious local fun you seek .", "pairs": [{"aspect": null, "opinion": "unpretentious"}]}
+{"id": 539, "text": "my mouth felt very dry afterwards and i had that signature ? msg ? taste lingering in my throat after i left the restaurant .", "pairs": [{"aspect": null, "opinion": "dry"}]}
+{"id": 540, "text": "they came in their own nifty take out box and with some homemade frosting ; very light and not - too - sweet .", "pairs": [{"aspect": "take out box", "opinion": "light"}, {"aspect": "take out box", "opinion": "nifty"}]}
+{"id": 541, "text": "the dinner only took us about an hour and the prices were alright for the strip , almost $ 50 / pp after tax and tip ( about average ) .", "pairs": [{"aspect": "dinner", "opinion": "alright"}]}
+{"id": 542, "text": "just remember to dress a little urban - chic so you don ? t look too far out of place .", "pairs": [{"aspect": null, "opinion": null}, {"aspect": null, "opinion": "urban - chic"}]}
+{"id": 543, "text": "very good !", "pairs": [{"aspect": null, "opinion": "good"}]}
+{"id": 544, "text": "overpriced", "pairs": [{"aspect": null, "opinion": "overpriced"}]}
+{"id": 545, "text": "waited 35 minutes for a table for 8 which was ok for such a big crowd .", "pairs": [{"aspect": null, "opinion": "ok"}]}
+{"id": 546, "text": "not sure if i would go back .", "pairs": [{"aspect": null, "opinion": null}]}
+{"id": 547, "text": "in fact , many want to return a second time during their visit .", "pairs": []}
+{"id": 548, "text": "they are n ' t the most talkative , but everytime i ' ve been there they have been very busy , which probably accounts for the lack of conversation .", "pairs": [{"aspect": null, "opinion": null}]}
+{"id": 549, "text": "it ' s just the right size for the menu .", "pairs": [{"aspect": "menu", "opinion": "right size"}]}
+{"id": 550, "text": "excellent", "pairs": [{"aspect": null, "opinion": "excellent"}]}
+{"id": 551, "text": "you never feel icky and stuffed after you eat there .", "pairs": [{"aspect": null, "opinion": "stuffed"}]}
+{"id": 552, "text": "the pizza ' s are light and scrumptious .", "pairs": [{"aspect": "pizza ' s", "opinion": "light"}, {"aspect": "pizza ' s", "opinion": "scrumptious"}]}
+{"id": 553, "text": "worth the wait", "pairs": [{"aspect": null, "opinion": "worth"}]}
+{"id": 554, "text": "– had to wait thirty minutes to get in the door on a tuesday morning , but it was so worth it .", "pairs": [{"aspect": null, "opinion": "worth"}]}
+{"id": 555, "text": "go with some friends , wait the half hour or so with a cup of joe , and enjoy more than your average breakfast .", "pairs": [{"aspect": null, "opinion": "enjoy"}]}
+{"id": 556, "text": "i do n ' t know why anyone would want to write a great review about this place .", "pairs": [{"aspect": "place", "opinion": null}, {"aspect": "place", "opinion": "great"}]}
+{"id": 557, "text": "donot go !", "pairs": [{"aspect": null, "opinion": null}]}
+{"id": 558, "text": "delicious", "pairs": [{"aspect": null, "opinion": "delicious"}]}
+{"id": 559, "text": "we waited for an hour to be seated .", "pairs": [{"aspect": null, "opinion": null}]}
+{"id": 560, "text": "it was worth the wait .", "pairs": [{"aspect": null, "opinion": "worth"}]}
+{"id": 561, "text": "plan on waiting 30 - 70 minutes .", "pairs": [{"aspect": null, "opinion": null}]}
+{"id": 562, "text": "will definitely be back .", "pairs": [{"aspect": null, "opinion": null}]}
+{"id": 563, "text": "delicious . . . !", "pairs": [{"aspect": null, "opinion": "delicious"}]}
+{"id": 564, "text": "delectable", "pairs": [{"aspect": null, "opinion": "delectable"}]}
+{"id": 565, "text": "once you ' re inside , the real experience begins .", "pairs": [{"aspect": null, "opinion": null}]}
+{"id": 566, "text": "i probably would n ' t go back though ' cuz i do n ' t know if it ' s worth it .", "pairs": [{"aspect": null, "opinion": null}]}
+{"id": 567, "text": "maybe i ' ll go back once more many years from now when i ' ve forgotten i went there already .", "pairs": [{"aspect": null, "opinion": null}]}
+{"id": 568, "text": "sit in the balcony", "pairs": [{"aspect": "balcony", "opinion": null}]}
+{"id": 569, "text": "– not bad .", "pairs": [{"aspect": null, "opinion": "not bad"}]}
+{"id": 570, "text": "although the service could be improved considering the money you put in .", "pairs": [{"aspect": "service", "opinion": null}, {"aspect": "service", "opinion": "could be improved"}]}
+{"id": 571, "text": "our drinks kept coming but our server came by a couple times .", "pairs": [{"aspect": "server", "opinion": null}]}
+{"id": 572, "text": "should check - up on us more frequently , do n ' t you think ?", "pairs": [{"aspect": null, "opinion": null}]}
+{"id": 573, "text": "the most pleasant surprise was the check that did not exceed my expectations as it always happens in most of the places .", "pairs": []}
+{"id": 574, "text": "i felt ackward and next time went to the casino bathroom .", "pairs": [{"aspect": null, "opinion": null}]}
+{"id": 575, "text": "this place rocks ! !", "pairs": [{"aspect": "place", "opinion": "rocks"}]}
+{"id": 576, "text": "the chips and salsa are so yummy , and the prices are fabulous .", "pairs": [{"aspect": "chips and salsa", "opinion": "fabulous"}, {"aspect": "chips and salsa", "opinion": "yummy"}]}
+{"id": 577, "text": "the atmosphere is aspiring , and the decor is festive and amazing . .", "pairs": [{"aspect": "atmosphere", "opinion": "aspiring"}, {"aspect": "decor", "opinion": "amazing"}, {"aspect": "decor", "opinion": "festive"}]}
+{"id": 578, "text": "insultingly overpriced", "pairs": [{"aspect": null, "opinion": "overpriced"}]}
+{"id": 579, "text": "- mediocre service / quality", "pairs": [{"aspect": "service", "opinion": "mediocre"}]}
+{"id": 580, "text": "to their credit they removed the dish from the check ; but no manager stopped by to ask what the problem was .", "pairs": [{"aspect": null, "opinion": null}]}
+{"id": 581, "text": "two rascally kids were seated near us for the first part of our dinner . . . they were replaced by a delightful preteen who pretended to gag every time seafood was mentioned at her table .", "pairs": [{"aspect": null, "opinion": "delightful"}]}
+{"id": 582, "text": "all considered , i have to say that ray ' s boathouse is deserving of its title as a seattle institution .", "pairs": [{"aspect": "ray ' s boathouse", "opinion": "deserving"}]}

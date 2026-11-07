@@ -1,0 +1,22 @@
+{
+  "ran": true,
+  "attempts": [
+    {
+      "name": "baseline",
+      "bs": 8,
+      "acc": 2,
+      "gc": false,
+      "max_len": 256,
+      "status": "ok",
+      "peak_gb": 3.72546048,
+      "seconds": 9.396318435668945
+    }
+  ],
+  "chosen": {
+    "name": "baseline",
+    "bs": 8,
+    "acc": 2,
+    "gc": false,
+    "max_len": 256
+  }
+}

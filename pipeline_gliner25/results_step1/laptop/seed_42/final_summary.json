@@ -1,0 +1,444 @@
+{
+  "stage": 1,
+  "domain": "laptop",
+  "model_name": "fastino/gliner2.5-base-v1",
+  "seed": 42,
+  "schema": {
+    "entities": [
+      "aspect",
+      "opinion"
+    ],
+    "relation": "aspect_opinion",
+    "input_prefix": "[ASP-NULL] [OPI-NULL] "
+  },
+  "protocol": {
+    "train_split_for_weight_updates": "train",
+    "checkpoint_selection_split": "dev",
+    "checkpoint_selection_metric": "dev_ao_f1",
+    "threshold_selection_split": "dev",
+    "threshold_selection_metric": "AO exact-match F1",
+    "test_used_for_training": false,
+    "test_used_for_checkpoint_selection": false,
+    "test_used_for_threshold_selection": false,
+    "test_evaluated_once": true
+  },
+  "data_stats": {
+    "train": {
+      "sentences": 2934,
+      "quadruples": 4163,
+      "ao_pairs_unique": 4132,
+      "max_pairs_per_sentence": 10
+    },
+    "dev": {
+      "sentences": 326,
+      "quadruples": 439,
+      "ao_pairs_unique": 438,
+      "max_pairs_per_sentence": 5
+    },
+    "test": {
+      "sentences": 816,
+      "quadruples": 1156,
+      "ao_pairs_unique": 1150,
+      "max_pairs_per_sentence": 7
+    }
+  },
+  "effective_config": {
+    "bs": 8,
+    "acc": 2,
+    "gc": false,
+    "max_len": 256
+  },
+  "oom_report": {
+    "ran": true,
+    "attempts": [
+      {
+        "name": "baseline",
+        "bs": 8,
+        "acc": 2,
+        "gc": false,
+        "max_len": 256,
+        "status": "ok",
+        "peak_gb": 3.72546048,
+        "seconds": 9.396318435668945
+      }
+    ],
+    "chosen": {
+      "name": "baseline",
+      "bs": 8,
+      "acc": 2,
+      "gc": false,
+      "max_len": 256
+    }
+  },
+  "best_checkpoint": "/content/drive/MyDrive/tesi_colab/pipeline_gliner25/results_step1/laptop/seed_42/training/best",
+  "best_checkpoint_info": {
+    "checkpoint_path": "/content/drive/MyDrive/tesi_colab/pipeline_gliner25/results_step1/laptop/seed_42/training/best",
+    "metric_for_best": "dev_ao_f1",
+    "greater_is_better": true,
+    "best_metric_value": 0.7172582619339045,
+    "total_epochs_run": 14,
+    "total_steps": 2562,
+    "total_time_seconds": 1658.4588968753815,
+    "dev_ao_f1_by_epoch": [
+      [
+        1,
+        0.5105882352941177
+      ],
+      [
+        2,
+        0.6009975062344141
+      ],
+      [
+        3,
+        0.6531713900134953
+      ],
+      [
+        4,
+        0.6938271604938272
+      ],
+      [
+        5,
+        0.6920245398773006
+      ],
+      [
+        6,
+        0.7117794486215538
+      ],
+      [
+        7,
+        0.7022696929238986
+      ],
+      [
+        8,
+        0.6923076923076924
+      ],
+      [
+        9,
+        0.7172582619339045
+      ],
+      [
+        10,
+        0.7100591715976331
+      ],
+      [
+        11,
+        0.704191616766467
+      ],
+      [
+        12,
+        0.701840490797546
+      ],
+      [
+        13,
+        0.7068062827225131
+      ],
+      [
+        14,
+        0.7024390243902439
+      ]
+    ],
+    "best_epoch_by_dev_ao_f1": 9,
+    "best_dev_ao_f1_in_history": 0.7172582619339045
+  },
+  "dev_selection": {
+    "selection_split": "dev",
+    "selection_metric": "AO exact-match F1",
+    "tie_break_1": "closest_to_0.5",
+    "tie_break_2": "higher_threshold",
+    "selected_threshold": 0.5,
+    "selected_row": {
+      "threshold": 0.5,
+      "ao_precision": 0.7730870712401056,
+      "ao_recall": 0.6689497716894978,
+      "ao_f1": 0.7172582619339045,
+      "n_pred": 379,
+      "n_gold": 438,
+      "card_mae": 0.34049079754601225,
+      "card_exact_rate": 0.7515337423312883,
+      "marker_broken": 0,
+      "pred_not_in_text": 0
+    },
+    "test_used_for_selection": false
+  },
+  "dev_selected_metrics": {
+    "protocol": "exact_match_strings_AO",
+    "n_sentences": 326,
+    "primary": {
+      "precision": 0.7730870712401056,
+      "recall": 0.6689497716894978,
+      "f1": 0.7172582619339045,
+      "tp": 293,
+      "n_pred": 379,
+      "n_gold": 438
+    },
+    "breakdown_implicit_explicit": {
+      "EA & EO": {
+        "precision": 0.8008849557522124,
+        "recall": 0.6988416988416989,
+        "f1": 0.7463917525773196,
+        "tp": 181,
+        "n_pred": 226,
+        "n_gold": 259
+      },
+      "IA & EO": {
+        "precision": 0.7727272727272727,
+        "recall": 0.796875,
+        "f1": 0.7846153846153846,
+        "tp": 51,
+        "n_pred": 66,
+        "n_gold": 64
+      },
+      "EA & IO": {
+        "precision": 0.7121212121212122,
+        "recall": 0.5108695652173914,
+        "f1": 0.5949367088607596,
+        "tp": 47,
+        "n_pred": 66,
+        "n_gold": 92
+      },
+      "IA & IO": {
+        "precision": 0.6666666666666666,
+        "recall": 0.6086956521739131,
+        "f1": 0.6363636363636365,
+        "tp": 14,
+        "n_pred": 21,
+        "n_gold": 23
+      }
+    },
+    "cardinality": {
+      "n_sentences": 326,
+      "mean_absolute_cardinality_error": 0.34049079754601225,
+      "exact_cardinality_rate": 0.7515337423312883,
+      "mean_gold_pairs": 1.343558282208589,
+      "mean_pred_pairs": 1.1625766871165644,
+      "table_labels": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5+"
+      ],
+      "table_annotated_rows_x_predicted_cols": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          9,
+          216,
+          11,
+          1,
+          0,
+          0
+        ],
+        [
+          4,
+          32,
+          28,
+          6,
+          1,
+          1
+        ],
+        [
+          2,
+          6,
+          3,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          2,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    }
+  },
+  "test": {
+    "checkpoint": "/content/drive/MyDrive/tesi_colab/pipeline_gliner25/results_step1/laptop/seed_42/training/best",
+    "threshold": 0.5,
+    "threshold_source": "DEV exact-match AO F1",
+    "n_pred_pairs": 1007,
+    "n_sentences_with_pred": 784,
+    "diagnostics": {
+      "marker_broken": 6
+    },
+    "metrics": {
+      "protocol": "exact_match_strings_AO",
+      "n_sentences": 816,
+      "primary": {
+        "precision": 0.7408142999006951,
+        "recall": 0.648695652173913,
+        "f1": 0.6917014371812703,
+        "tp": 746,
+        "n_pred": 1007,
+        "n_gold": 1150
+      },
+      "breakdown_implicit_explicit": {
+        "EA & EO": {
+          "precision": 0.7313915857605178,
+          "recall": 0.6766467065868264,
+          "f1": 0.7029548989113531,
+          "tp": 452,
+          "n_pred": 618,
+          "n_gold": 668
+        },
+        "IA & EO": {
+          "precision": 0.7862068965517242,
+          "recall": 0.6867469879518072,
+          "f1": 0.7331189710610932,
+          "tp": 114,
+          "n_pred": 145,
+          "n_gold": 166
+        },
+        "EA & IO": {
+          "precision": 0.7419354838709677,
+          "recall": 0.5476190476190477,
+          "f1": 0.6301369863013699,
+          "tp": 138,
+          "n_pred": 186,
+          "n_gold": 252
+        },
+        "IA & IO": {
+          "precision": 0.7241379310344828,
+          "recall": 0.65625,
+          "f1": 0.6885245901639345,
+          "tp": 42,
+          "n_pred": 58,
+          "n_gold": 64
+        }
+      },
+      "cardinality": {
+        "n_sentences": 816,
+        "mean_absolute_cardinality_error": 0.3075980392156863,
+        "exact_cardinality_rate": 0.7683823529411765,
+        "mean_gold_pairs": 1.4093137254901962,
+        "mean_pred_pairs": 1.2340686274509804,
+        "table_labels": [
+          "0",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5+"
+        ],
+        "table_annotated_rows_x_predicted_cols": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            16,
+            533,
+            35,
+            2,
+            0,
+            0
+          ],
+          [
+            8,
+            63,
+            77,
+            11,
+            1,
+            0
+          ],
+          [
+            6,
+            12,
+            11,
+            14,
+            2,
+            0
+          ],
+          [
+            1,
+            2,
+            8,
+            6,
+            3,
+            0
+          ],
+          [
+            1,
+            0,
+            1,
+            2,
+            1,
+            0
+          ]
+        ]
+      }
+    }
+  },
+  "crosscheck_evaluator": {
+    "dev": {
+      "evaluator_AO": {
+        "precision": 0.7730870712401056,
+        "recall": 0.6689497716894978,
+        "f1": 0.7172582619339045,
+        "tp": 293,
+        "n_pred": 379,
+        "n_gold": 438
+      },
+      "stage1_AO": {
+        "precision": 0.7730870712401056,
+        "recall": 0.6689497716894978,
+        "f1": 0.7172582619339045,
+        "tp": 293,
+        "n_pred": 379,
+        "n_gold": 438
+      },
+      "abs_diff": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "test": {
+      "evaluator_AO": {
+        "precision": 0.7408142999006951,
+        "recall": 0.648695652173913,
+        "f1": 0.6917014371812703,
+        "tp": 746,
+        "n_pred": 1007,
+        "n_gold": 1150
+      },
+      "stage1_AO": {
+        "precision": 0.7408142999006951,
+        "recall": 0.648695652173913,
+        "f1": 0.6917014371812703,
+        "tp": 746,
+        "n_pred": 1007,
+        "n_gold": 1150
+      },
+      "abs_diff": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    }
+  },
+  "wandb_run_id": "v2h39puo"
+}
