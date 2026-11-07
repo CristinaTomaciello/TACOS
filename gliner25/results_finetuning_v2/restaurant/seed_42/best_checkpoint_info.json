@@ -1,0 +1,28 @@
+{
+  "checkpoint_path": "/content/drive/MyDrive/tesi_colab/gliner25/results_finetuning_v2/restaurant/seed_42/training/best",
+  "metric_for_best": "eval_loss",
+  "greater_is_better": false,
+  "best_metric_value": 182.3585995760831,
+  "total_epochs": 12,
+  "total_steps": 1127,
+  "total_time_seconds": 2092.406804084778,
+  "eval_metrics_history_last": {
+    "eval_loss": 196.97993053089488,
+    "eval_classification_loss": 0.0,
+    "eval_structure_loss": 0.0,
+    "eval_count_loss": 0.3446125571023334,
+    "step": 1127,
+    "epoch": 11,
+    "eval_proposal_oracle_recall": 0.9675625579240037,
+    "eval_start_recall": 0.9879518072289156,
+    "eval_end_recall": 0.9888785912882299,
+    "eval_candidates_per_query": 48.0,
+    "eval_recall_length_1": 0.9662027833001988,
+    "eval_recall_length_2": 1.0,
+    "eval_recall_length_3_4": 1.0,
+    "eval_recall_length_5_8": 0.8,
+    "eval_recall_length_9_plus": 1.0,
+    "eval_absent_query_false_positive_rate": 0.175,
+    "dev_acos_f1": 0.4615384615384615
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "json_structures": [
+    {
+      "acos": {
+        "aspect": "",
+        "opinion": "",
+        "category": {
+          "value": "",
+          "choices": [
+            "AMBIENCE#GENERAL",
+            "DRINKS#PRICES",
+            "DRINKS#QUALITY",
+            "DRINKS#STYLE_OPTIONS",
+            "FOOD#GENERAL",
+            "FOOD#PRICES",
+            "FOOD#QUALITY",
+            "FOOD#STYLE_OPTIONS",
+            "LOCATION#GENERAL",
+            "RESTAURANT#GENERAL",
+            "RESTAURANT#MISCELLANEOUS",
+            "RESTAURANT#PRICES",
+            "SERVICE#GENERAL"
+          ]
+        },
+        "sentiment": {
+          "value": "",
+          "choices": [
+            "negative",
+            "neutral",
+            "positive"
+          ]
+        }
+      }
+    }
+  ],
+  "classifications": [],
+  "entities": {},
+  "relations": [],
+  "json_descriptions": {
+    "acos": {
+      "aspect": "Explicit aspect term evaluated in the review, copied verbatim from the text. Absent when implicit.",
+      "opinion": "Explicit opinion expression associated with the aspect, copied verbatim from the text. Absent when implicit.",
+      "category": "ACOS aspect category from the fixed domain ontology.",
+      "sentiment": "Sentiment polarity of this ACOS record."
+    }
+  },
+  "entity_descriptions": {},
+  "relation_descriptions": {},
+  "record_metadata": {
+    "acos": {
+      "mode": "anchorless",
+      "fields": {
+        "aspect": {
+          "cardinality": "optional_one"
+        },
+        "opinion": {
+          "cardinality": "optional_one"
+        },
+        "category": {
+          "cardinality": "required_one"
+        },
+        "sentiment": {
+          "cardinality": "required_one"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+Confronto zero-shot -> fine-tuning — Restaurant
+==============================================================================
+
+metrica                                       zero-shot   fine-tuned      delta
+------------------------------------------------------------------------------
+ACOS F1                                          0.0265       0.4196     0.3931
+ACOS precision                                   0.0337       0.4391     0.4054
+ACOS recall                                      0.0218       0.4017     0.3799
+Multi-record cardinality recovery                0.0094       0.6901     0.6808
+Flag pubblici prefix contamination               0.0000       0.0000     0.0000
+Contaminazione attiva overall (%)               34.1338       0.8576   -33.2762
+Contaminazione presente overall (%, any)        34.1338      12.0069   -22.1269
+
+Contaminazione attiva per gold-type (%):
+  EA & EO      zero-shot= 23.2240  fine-tuned=  0.2732  delta=-22.9508
+  IA & EO      zero-shot= 53.5714  fine-tuned=  4.4643  delta=-49.1071
+  EA & IO      zero-shot= 27.6316  fine-tuned=  0.0000  delta=-27.6316
+  IA & IO      zero-shot= 51.1111  fine-tuned=  1.1111  delta=-50.0000
+
+Contaminazione presente per gold-type (%, any — indipendente dalla soglia):
+  EA & EO      zero-shot= 23.2240  fine-tuned= 13.1148  delta=-10.1093
+  IA & EO      zero-shot= 53.5714  fine-tuned= 21.4286  delta=-32.1429
+  EA & IO      zero-shot= 27.6316  fine-tuned=  1.3158  delta=-26.3158
+  IA & IO      zero-shot= 51.1111  fine-tuned=  1.1111  delta=-50.0000

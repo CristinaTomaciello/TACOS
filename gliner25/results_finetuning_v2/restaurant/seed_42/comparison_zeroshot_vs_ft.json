@@ -1,0 +1,86 @@
+{
+  "domain": "restaurant",
+  "zero_shot_source": "/content/drive/MyDrive/tesi_colab/gliner25/results_zeroshot/restaurant/primary/metrics.json",
+  "fine_tuned_source": "/content/drive/MyDrive/tesi_colab/gliner25/results_finetuning_v2/restaurant/seed_42/test/metrics.json",
+  "primary_metrics": {
+    "f1": {
+      "zero_shot": 0.026507620941020542,
+      "fine_tuned": 0.419612314709236,
+      "delta_ft_minus_zs": 0.39310469376821544
+    },
+    "precision": {
+      "zero_shot": 0.03372681281618887,
+      "fine_tuned": 0.43914081145584727,
+      "delta_ft_minus_zs": 0.4054139986396584
+    },
+    "recall": {
+      "zero_shot": 0.021834061135371178,
+      "fine_tuned": 0.4017467248908297,
+      "delta_ft_minus_zs": 0.3799126637554585
+    }
+  },
+  "multi_record_cardinality_recovery": {
+    "zero_shot": 0.009389671361502348,
+    "fine_tuned": 0.6901408450704225,
+    "delta_ft_minus_zs": 0.6807511737089201
+  },
+  "n_public_prefix_contamination_flags": {
+    "zero_shot": 0,
+    "fine_tuned": 0,
+    "delta_ft_minus_zs": 0.0
+  },
+  "contamination_active_pct_overall": {
+    "zero_shot": 34.133790737564325,
+    "fine_tuned": 0.8576329331046312,
+    "delta_ft_minus_zs": -33.27615780445969
+  },
+  "contamination_any_pct_overall": {
+    "zero_shot": 34.133790737564325,
+    "fine_tuned": 12.006861063464838,
+    "delta_ft_minus_zs": -22.126929674099486
+  },
+  "contamination_active_pct_by_gold_type": {
+    "EA & EO": {
+      "zero_shot": 23.224043715846996,
+      "fine_tuned": 0.273224043715847,
+      "delta_ft_minus_zs": -22.95081967213115
+    },
+    "IA & EO": {
+      "zero_shot": 53.57142857142857,
+      "fine_tuned": 4.464285714285714,
+      "delta_ft_minus_zs": -49.107142857142854
+    },
+    "EA & IO": {
+      "zero_shot": 27.63157894736842,
+      "fine_tuned": 0.0,
+      "delta_ft_minus_zs": -27.63157894736842
+    },
+    "IA & IO": {
+      "zero_shot": 51.111111111111114,
+      "fine_tuned": 1.1111111111111112,
+      "delta_ft_minus_zs": -50.0
+    }
+  },
+  "contamination_any_pct_by_gold_type": {
+    "EA & EO": {
+      "zero_shot": 23.224043715846996,
+      "fine_tuned": 13.114754098360656,
+      "delta_ft_minus_zs": -10.10928961748634
+    },
+    "IA & EO": {
+      "zero_shot": 53.57142857142857,
+      "fine_tuned": 21.428571428571427,
+      "delta_ft_minus_zs": -32.14285714285714
+    },
+    "EA & IO": {
+      "zero_shot": 27.63157894736842,
+      "fine_tuned": 1.3157894736842106,
+      "delta_ft_minus_zs": -26.315789473684212
+    },
+    "IA & IO": {
+      "zero_shot": 51.111111111111114,
+      "fine_tuned": 1.1111111111111112,
+      "delta_ft_minus_zs": -50.0
+    }
+  }
+}
