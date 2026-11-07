@@ -1,0 +1,49 @@
+{
+  "best_threshold": 0.7800000000000005,
+  "dev_f1_at_best": 0.5092838196286472,
+  "test": {
+    "threshold": 0.7800000000000005,
+    "precision": 0.5868187579214195,
+    "recall": 0.4005190311418685,
+    "f1": 0.4760925449871465,
+    "tp": 463,
+    "fp": 326,
+    "fn": 693,
+    "cat_top1": 0.5521739130434783,
+    "cat_top3": 0.7791304347826087,
+    "cat_top5": 0.837391304347826,
+    "sent_given_gold_cat": 0.8304347826086956,
+    "n_valid": 1150
+  },
+  "config": {
+    "model_name": "answerdotai/ModernBERT-base",
+    "dataset": "Laptop-ACOS",
+    "max_len": 128,
+    "num_categories": 121,
+    "preprocessing": "natural_text",
+    "data_dir": "data_coppie",
+    "backbone_from": "/content/drive/MyDrive/tesi_colab/models/best_model_laptop",
+    "learning_rate": 2e-05,
+    "weight_decay": 0.01,
+    "warmup_ratio": 0,
+    "epochs": 40,
+    "batch_size": 32,
+    "accumulation_steps": 1,
+    "max_grad_norm": 1,
+    "patience": 5,
+    "optimizer": "AdamW",
+    "gradient_checkpointing": false,
+    "fp16_autocast": true,
+    "invalid_class": 3,
+    "num_classes_per_head": 4,
+    "seed": 42,
+    "effective_batch_size": 32,
+    "loss_class_weights": [
+      2.0,
+      2.0,
+      2.0,
+      1.0
+    ]
+  },
+  "best_epoch": 15
+}

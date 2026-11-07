@@ -1,0 +1,276 @@
+{
+  "subtoken_level": {
+    "ASP": {
+      "precision": 0.6960556844547564,
+      "recall": 0.7481296758104738,
+      "f1": 0.7211538461538463,
+      "number": "802"
+    },
+    "OPI": {
+      "precision": 0.7860576923076923,
+      "recall": 0.8438709677419355,
+      "f1": 0.8139390168014934,
+      "number": "775"
+    },
+    "overall_precision": 0.7402597402597403,
+    "overall_recall": 0.7951807228915663,
+    "overall_f1": 0.7667380006114338,
+    "overall_accuracy": 0.9354078849491694
+  },
+  "word_level": {
+    "ASP": {
+      "precision": 0.7220902612826603,
+      "recall": 0.7581047381546134,
+      "f1": 0.7396593673965937,
+      "number": "802"
+    },
+    "OPI": {
+      "precision": 0.8208955223880597,
+      "recall": 0.8516129032258064,
+      "f1": 0.8359721342621913,
+      "number": "775"
+    },
+    "overall_precision": 0.7703523693803159,
+    "overall_recall": 0.8040583386176284,
+    "overall_f1": 0.7868445547626435,
+    "overall_accuracy": 0.939945258412494
+  },
+  "impliciti": {
+    "acc_aspect": 0.8909313725490197,
+    "acc_opinion": 0.803921568627451
+  },
+  "gap_opi_asp": {
+    "prima": 0.12019999999999997,
+    "ora": 0.09631276686559764
+  },
+  "errori_aspect": {
+    "top_mancati": [
+      [
+        "screen",
+        8
+      ],
+      [
+        "computer",
+        6
+      ],
+      [
+        "laptop",
+        6
+      ],
+      [
+        "battery",
+        4
+      ],
+      [
+        "boots up",
+        3
+      ],
+      [
+        "graphics",
+        3
+      ],
+      [
+        "hardware",
+        3
+      ],
+      [
+        "track pad",
+        2
+      ],
+      [
+        "customer support",
+        2
+      ],
+      [
+        "samsung chromebook",
+        2
+      ],
+      [
+        "size",
+        2
+      ],
+      [
+        "tablet",
+        2
+      ],
+      [
+        "ports",
+        2
+      ],
+      [
+        "it",
+        2
+      ],
+      [
+        "charger",
+        2
+      ],
+      [
+        "chrome os",
+        2
+      ],
+      [
+        "seller",
+        2
+      ],
+      [
+        "macbook pro",
+        2
+      ],
+      [
+        "keyboard",
+        2
+      ],
+      [
+        "android apps",
+        2
+      ],
+      [
+        "product",
+        2
+      ],
+      [
+        "backlight",
+        2
+      ],
+      [
+        "build quality",
+        2
+      ],
+      [
+        "purchase",
+        2
+      ],
+      [
+        "acer 11",
+        1
+      ],
+      [
+        "hdmi",
+        1
+      ],
+      [
+        "sound",
+        1
+      ],
+      [
+        "support",
+        1
+      ],
+      [
+        "nano edge display",
+        1
+      ],
+      [
+        "backlit keyboard",
+        1
+      ]
+    ],
+    "top_spuri": [
+      [
+        "laptop",
+        8
+      ],
+      [
+        "screen",
+        7
+      ],
+      [
+        "chromebook",
+        4
+      ],
+      [
+        "chromebooks",
+        4
+      ],
+      [
+        "device",
+        4
+      ],
+      [
+        "tablet",
+        3
+      ],
+      [
+        "battery life",
+        3
+      ],
+      [
+        "software",
+        3
+      ],
+      [
+        "computer",
+        3
+      ],
+      [
+        "acer",
+        2
+      ],
+      [
+        "trackpad",
+        2
+      ],
+      [
+        "boots",
+        2
+      ],
+      [
+        "samsung",
+        2
+      ],
+      [
+        "size",
+        2
+      ],
+      [
+        "performance",
+        2
+      ],
+      [
+        "model",
+        2
+      ],
+      [
+        "drive",
+        2
+      ],
+      [
+        "chrome os",
+        2
+      ],
+      [
+        "product",
+        2
+      ],
+      [
+        "touchscreen",
+        2
+      ]
+    ]
+  },
+  "config": {
+    "model_name": "answerdotai/ModernBERT-base",
+    "dataset": "Laptop-ACOS",
+    "max_len": 128,
+    "preprocessing": "natural_text",
+    "data_dir": "data_allineati",
+    "learning_rate": 2e-05,
+    "weight_decay": 0.01,
+    "warmup_ratio": 0,
+    "epochs": 40,
+    "batch_size": 64,
+    "accumulation_steps": 1,
+    "max_grad_norm": 1,
+    "patience": 5,
+    "optimizer": "AdamW",
+    "gradient_checkpointing": false,
+    "fp16_autocast": true,
+    "loss_w_implicit_aspect": 1.5,
+    "loss_w_implicit_opinion": 2,
+    "implicit_class_weight": 5,
+    "seed": 42,
+    "effective_batch_size": 64
+  },
+  "best_epoch": 8
+}
