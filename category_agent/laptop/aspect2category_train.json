@@ -1,0 +1,6727 @@
+{
+  "acer": [
+    {
+      "category": "COMPANY#GENERAL",
+      "freq": 4,
+      "prob": 0.2353
+    },
+    {
+      "category": "LAPTOP#GENERAL",
+      "freq": 3,
+      "prob": 0.1765
+    },
+    {
+      "category": "SUPPORT#GENERAL",
+      "freq": 2,
+      "prob": 0.1176
+    }
+  ],
+  "__NULL__": [
+    {
+      "category": "LAPTOP#GENERAL",
+      "freq": 267,
+      "prob": 0.2871
+    },
+    {
+      "category": "LAPTOP#OPERATION_PERFORMANCE",
+      "freq": 234,
+      "prob": 0.2516
+    },
+    {
+      "category": "LAPTOP#DESIGN_FEATURES",
+      "freq": 117,
+      "prob": 0.1258
+    }
+  ],
+  "speakers": [
+    {
+      "category": "MULTIMEDIA_DEVICES#GENERAL",
+      "freq": 13,
+      "prob": 0.3714
+    },
+    {
+      "category": "MULTIMEDIA_DEVICES#OPERATION_PERFORMANCE",
+      "freq": 13,
+      "prob": 0.3714
+    },
+    {
+      "category": "MULTIMEDIA_DEVICES#QUALITY",
+      "freq": 6,
+      "prob": 0.1714
+    }
+  ],
+  "replacement": [
+    {
+      "category": "LAPTOP#QUALITY",
+      "freq": 1,
+      "prob": 0.5
+    },
+    {
+      "category": "LAPTOP#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 0.5
+    }
+  ],
+  "wifi": [
+    {
+      "category": "PORTS#OPERATION_PERFORMANCE",
+      "freq": 8,
+      "prob": 0.5
+    },
+    {
+      "category": "PORTS#CONNECTIVITY",
+      "freq": 3,
+      "prob": 0.1875
+    },
+    {
+      "category": "PORTS#QUALITY",
+      "freq": 2,
+      "prob": 0.125
+    }
+  ],
+  "model": [
+    {
+      "category": "LAPTOP#GENERAL",
+      "freq": 8,
+      "prob": 0.7273
+    },
+    {
+      "category": "LAPTOP#DESIGN_FEATURES",
+      "freq": 2,
+      "prob": 0.1818
+    },
+    {
+      "category": "HARDWARE#GENERAL",
+      "freq": 1,
+      "prob": 0.0909
+    }
+  ],
+  "chromebook": [
+    {
+      "category": "LAPTOP#GENERAL",
+      "freq": 83,
+      "prob": 0.5461
+    },
+    {
+      "category": "LAPTOP#OPERATION_PERFORMANCE",
+      "freq": 32,
+      "prob": 0.2105
+    },
+    {
+      "category": "LAPTOP#DESIGN_FEATURES",
+      "freq": 17,
+      "prob": 0.1118
+    }
+  ],
+  "screen": [
+    {
+      "category": "DISPLAY#DESIGN_FEATURES",
+      "freq": 49,
+      "prob": 0.2952
+    },
+    {
+      "category": "DISPLAY#OPERATION_PERFORMANCE",
+      "freq": 38,
+      "prob": 0.2289
+    },
+    {
+      "category": "DISPLAY#GENERAL",
+      "freq": 37,
+      "prob": 0.2229
+    }
+  ],
+  "device": [
+    {
+      "category": "LAPTOP#GENERAL",
+      "freq": 19,
+      "prob": 0.3455
+    },
+    {
+      "category": "LAPTOP#OPERATION_PERFORMANCE",
+      "freq": 12,
+      "prob": 0.2182
+    },
+    {
+      "category": "LAPTOP#DESIGN_FEATURES",
+      "freq": 11,
+      "prob": 0.2
+    }
+  ],
+  "computer": [
+    {
+      "category": "LAPTOP#GENERAL",
+      "freq": 76,
+      "prob": 0.4872
+    },
+    {
+      "category": "LAPTOP#OPERATION_PERFORMANCE",
+      "freq": 34,
+      "prob": 0.2179
+    },
+    {
+      "category": "LAPTOP#DESIGN_FEATURES",
+      "freq": 14,
+      "prob": 0.0897
+    }
+  ],
+  "price": [
+    {
+      "category": "LAPTOP#PRICE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "keyboard": [
+    {
+      "category": "KEYBOARD#GENERAL",
+      "freq": 51,
+      "prob": 0.3248
+    },
+    {
+      "category": "KEYBOARD#DESIGN_FEATURES",
+      "freq": 41,
+      "prob": 0.2611
+    },
+    {
+      "category": "KEYBOARD#OPERATION_PERFORMANCE",
+      "freq": 28,
+      "prob": 0.1783
+    }
+  ],
+  "eyboard key": [
+    {
+      "category": "KEYBOARD#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "chormebook": [
+    {
+      "category": "LAPTOP#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "charger": [
+    {
+      "category": "POWER_SUPPLY#GENERAL",
+      "freq": 5,
+      "prob": 0.5
+    },
+    {
+      "category": "POWER_SUPPLY#QUALITY",
+      "freq": 3,
+      "prob": 0.3
+    },
+    {
+      "category": "POWER_SUPPLY#OPERATION_PERFORMANCE",
+      "freq": 2,
+      "prob": 0.2
+    }
+  ],
+  "battery life": [
+    {
+      "category": "BATTERY#OPERATION_PERFORMANCE",
+      "freq": 57,
+      "prob": 0.5278
+    },
+    {
+      "category": "BATTERY#GENERAL",
+      "freq": 35,
+      "prob": 0.3241
+    },
+    {
+      "category": "BATTERY#QUALITY",
+      "freq": 16,
+      "prob": 0.1481
+    }
+  ],
+  "folding": [
+    {
+      "category": "LAPTOP#DESIGN_FEATURES",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "replacements": [
+    {
+      "category": "LAPTOP#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "laptop": [
+    {
+      "category": "LAPTOP#GENERAL",
+      "freq": 139,
+      "prob": 0.4982
+    },
+    {
+      "category": "LAPTOP#OPERATION_PERFORMANCE",
+      "freq": 51,
+      "prob": 0.1828
+    },
+    {
+      "category": "LAPTOP#DESIGN_FEATURES",
+      "freq": 33,
+      "prob": 0.1183
+    }
+  ],
+  "track pad": [
+    {
+      "category": "KEYBOARD#GENERAL",
+      "freq": 4,
+      "prob": 0.2353
+    },
+    {
+      "category": "KEYBOARD#OPERATION_PERFORMANCE",
+      "freq": 4,
+      "prob": 0.2353
+    },
+    {
+      "category": "HARDWARE#OPERATION_PERFORMANCE",
+      "freq": 3,
+      "prob": 0.1765
+    }
+  ],
+  "software": [
+    {
+      "category": "SOFTWARE#GENERAL",
+      "freq": 6,
+      "prob": 0.6
+    },
+    {
+      "category": "SOFTWARE#PRICE",
+      "freq": 1,
+      "prob": 0.1
+    },
+    {
+      "category": "SOFTWARE#QUALITY",
+      "freq": 1,
+      "prob": 0.1
+    }
+  ],
+  "flip": [
+    {
+      "category": "LAPTOP#DESIGN_FEATURES",
+      "freq": 2,
+      "prob": 0.5
+    },
+    {
+      "category": "HARDWARE#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 0.25
+    },
+    {
+      "category": "LAPTOP#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 0.25
+    }
+  ],
+  "touchscreen": [
+    {
+      "category": "DISPLAY#OPERATION_PERFORMANCE",
+      "freq": 9,
+      "prob": 0.2903
+    },
+    {
+      "category": "DISPLAY#GENERAL",
+      "freq": 8,
+      "prob": 0.2581
+    },
+    {
+      "category": "HARDWARE#OPERATION_PERFORMANCE",
+      "freq": 5,
+      "prob": 0.1613
+    }
+  ],
+  "keypad": [
+    {
+      "category": "KEYBOARD#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 0.5
+    },
+    {
+      "category": "KEYBOARD#GENERAL",
+      "freq": 1,
+      "prob": 0.5
+    }
+  ],
+  "acer chromebook r 11": [
+    {
+      "category": "LAPTOP#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "chrome os": [
+    {
+      "category": "OS#USABILITY",
+      "freq": 6,
+      "prob": 0.4
+    },
+    {
+      "category": "OS#OPERATION_PERFORMANCE",
+      "freq": 6,
+      "prob": 0.4
+    },
+    {
+      "category": "OS#QUALITY",
+      "freq": 1,
+      "prob": 0.0667
+    }
+  ],
+  "product": [
+    {
+      "category": "LAPTOP#GENERAL",
+      "freq": 51,
+      "prob": 0.6711
+    },
+    {
+      "category": "LAPTOP#QUALITY",
+      "freq": 9,
+      "prob": 0.1184
+    },
+    {
+      "category": "LAPTOP#PRICE",
+      "freq": 7,
+      "prob": 0.0921
+    }
+  ],
+  "customer service": [
+    {
+      "category": "SUPPORT#GENERAL",
+      "freq": 17,
+      "prob": 0.85
+    },
+    {
+      "category": "SUPPORT#QUALITY",
+      "freq": 2,
+      "prob": 0.1
+    },
+    {
+      "category": "SUPPORT#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 0.05
+    }
+  ],
+  "touch screen": [
+    {
+      "category": "DISPLAY#OPERATION_PERFORMANCE",
+      "freq": 15,
+      "prob": 0.5357
+    },
+    {
+      "category": "DISPLAY#GENERAL",
+      "freq": 4,
+      "prob": 0.1429
+    },
+    {
+      "category": "DISPLAY#USABILITY",
+      "freq": 3,
+      "prob": 0.1071
+    }
+  ],
+  "amazon": [
+    {
+      "category": "COMPANY#GENERAL",
+      "freq": 7,
+      "prob": 0.5385
+    },
+    {
+      "category": "SUPPORT#GENERAL",
+      "freq": 3,
+      "prob": 0.2308
+    },
+    {
+      "category": "SUPPORT#QUALITY",
+      "freq": 1,
+      "prob": 0.0769
+    }
+  ],
+  "display": [
+    {
+      "category": "DISPLAY#GENERAL",
+      "freq": 18,
+      "prob": 0.4615
+    },
+    {
+      "category": "DISPLAY#DESIGN_FEATURES",
+      "freq": 8,
+      "prob": 0.2051
+    },
+    {
+      "category": "DISPLAY#OPERATION_PERFORMANCE",
+      "freq": 7,
+      "prob": 0.1795
+    }
+  ],
+  "fans": [
+    {
+      "category": "FANS&COOLING#OPERATION_PERFORMANCE",
+      "freq": 3,
+      "prob": 0.5
+    },
+    {
+      "category": "FANS&COOLING#GENERAL",
+      "freq": 2,
+      "prob": 0.3333
+    },
+    {
+      "category": "FANS&COOLING#QUALITY",
+      "freq": 1,
+      "prob": 0.1667
+    }
+  ],
+  "build quality": [
+    {
+      "category": "LAPTOP#QUALITY",
+      "freq": 25,
+      "prob": 0.8621
+    },
+    {
+      "category": "LAPTOP#DESIGN_FEATURES",
+      "freq": 3,
+      "prob": 0.1034
+    },
+    {
+      "category": "LAPTOP#PRICE",
+      "freq": 1,
+      "prob": 0.0345
+    }
+  ],
+  "chromeos": [
+    {
+      "category": "OS#OPERATION_PERFORMANCE",
+      "freq": 3,
+      "prob": 0.2727
+    },
+    {
+      "category": "OS#DESIGN_FEATURES",
+      "freq": 3,
+      "prob": 0.2727
+    },
+    {
+      "category": "OS#USABILITY",
+      "freq": 2,
+      "prob": 0.1818
+    }
+  ],
+  "processor": [
+    {
+      "category": "CPU#OPERATION_PERFORMANCE",
+      "freq": 7,
+      "prob": 0.5
+    },
+    {
+      "category": "CPU#GENERAL",
+      "freq": 5,
+      "prob": 0.3571
+    },
+    {
+      "category": "CPU#PRICE",
+      "freq": 1,
+      "prob": 0.0714
+    }
+  ],
+  "battery": [
+    {
+      "category": "BATTERY#OPERATION_PERFORMANCE",
+      "freq": 43,
+      "prob": 0.6515
+    },
+    {
+      "category": "BATTERY#GENERAL",
+      "freq": 12,
+      "prob": 0.1818
+    },
+    {
+      "category": "BATTERY#QUALITY",
+      "freq": 7,
+      "prob": 0.1061
+    }
+  ],
+  "microphone": [
+    {
+      "category": "MULTIMEDIA_DEVICES#OPERATION_PERFORMANCE",
+      "freq": 2,
+      "prob": 0.6667
+    },
+    {
+      "category": "MULTIMEDIA_DEVICES#GENERAL",
+      "freq": 1,
+      "prob": 0.3333
+    }
+  ],
+  "mic": [
+    {
+      "category": "MULTIMEDIA_DEVICES#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "fingerprints": [
+    {
+      "category": "Out_Of_Scope#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "hardware": [
+    {
+      "category": "HARDWARE#GENERAL",
+      "freq": 6,
+      "prob": 0.4286
+    },
+    {
+      "category": "HARDWARE#QUALITY",
+      "freq": 4,
+      "prob": 0.2857
+    },
+    {
+      "category": "HARDWARE#OPERATION_PERFORMANCE",
+      "freq": 2,
+      "prob": 0.1429
+    }
+  ],
+  "acer support": [
+    {
+      "category": "SUPPORT#QUALITY",
+      "freq": 2,
+      "prob": 0.6667
+    },
+    {
+      "category": "SUPPORT#GENERAL",
+      "freq": 1,
+      "prob": 0.3333
+    }
+  ],
+  "machine": [
+    {
+      "category": "LAPTOP#GENERAL",
+      "freq": 25,
+      "prob": 0.3623
+    },
+    {
+      "category": "LAPTOP#OPERATION_PERFORMANCE",
+      "freq": 13,
+      "prob": 0.1884
+    },
+    {
+      "category": "LAPTOP#PRICE",
+      "freq": 10,
+      "prob": 0.1449
+    }
+  ],
+  "hd touch": [
+    {
+      "category": "HARDWARE#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "intel celeron n3150": [
+    {
+      "category": "CPU#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "chrome": [
+    {
+      "category": "SOFTWARE#OPERATION_PERFORMANCE",
+      "freq": 3,
+      "prob": 0.3
+    },
+    {
+      "category": "OS#OPERATION_PERFORMANCE",
+      "freq": 3,
+      "prob": 0.3
+    },
+    {
+      "category": "SOFTWARE#USABILITY",
+      "freq": 2,
+      "prob": 0.2
+    }
+  ],
+  "cb5 - 132t - c1lk": [
+    {
+      "category": "LAPTOP#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "4gb": [
+    {
+      "category": "MEMORY#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "happens": [
+    {
+      "category": "SOFTWARE#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "chrome browser": [
+    {
+      "category": "SOFTWARE#GENERAL",
+      "freq": 1,
+      "prob": 0.3333
+    },
+    {
+      "category": "LAPTOP#PRICE",
+      "freq": 1,
+      "prob": 0.3333
+    },
+    {
+      "category": "SOFTWARE#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 0.3333
+    }
+  ],
+  "email": [
+    {
+      "category": "SOFTWARE#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "facebook": [
+    {
+      "category": "SOFTWARE#GENERAL",
+      "freq": 1,
+      "prob": 0.5
+    },
+    {
+      "category": "SOFTWARE#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 0.5
+    }
+  ],
+  "tablet": [
+    {
+      "category": "LAPTOP#GENERAL",
+      "freq": 3,
+      "prob": 0.2727
+    },
+    {
+      "category": "LAPTOP#DESIGN_FEATURES",
+      "freq": 3,
+      "prob": 0.2727
+    },
+    {
+      "category": "LAPTOP#OPERATION_PERFORMANCE",
+      "freq": 2,
+      "prob": 0.1818
+    }
+  ],
+  "mousepad": [
+    {
+      "category": "HARDWARE#QUALITY",
+      "freq": 2,
+      "prob": 0.4
+    },
+    {
+      "category": "KEYBOARD#DESIGN_FEATURES",
+      "freq": 1,
+      "prob": 0.2
+    },
+    {
+      "category": "HARDWARE#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 0.2
+    }
+  ],
+  "design": [
+    {
+      "category": "LAPTOP#DESIGN_FEATURES",
+      "freq": 16,
+      "prob": 1.0
+    }
+  ],
+  "asus": [
+    {
+      "category": "COMPANY#GENERAL",
+      "freq": 12,
+      "prob": 0.4286
+    },
+    {
+      "category": "LAPTOP#GENERAL",
+      "freq": 8,
+      "prob": 0.2857
+    },
+    {
+      "category": "LAPTOP#OPERATION_PERFORMANCE",
+      "freq": 5,
+      "prob": 0.1786
+    }
+  ],
+  "power icon": [
+    {
+      "category": "SOFTWARE#OPERATION_PERFORMANCE",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "vivobook": [
+    {
+      "category": "LAPTOP#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "volume": [
+    {
+      "category": "MULTIMEDIA_DEVICES#OPERATION_PERFORMANCE",
+      "freq": 3,
+      "prob": 0.6
+    },
+    {
+      "category": "MULTIMEDIA_DEVICES#QUALITY",
+      "freq": 2,
+      "prob": 0.4
+    }
+  ],
+  "support contract": [
+    {
+      "category": "SUPPORT#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "item": [
+    {
+      "category": "LAPTOP#GENERAL",
+      "freq": 10,
+      "prob": 0.625
+    },
+    {
+      "category": "LAPTOP#PRICE",
+      "freq": 2,
+      "prob": 0.125
+    },
+    {
+      "category": "SHIPPING#GENERAL",
+      "freq": 1,
+      "prob": 0.0625
+    }
+  ],
+  "company": [
+    {
+      "category": "COMPANY#GENERAL",
+      "freq": 3,
+      "prob": 0.75
+    },
+    {
+      "category": "COMPANY#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 0.25
+    }
+  ],
+  "charging light": [
+    {
+      "category": "HARDWARE#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 0.5
+    },
+    {
+      "category": "HARDWARE#QUALITY",
+      "freq": 1,
+      "prob": 0.5
+    }
+  ],
+  "adapter": [
+    {
+      "category": "POWER_SUPPLY#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "monitor": [
+    {
+      "category": "DISPLAY#DESIGN_FEATURES",
+      "freq": 3,
+      "prob": 0.3333
+    },
+    {
+      "category": "DISPLAY#GENERAL",
+      "freq": 2,
+      "prob": 0.2222
+    },
+    {
+      "category": "DISPLAY#OPERATION_PERFORMANCE",
+      "freq": 2,
+      "prob": 0.2222
+    }
+  ],
+  "hdmi connection": [
+    {
+      "category": "PORTS#CONNECTIVITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "the screen": [
+    {
+      "category": "DISPLAY#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "boot up": [
+    {
+      "category": "OS#OPERATION_PERFORMANCE",
+      "freq": 5,
+      "prob": 0.8333
+    },
+    {
+      "category": "LAPTOP#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 0.1667
+    }
+  ],
+  "caps lock": [
+    {
+      "category": "KEYBOARD#DESIGN_FEATURES",
+      "freq": 2,
+      "prob": 0.6667
+    },
+    {
+      "category": "KEYBOARD#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 0.3333
+    }
+  ],
+  "delete and power button": [
+    {
+      "category": "KEYBOARD#DESIGN_FEATURES",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "power button": [
+    {
+      "category": "KEYBOARD#DESIGN_FEATURES",
+      "freq": 5,
+      "prob": 0.5556
+    },
+    {
+      "category": "KEYBOARD#USABILITY",
+      "freq": 1,
+      "prob": 0.1111
+    },
+    {
+      "category": "BATTERY#DESIGN_FEATURES",
+      "freq": 1,
+      "prob": 0.1111
+    }
+  ],
+  "built - in speaker": [
+    {
+      "category": "MULTIMEDIA_DEVICES#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "8th gen core - i5": [
+    {
+      "category": "CPU#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "backlit keyboard": [
+    {
+      "category": "KEYBOARD#GENERAL",
+      "freq": 10,
+      "prob": 0.4348
+    },
+    {
+      "category": "KEYBOARD#DESIGN_FEATURES",
+      "freq": 7,
+      "prob": 0.3043
+    },
+    {
+      "category": "KEYBOARD#USABILITY",
+      "freq": 4,
+      "prob": 0.1739
+    }
+  ],
+  "asus vivobook": [
+    {
+      "category": "LAPTOP#PRICE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "hdd": [
+    {
+      "category": "HARD_DISC#OPERATION_PERFORMANCE",
+      "freq": 3,
+      "prob": 0.2727
+    },
+    {
+      "category": "HARD_DISC#USABILITY",
+      "freq": 2,
+      "prob": 0.1818
+    },
+    {
+      "category": "HARD_DISC#GENERAL",
+      "freq": 2,
+      "prob": 0.1818
+    }
+  ],
+  "ram": [
+    {
+      "category": "MEMORY#GENERAL",
+      "freq": 5,
+      "prob": 0.3333
+    },
+    {
+      "category": "MEMORY#OPERATION_PERFORMANCE",
+      "freq": 5,
+      "prob": 0.3333
+    },
+    {
+      "category": "MEMORY#DESIGN_FEATURES",
+      "freq": 3,
+      "prob": 0.2
+    }
+  ],
+  "specs": [
+    {
+      "category": "LAPTOP#DESIGN_FEATURES",
+      "freq": 4,
+      "prob": 0.4
+    },
+    {
+      "category": "LAPTOP#GENERAL",
+      "freq": 3,
+      "prob": 0.3
+    },
+    {
+      "category": "LAPTOP#PRICE",
+      "freq": 2,
+      "prob": 0.2
+    }
+  ],
+  "form factor": [
+    {
+      "category": "LAPTOP#DESIGN_FEATURES",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "power key": [
+    {
+      "category": "KEYBOARD#DESIGN_FEATURES",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "return policy": [
+    {
+      "category": "SUPPORT#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "operating system": [
+    {
+      "category": "OS#GENERAL",
+      "freq": 2,
+      "prob": 0.4
+    },
+    {
+      "category": "OS#DESIGN_FEATURES",
+      "freq": 2,
+      "prob": 0.4
+    },
+    {
+      "category": "OS#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 0.2
+    }
+  ],
+  "6 inch laptop": [
+    {
+      "category": "LAPTOP#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "keys": [
+    {
+      "category": "KEYBOARD#OPERATION_PERFORMANCE",
+      "freq": 7,
+      "prob": 0.3684
+    },
+    {
+      "category": "KEYBOARD#GENERAL",
+      "freq": 4,
+      "prob": 0.2105
+    },
+    {
+      "category": "KEYBOARD#QUALITY",
+      "freq": 3,
+      "prob": 0.1579
+    }
+  ],
+  "graphic": [
+    {
+      "category": "GRAPHICS#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "m key": [
+    {
+      "category": "KEYBOARD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "audio": [
+    {
+      "category": "MULTIMEDIA_DEVICES#GENERAL",
+      "freq": 3,
+      "prob": 0.6
+    },
+    {
+      "category": "MULTIMEDIA_DEVICES#OPERATION_PERFORMANCE",
+      "freq": 2,
+      "prob": 0.4
+    }
+  ],
+  "camera": [
+    {
+      "category": "MULTIMEDIA_DEVICES#GENERAL",
+      "freq": 3,
+      "prob": 0.6
+    },
+    {
+      "category": "HARDWARE#GENERAL",
+      "freq": 1,
+      "prob": 0.2
+    },
+    {
+      "category": "MULTIMEDIA_DEVICES#USABILITY",
+      "freq": 1,
+      "prob": 0.2
+    }
+  ],
+  "fingerprint scanner": [
+    {
+      "category": "MULTIMEDIA_DEVICES#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "back lit keyboard": [
+    {
+      "category": "KEYBOARD#GENERAL",
+      "freq": 3,
+      "prob": 1.0
+    }
+  ],
+  "ssd": [
+    {
+      "category": "HARD_DISC#DESIGN_FEATURES",
+      "freq": 4,
+      "prob": 0.2857
+    },
+    {
+      "category": "HARD_DISC#OPERATION_PERFORMANCE",
+      "freq": 4,
+      "prob": 0.2857
+    },
+    {
+      "category": "HARD_DISC#GENERAL",
+      "freq": 2,
+      "prob": 0.1429
+    }
+  ],
+  "build": [
+    {
+      "category": "LAPTOP#DESIGN_FEATURES",
+      "freq": 2,
+      "prob": 0.6667
+    },
+    {
+      "category": "LAPTOP#QUALITY",
+      "freq": 1,
+      "prob": 0.3333
+    }
+  ],
+  "body": [
+    {
+      "category": "LAPTOP#DESIGN_FEATURES",
+      "freq": 4,
+      "prob": 1.0
+    }
+  ],
+  "set up": [
+    {
+      "category": "LAPTOP#USABILITY",
+      "freq": 7,
+      "prob": 0.6364
+    },
+    {
+      "category": "SOFTWARE#USABILITY",
+      "freq": 2,
+      "prob": 0.1818
+    },
+    {
+      "category": "LAPTOP#GENERAL",
+      "freq": 1,
+      "prob": 0.0909
+    }
+  ],
+  "system": [
+    {
+      "category": "OS#OPERATION_PERFORMANCE",
+      "freq": 7,
+      "prob": 0.5833
+    },
+    {
+      "category": "OS#USABILITY",
+      "freq": 1,
+      "prob": 0.0833
+    },
+    {
+      "category": "SOFTWARE#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 0.0833
+    }
+  ],
+  "battery charger": [
+    {
+      "category": "POWER_SUPPLY#DESIGN_FEATURES",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "bezels": [
+    {
+      "category": "LAPTOP#DESIGN_FEATURES",
+      "freq": 3,
+      "prob": 0.75
+    },
+    {
+      "category": "HARDWARE#DESIGN_FEATURES",
+      "freq": 1,
+      "prob": 0.25
+    }
+  ],
+  "fan": [
+    {
+      "category": "FANS&COOLING#OPERATION_PERFORMANCE",
+      "freq": 5,
+      "prob": 0.7143
+    },
+    {
+      "category": "FANS&COOLING#GENERAL",
+      "freq": 2,
+      "prob": 0.2857
+    }
+  ],
+  "lid": [
+    {
+      "category": "LAPTOP#DESIGN_FEATURES",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "actual laptop": [
+    {
+      "category": "LAPTOP#DESIGN_FEATURES",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "screen backlight": [
+    {
+      "category": "DISPLAY#OPERATION_PERFORMANCE",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "asus support": [
+    {
+      "category": "SUPPORT#GENERAL",
+      "freq": 5,
+      "prob": 0.625
+    },
+    {
+      "category": "SUPPORT#QUALITY",
+      "freq": 2,
+      "prob": 0.25
+    },
+    {
+      "category": "SUPPORT#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 0.125
+    }
+  ],
+  "asus product": [
+    {
+      "category": "LAPTOP#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "pixelbook": [
+    {
+      "category": "LAPTOP#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "speaker": [
+    {
+      "category": "MULTIMEDIA_DEVICES#OPERATION_PERFORMANCE",
+      "freq": 3,
+      "prob": 0.6
+    },
+    {
+      "category": "HARDWARE#GENERAL",
+      "freq": 1,
+      "prob": 0.2
+    },
+    {
+      "category": "MULTIMEDIA_DEVICES#CONNECTIVITY",
+      "freq": 1,
+      "prob": 0.2
+    }
+  ],
+  "webcam": [
+    {
+      "category": "MULTIMEDIA_DEVICES#GENERAL",
+      "freq": 2,
+      "prob": 0.3333
+    },
+    {
+      "category": "MULTIMEDIA_DEVICES#OPERATION_PERFORMANCE",
+      "freq": 2,
+      "prob": 0.3333
+    },
+    {
+      "category": "Out_Of_Scope#GENERAL",
+      "freq": 1,
+      "prob": 0.1667
+    }
+  ],
+  "delete key": [
+    {
+      "category": "KEYBOARD#DESIGN_FEATURES",
+      "freq": 3,
+      "prob": 1.0
+    }
+  ],
+  "laptop charger": [
+    {
+      "category": "POWER_SUPPLY#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "matte screen": [
+    {
+      "category": "DISPLAY#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "screen quality": [
+    {
+      "category": "DISPLAY#QUALITY",
+      "freq": 7,
+      "prob": 1.0
+    }
+  ],
+  "acer aspire e 15 e5 - 576g - 5762": [
+    {
+      "category": "LAPTOP#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "8th generation processor": [
+    {
+      "category": "CPU#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "ports": [
+    {
+      "category": "PORTS#GENERAL",
+      "freq": 4,
+      "prob": 0.6667
+    },
+    {
+      "category": "PORTS#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 0.1667
+    },
+    {
+      "category": "PORTS#DESIGN_FEATURES",
+      "freq": 1,
+      "prob": 0.1667
+    }
+  ],
+  "dvd burner": [
+    {
+      "category": "OPTICAL_DRIVES#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "key strokes": [
+    {
+      "category": "KEYBOARD#QUALITY",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "trackpad": [
+    {
+      "category": "HARDWARE#OPERATION_PERFORMANCE",
+      "freq": 11,
+      "prob": 0.2821
+    },
+    {
+      "category": "KEYBOARD#GENERAL",
+      "freq": 8,
+      "prob": 0.2051
+    },
+    {
+      "category": "KEYBOARD#OPERATION_PERFORMANCE",
+      "freq": 8,
+      "prob": 0.2051
+    }
+  ],
+  "windows 10": [
+    {
+      "category": "OS#GENERAL",
+      "freq": 5,
+      "prob": 0.5556
+    },
+    {
+      "category": "OS#OPERATION_PERFORMANCE",
+      "freq": 4,
+      "prob": 0.4444
+    }
+  ],
+  "nvidia card": [
+    {
+      "category": "GRAPHICS#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "cpu": [
+    {
+      "category": "CPU#OPERATION_PERFORMANCE",
+      "freq": 9,
+      "prob": 0.8182
+    },
+    {
+      "category": "CPU#GENERAL",
+      "freq": 2,
+      "prob": 0.1818
+    }
+  ],
+  "pc performance": [
+    {
+      "category": "LAPTOP#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "hd screen": [
+    {
+      "category": "DISPLAY#DESIGN_FEATURES",
+      "freq": 1,
+      "prob": 0.3333
+    },
+    {
+      "category": "DISPLAY#GENERAL",
+      "freq": 1,
+      "prob": 0.3333
+    },
+    {
+      "category": "DISPLAY#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 0.3333
+    }
+  ],
+  "pc bang": [
+    {
+      "category": "LAPTOP#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "memory": [
+    {
+      "category": "MEMORY#GENERAL",
+      "freq": 7,
+      "prob": 0.5
+    },
+    {
+      "category": "MEMORY#OPERATION_PERFORMANCE",
+      "freq": 5,
+      "prob": 0.3571
+    },
+    {
+      "category": "MEMORY#DESIGN_FEATURES",
+      "freq": 1,
+      "prob": 0.0714
+    }
+  ],
+  "performance": [
+    {
+      "category": "LAPTOP#OPERATION_PERFORMANCE",
+      "freq": 4,
+      "prob": 0.6667
+    },
+    {
+      "category": "LAPTOP#DESIGN_FEATURES",
+      "freq": 1,
+      "prob": 0.1667
+    },
+    {
+      "category": "LAPTOP#GENERAL",
+      "freq": 1,
+      "prob": 0.1667
+    }
+  ],
+  "number pad": [
+    {
+      "category": "KEYBOARD#USABILITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "optical drive": [
+    {
+      "category": "OPTICAL_DRIVES#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "case": [
+    {
+      "category": "HARDWARE#DESIGN_FEATURES",
+      "freq": 2,
+      "prob": 0.4
+    },
+    {
+      "category": "HARDWARE#GENERAL",
+      "freq": 2,
+      "prob": 0.4
+    },
+    {
+      "category": "LAPTOP#DESIGN_FEATURES",
+      "freq": 1,
+      "prob": 0.2
+    }
+  ],
+  "keyboard area": [
+    {
+      "category": "KEYBOARD#DESIGN_FEATURES",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "512 ssd": [
+    {
+      "category": "HARDWARE#USABILITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "power cord": [
+    {
+      "category": "POWER_SUPPLY#DESIGN_FEATURES",
+      "freq": 3,
+      "prob": 0.4286
+    },
+    {
+      "category": "POWER_SUPPLY#QUALITY",
+      "freq": 2,
+      "prob": 0.2857
+    },
+    {
+      "category": "POWER_SUPPLY#GENERAL",
+      "freq": 1,
+      "prob": 0.1429
+    }
+  ],
+  "shipping": [
+    {
+      "category": "SHIPPING#PRICE",
+      "freq": 1,
+      "prob": 0.25
+    },
+    {
+      "category": "SHIPPING#QUALITY",
+      "freq": 1,
+      "prob": 0.25
+    },
+    {
+      "category": "SHIPPING#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 0.25
+    }
+  ],
+  "sound quality": [
+    {
+      "category": "MULTIMEDIA_DEVICES#QUALITY",
+      "freq": 6,
+      "prob": 0.8571
+    },
+    {
+      "category": "MULTIMEDIA_DEVICES#GENERAL",
+      "freq": 1,
+      "prob": 0.1429
+    }
+  ],
+  "quad core computer": [
+    {
+      "category": "LAPTOP#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 0.5
+    },
+    {
+      "category": "LAPTOP#PRICE",
+      "freq": 1,
+      "prob": 0.5
+    }
+  ],
+  "touch pads": [
+    {
+      "category": "HARDWARE#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "solid state drive": [
+    {
+      "category": "HARD_DISC#OPERATION_PERFORMANCE",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "pads": [
+    {
+      "category": "HARDWARE#USABILITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "acer monitors": [
+    {
+      "category": "DISPLAY#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "keyboard response": [
+    {
+      "category": "KEYBOARD#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "backlight": [
+    {
+      "category": "KEYBOARD#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 0.5
+    },
+    {
+      "category": "KEYBOARD#DESIGN_FEATURES",
+      "freq": 1,
+      "prob": 0.5
+    }
+  ],
+  "intel core i7": [
+    {
+      "category": "CPU#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "cortana": [
+    {
+      "category": "SOFTWARE#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "chromebook 3": [
+    {
+      "category": "LAPTOP#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "4gb model": [
+    {
+      "category": "LAPTOP#GENERAL",
+      "freq": 3,
+      "prob": 1.0
+    }
+  ],
+  "ssd storage": [
+    {
+      "category": "HARD_DISC#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "google play": [
+    {
+      "category": "SOFTWARE#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "sd card": [
+    {
+      "category": "MEMORY#GENERAL",
+      "freq": 1,
+      "prob": 0.5
+    },
+    {
+      "category": "PORTS#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 0.5
+    }
+  ],
+  "chromebooks": [
+    {
+      "category": "LAPTOP#OPERATION_PERFORMANCE",
+      "freq": 5,
+      "prob": 0.3333
+    },
+    {
+      "category": "LAPTOP#GENERAL",
+      "freq": 5,
+      "prob": 0.3333
+    },
+    {
+      "category": "LAPTOP#USABILITY",
+      "freq": 3,
+      "prob": 0.2
+    }
+  ],
+  "samsung": [
+    {
+      "category": "COMPANY#GENERAL",
+      "freq": 4,
+      "prob": 0.4444
+    },
+    {
+      "category": "SUPPORT#OPERATION_PERFORMANCE",
+      "freq": 2,
+      "prob": 0.2222
+    },
+    {
+      "category": "LAPTOP#GENERAL",
+      "freq": 1,
+      "prob": 0.1111
+    }
+  ],
+  "samsung chromebook": [
+    {
+      "category": "LAPTOP#DESIGN_FEATURES",
+      "freq": 2,
+      "prob": 0.4
+    },
+    {
+      "category": "LAPTOP#USABILITY",
+      "freq": 1,
+      "prob": 0.2
+    },
+    {
+      "category": "LAPTOP#GENERAL",
+      "freq": 1,
+      "prob": 0.2
+    }
+  ],
+  "touch pad": [
+    {
+      "category": "KEYBOARD#GENERAL",
+      "freq": 4,
+      "prob": 0.4444
+    },
+    {
+      "category": "HARDWARE#OPERATION_PERFORMANCE",
+      "freq": 3,
+      "prob": 0.3333
+    },
+    {
+      "category": "KEYBOARD#OPERATION_PERFORMANCE",
+      "freq": 2,
+      "prob": 0.2222
+    }
+  ],
+  "google updates": [
+    {
+      "category": "SOFTWARE#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "scrivener": [
+    {
+      "category": "SOFTWARE#USABILITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "it": [
+    {
+      "category": "LAPTOP#GENERAL",
+      "freq": 2,
+      "prob": 0.4
+    },
+    {
+      "category": "LAPTOP#CONNECTIVITY",
+      "freq": 1,
+      "prob": 0.2
+    },
+    {
+      "category": "LAPTOP#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 0.2
+    }
+  ],
+  "plastic": [
+    {
+      "category": "LAPTOP#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "4gb / 32gb version": [
+    {
+      "category": "LAPTOP#OPERATION_PERFORMANCE",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "storage space": [
+    {
+      "category": "MEMORY#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "2012 chromebook": [
+    {
+      "category": "LAPTOP#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "samsung chromebooks": [
+    {
+      "category": "LAPTOP#DESIGN_FEATURES",
+      "freq": 2,
+      "prob": 0.6667
+    },
+    {
+      "category": "LAPTOP#GENERAL",
+      "freq": 1,
+      "prob": 0.3333
+    }
+  ],
+  "amazon ' s": [
+    {
+      "category": "SUPPORT#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "warranty": [
+    {
+      "category": "WARRANTY#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "google": [
+    {
+      "category": "COMPANY#GENERAL",
+      "freq": 3,
+      "prob": 0.6
+    },
+    {
+      "category": "COMPANY#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 0.2
+    },
+    {
+      "category": "SUPPORT#GENERAL",
+      "freq": 1,
+      "prob": 0.2
+    }
+  ],
+  "home screen": [
+    {
+      "category": "DISPLAY#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "caps lock button": [
+    {
+      "category": "KEYBOARD#DESIGN_FEATURES",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "touchpad": [
+    {
+      "category": "HARDWARE#OPERATION_PERFORMANCE",
+      "freq": 7,
+      "prob": 0.2188
+    },
+    {
+      "category": "KEYBOARD#OPERATION_PERFORMANCE",
+      "freq": 6,
+      "prob": 0.1875
+    },
+    {
+      "category": "KEYBOARD#GENERAL",
+      "freq": 5,
+      "prob": 0.1562
+    }
+  ],
+  "google docs": [
+    {
+      "category": "SOFTWARE#OPERATION_PERFORMANCE",
+      "freq": 2,
+      "prob": 0.6667
+    },
+    {
+      "category": "SOFTWARE#PRICE",
+      "freq": 1,
+      "prob": 0.3333
+    }
+  ],
+  "tool": [
+    {
+      "category": "LAPTOP#PRICE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "chrome book": [
+    {
+      "category": "LAPTOP#GENERAL",
+      "freq": 4,
+      "prob": 0.5
+    },
+    {
+      "category": "LAPTOP#OPERATION_PERFORMANCE",
+      "freq": 2,
+      "prob": 0.25
+    },
+    {
+      "category": "LAPTOP#USABILITY",
+      "freq": 1,
+      "prob": 0.125
+    }
+  ],
+  "l and the quotation mark key": [
+    {
+      "category": "KEYBOARD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "start up": [
+    {
+      "category": "OS#OPERATION_PERFORMANCE",
+      "freq": 2,
+      "prob": 0.5
+    },
+    {
+      "category": "LAPTOP#USABILITY",
+      "freq": 1,
+      "prob": 0.25
+    },
+    {
+      "category": "LAPTOP#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 0.25
+    }
+  ],
+  "screen resolution": [
+    {
+      "category": "DISPLAY#OPERATION_PERFORMANCE",
+      "freq": 3,
+      "prob": 0.4286
+    },
+    {
+      "category": "DISPLAY#QUALITY",
+      "freq": 2,
+      "prob": 0.2857
+    },
+    {
+      "category": "DISPLAY#DESIGN_FEATURES",
+      "freq": 2,
+      "prob": 0.2857
+    }
+  ],
+  "google products": [
+    {
+      "category": "LAPTOP#DESIGN_FEATURES",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "screen definition": [
+    {
+      "category": "DISPLAY#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "printer": [
+    {
+      "category": "LAPTOP#CONNECTIVITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "os": [
+    {
+      "category": "OS#OPERATION_PERFORMANCE",
+      "freq": 9,
+      "prob": 0.6923
+    },
+    {
+      "category": "OS#USABILITY",
+      "freq": 3,
+      "prob": 0.2308
+    },
+    {
+      "category": "OS#MISCELLANEOUS",
+      "freq": 1,
+      "prob": 0.0769
+    }
+  ],
+  "notebook": [
+    {
+      "category": "LAPTOP#GENERAL",
+      "freq": 6,
+      "prob": 0.6667
+    },
+    {
+      "category": "LAPTOP#PRICE",
+      "freq": 1,
+      "prob": 0.1111
+    },
+    {
+      "category": "LAPTOP#DESIGN_FEATURES",
+      "freq": 1,
+      "prob": 0.1111
+    }
+  ],
+  "package": [
+    {
+      "category": "SHIPPING#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 0.5
+    },
+    {
+      "category": "SHIPPING#QUALITY",
+      "freq": 1,
+      "prob": 0.5
+    }
+  ],
+  "blackboard": [
+    {
+      "category": "SOFTWARE#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "wi - fi": [
+    {
+      "category": "LAPTOP#CONNECTIVITY",
+      "freq": 1,
+      "prob": 0.5
+    },
+    {
+      "category": "PORTS#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 0.5
+    }
+  ],
+  "mobility": [
+    {
+      "category": "LAPTOP#PORTABILITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "linux machine": [
+    {
+      "category": "LAPTOP#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "lenovo": [
+    {
+      "category": "COMPANY#GENERAL",
+      "freq": 2,
+      "prob": 0.3333
+    },
+    {
+      "category": "LAPTOP#QUALITY",
+      "freq": 1,
+      "prob": 0.1667
+    },
+    {
+      "category": "LAPTOP#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 0.1667
+    }
+  ],
+  "products": [
+    {
+      "category": "LAPTOP#GENERAL",
+      "freq": 3,
+      "prob": 0.75
+    },
+    {
+      "category": "LAPTOP#QUALITY",
+      "freq": 1,
+      "prob": 0.25
+    }
+  ],
+  "number keypad": [
+    {
+      "category": "KEYBOARD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "resolution": [
+    {
+      "category": "DISPLAY#DESIGN_FEATURES",
+      "freq": 4,
+      "prob": 0.5714
+    },
+    {
+      "category": "DISPLAY#GENERAL",
+      "freq": 2,
+      "prob": 0.2857
+    },
+    {
+      "category": "DISPLAY#QUALITY",
+      "freq": 1,
+      "prob": 0.1429
+    }
+  ],
+  "charge cord": [
+    {
+      "category": "POWER_SUPPLY#DESIGN_FEATURES",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "battery capacity": [
+    {
+      "category": "BATTERY#QUALITY",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "mem": [
+    {
+      "category": "MEMORY#USABILITY",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "screed": [
+    {
+      "category": "DISPLAY#USABILITY",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "dvd drive": [
+    {
+      "category": "OPTICAL_DRIVES#USABILITY",
+      "freq": 2,
+      "prob": 0.6667
+    },
+    {
+      "category": "MULTIMEDIA_DEVICES#DESIGN_FEATURES",
+      "freq": 1,
+      "prob": 0.3333
+    }
+  ],
+  "720p screen": [
+    {
+      "category": "DISPLAY#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "charging cable": [
+    {
+      "category": "POWER_SUPPLY#DESIGN_FEATURES",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "computer replacement": [
+    {
+      "category": "LAPTOP#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "sound": [
+    {
+      "category": "MULTIMEDIA_DEVICES#OPERATION_PERFORMANCE",
+      "freq": 8,
+      "prob": 0.5333
+    },
+    {
+      "category": "MULTIMEDIA_DEVICES#GENERAL",
+      "freq": 4,
+      "prob": 0.2667
+    },
+    {
+      "category": "MULTIMEDIA_DEVICES#QUALITY",
+      "freq": 3,
+      "prob": 0.2
+    }
+  ],
+  "integral numeric pad": [
+    {
+      "category": "KEYBOARD#USABILITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "computer with windows 10": [
+    {
+      "category": "OS#GENERAL",
+      "freq": 1,
+      "prob": 0.5
+    },
+    {
+      "category": "LAPTOP#GENERAL",
+      "freq": 1,
+      "prob": 0.5
+    }
+  ],
+  "graphics": [
+    {
+      "category": "GRAPHICS#OPERATION_PERFORMANCE",
+      "freq": 2,
+      "prob": 0.3333
+    },
+    {
+      "category": "GRAPHICS#USABILITY",
+      "freq": 2,
+      "prob": 0.3333
+    },
+    {
+      "category": "DISPLAY#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 0.1667
+    }
+  ],
+  "delivery": [
+    {
+      "category": "SHIPPING#QUALITY",
+      "freq": 2,
+      "prob": 0.5
+    },
+    {
+      "category": "SHIPPING#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 0.25
+    },
+    {
+      "category": "SHIPPING#GENERAL",
+      "freq": 1,
+      "prob": 0.25
+    }
+  ],
+  "lenovo laptop": [
+    {
+      "category": "LAPTOP#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "hdr": [
+    {
+      "category": "HARD_DISC#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "lapto": [
+    {
+      "category": "LAPTOP#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "service": [
+    {
+      "category": "SUPPORT#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "spec": [
+    {
+      "category": "LAPTOP#PRICE",
+      "freq": 1,
+      "prob": 0.5
+    },
+    {
+      "category": "LAPTOP#DESIGN_FEATURES",
+      "freq": 1,
+      "prob": 0.5
+    }
+  ],
+  "lenovo computers": [
+    {
+      "category": "COMPANY#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "photoshop": [
+    {
+      "category": "SOFTWARE#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "service with amazon": [
+    {
+      "category": "SUPPORT#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "lenova laptop": [
+    {
+      "category": "LAPTOP#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "lenova one year warranty": [
+    {
+      "category": "WARRANTY#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "better": [
+    {
+      "category": "COMPANY#DESIGN_FEATURES",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "lenovo laptops": [
+    {
+      "category": "COMPANY#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "lenovo ideapad 320": [
+    {
+      "category": "LAPTOP#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "hd display": [
+    {
+      "category": "DISPLAY#GENERAL",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "boot speed": [
+    {
+      "category": "OS#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "cooling fan": [
+    {
+      "category": "FANS&COOLING#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "storage": [
+    {
+      "category": "HARD_DISC#GENERAL",
+      "freq": 4,
+      "prob": 0.4
+    },
+    {
+      "category": "MEMORY#DESIGN_FEATURES",
+      "freq": 3,
+      "prob": 0.3
+    },
+    {
+      "category": "HARD_DISC#PRICE",
+      "freq": 1,
+      "prob": 0.1
+    }
+  ],
+  "bloatware": [
+    {
+      "category": "SOFTWARE#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "5400rpm hdd": [
+    {
+      "category": "HARD_DISC#PRICE",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "multitasking": [
+    {
+      "category": "LAPTOP#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "ac wireless": [
+    {
+      "category": "PORTS#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "memory ddms": [
+    {
+      "category": "MEMORY#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "nvidia geforce": [
+    {
+      "category": "GRAPHICS#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "brand": [
+    {
+      "category": "COMPANY#GENERAL",
+      "freq": 1,
+      "prob": 0.5
+    },
+    {
+      "category": "LAPTOP#GENERAL",
+      "freq": 1,
+      "prob": 0.5
+    }
+  ],
+  "video": [
+    {
+      "category": "MULTIMEDIA_DEVICES#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "streaming video applications": [
+    {
+      "category": "SOFTWARE#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "customer support rep": [
+    {
+      "category": "SUPPORT#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "programs": [
+    {
+      "category": "SOFTWARE#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "migration": [
+    {
+      "category": "SOFTWARE#DESIGN_FEATURES",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "youtube": [
+    {
+      "category": "SOFTWARE#OPERATION_PERFORMANCE",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "video player": [
+    {
+      "category": "MULTIMEDIA_DEVICES#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "video card": [
+    {
+      "category": "MEMORY#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "samsung ' s warranty": [
+    {
+      "category": "WARRANTY#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "unit": [
+    {
+      "category": "LAPTOP#DESIGN_FEATURES",
+      "freq": 8,
+      "prob": 0.4
+    },
+    {
+      "category": "LAPTOP#OPERATION_PERFORMANCE",
+      "freq": 5,
+      "prob": 0.25
+    },
+    {
+      "category": "LAPTOP#GENERAL",
+      "freq": 5,
+      "prob": 0.25
+    }
+  ],
+  "pro": [
+    {
+      "category": "LAPTOP#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 0.3333
+    },
+    {
+      "category": "FANS&COOLING#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 0.3333
+    },
+    {
+      "category": "LAPTOP#GENERAL",
+      "freq": 1,
+      "prob": 0.3333
+    }
+  ],
+  "pixels": [
+    {
+      "category": "DISPLAY#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "android": [
+    {
+      "category": "SOFTWARE#OPERATION_PERFORMANCE",
+      "freq": 2,
+      "prob": 0.5
+    },
+    {
+      "category": "SOFTWARE#PORTABILITY",
+      "freq": 1,
+      "prob": 0.25
+    },
+    {
+      "category": "SOFTWARE#GENERAL",
+      "freq": 1,
+      "prob": 0.25
+    }
+  ],
+  "qc": [
+    {
+      "category": "COMPANY#QUALITY",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "apple product": [
+    {
+      "category": "SUPPORT#GENERAL",
+      "freq": 1,
+      "prob": 0.5
+    },
+    {
+      "category": "LAPTOP#GENERAL",
+      "freq": 1,
+      "prob": 0.5
+    }
+  ],
+  "keyboards": [
+    {
+      "category": "KEYBOARD#GENERAL",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "warranties": [
+    {
+      "category": "WARRANTY#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "boot": [
+    {
+      "category": "OS#OPERATION_PERFORMANCE",
+      "freq": 2,
+      "prob": 0.6667
+    },
+    {
+      "category": "OS#DESIGN_FEATURES",
+      "freq": 1,
+      "prob": 0.3333
+    }
+  ],
+  "chassis": [
+    {
+      "category": "LAPTOP#DESIGN_FEATURES",
+      "freq": 2,
+      "prob": 0.6667
+    },
+    {
+      "category": "HARDWARE#GENERAL",
+      "freq": 1,
+      "prob": 0.3333
+    }
+  ],
+  "mouse track pad": [
+    {
+      "category": "HARDWARE#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "the quality": [
+    {
+      "category": "LAPTOP#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "samsung tablet": [
+    {
+      "category": "LAPTOP#MISCELLANEOUS",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "playstore": [
+    {
+      "category": "SOFTWARE#USABILITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "designs": [
+    {
+      "category": "SOFTWARE#DESIGN_FEATURES",
+      "freq": 1,
+      "prob": 0.5
+    },
+    {
+      "category": "LAPTOP#DESIGN_FEATURES",
+      "freq": 1,
+      "prob": 0.5
+    }
+  ],
+  "web browsing": [
+    {
+      "category": "SOFTWARE#OPERATION_PERFORMANCE",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "stylus": [
+    {
+      "category": "HARDWARE#OPERATION_PERFORMANCE",
+      "freq": 2,
+      "prob": 0.3333
+    },
+    {
+      "category": "HARDWARE#GENERAL",
+      "freq": 2,
+      "prob": 0.3333
+    },
+    {
+      "category": "HARDWARE#QUALITY",
+      "freq": 2,
+      "prob": 0.3333
+    }
+  ],
+  "android apps": [
+    {
+      "category": "SOFTWARE#OPERATION_PERFORMANCE",
+      "freq": 13,
+      "prob": 0.8125
+    },
+    {
+      "category": "SOFTWARE#USABILITY",
+      "freq": 2,
+      "prob": 0.125
+    },
+    {
+      "category": "SOFTWARE#GENERAL",
+      "freq": 1,
+      "prob": 0.0625
+    }
+  ],
+  "android versions": [
+    {
+      "category": "SOFTWARE#USABILITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "cable": [
+    {
+      "category": "POWER_SUPPLY#OPERATION_PERFORMANCE",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "power led": [
+    {
+      "category": "POWER_SUPPLY#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "metal slab": [
+    {
+      "category": "LAPTOP#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "chromebook specific apps": [
+    {
+      "category": "SOFTWARE#DESIGN_FEATURES",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "google play store apps": [
+    {
+      "category": "SOFTWARE#DESIGN_FEATURES",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "pixel": [
+    {
+      "category": "DISPLAY#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "bluetooth": [
+    {
+      "category": "PORTS#OPERATION_PERFORMANCE",
+      "freq": 2,
+      "prob": 0.4
+    },
+    {
+      "category": "PORTS#GENERAL",
+      "freq": 2,
+      "prob": 0.4
+    },
+    {
+      "category": "MULTIMEDIA_DEVICES#CONNECTIVITY",
+      "freq": 1,
+      "prob": 0.2
+    }
+  ],
+  "samsung products": [
+    {
+      "category": "COMPANY#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "app": [
+    {
+      "category": "SOFTWARE#OPERATION_PERFORMANCE",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "apps": [
+    {
+      "category": "SOFTWARE#OPERATION_PERFORMANCE",
+      "freq": 8,
+      "prob": 0.6667
+    },
+    {
+      "category": "SOFTWARE#USABILITY",
+      "freq": 2,
+      "prob": 0.1667
+    },
+    {
+      "category": "SOFTWARE#DESIGN_FEATURES",
+      "freq": 1,
+      "prob": 0.0833
+    }
+  ],
+  "oem stylus": [
+    {
+      "category": "HARDWARE#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "plastic piece": [
+    {
+      "category": "HARDWARE#DESIGN_FEATURES",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "voltage": [
+    {
+      "category": "PORTS#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "charging port": [
+    {
+      "category": "PORTS#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "usb c": [
+    {
+      "category": "PORTS#GENERAL",
+      "freq": 2,
+      "prob": 0.6667
+    },
+    {
+      "category": "PORTS#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 0.3333
+    }
+  ],
+  "displays": [
+    {
+      "category": "DISPLAY#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "acer display": [
+    {
+      "category": "DISPLAY#DESIGN_FEATURES",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "chrome os devices": [
+    {
+      "category": "MEMORY#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "intel processor": [
+    {
+      "category": "CPU#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "i / o": [
+    {
+      "category": "PORTS#CONNECTIVITY",
+      "freq": 1,
+      "prob": 0.5
+    },
+    {
+      "category": "PORTS#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 0.5
+    }
+  ],
+  "n3160": [
+    {
+      "category": "CPU#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "acer chromebook 14": [
+    {
+      "category": "LAPTOP#GENERAL",
+      "freq": 1,
+      "prob": 0.5
+    },
+    {
+      "category": "LAPTOP#PRICE",
+      "freq": 1,
+      "prob": 0.5
+    }
+  ],
+  "emmc storage": [
+    {
+      "category": "MEMORY#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "app - like extensions": [
+    {
+      "category": "SOFTWARE#USABILITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "hardware specs": [
+    {
+      "category": "HARDWARE#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "mouse area": [
+    {
+      "category": "KEYBOARD#OPERATION_PERFORMANCE",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "keys on the keyboard are": [
+    {
+      "category": "KEYBOARD#DESIGN_FEATURES",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "ips display": [
+    {
+      "category": "DISPLAY#DESIGN_FEATURES",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "mouse": [
+    {
+      "category": "MOUSE#GENERAL",
+      "freq": 3,
+      "prob": 0.5
+    },
+    {
+      "category": "KEYBOARD#OPERATION_PERFORMANCE",
+      "freq": 3,
+      "prob": 0.5
+    }
+  ],
+  "speed": [
+    {
+      "category": "LAPTOP#OPERATION_PERFORMANCE",
+      "freq": 3,
+      "prob": 0.6
+    },
+    {
+      "category": "OS#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 0.2
+    },
+    {
+      "category": "CPU#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 0.2
+    }
+  ],
+  "1080p display": [
+    {
+      "category": "DISPLAY#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "chrome rdp app": [
+    {
+      "category": "SOFTWARE#OPERATION_PERFORMANCE",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "chrome remote desktop": [
+    {
+      "category": "SOFTWARE#USABILITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "power": [
+    {
+      "category": "POWER_SUPPLY#GENERAL",
+      "freq": 2,
+      "prob": 0.5
+    },
+    {
+      "category": "POWER_SUPPLY#OPERATION_PERFORMANCE",
+      "freq": 2,
+      "prob": 0.5
+    }
+  ],
+  "amazon ' s customer service": [
+    {
+      "category": "SUPPORT#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "style": [
+    {
+      "category": "LAPTOP#DESIGN_FEATURES",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "aluminum shell": [
+    {
+      "category": "LAPTOP#DESIGN_FEATURES",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "14 inches monitor": [
+    {
+      "category": "DISPLAY#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "aluminum casing": [
+    {
+      "category": "LAPTOP#DESIGN_FEATURES",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "function keys": [
+    {
+      "category": "KEYBOARD#DESIGN_FEATURES",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "base model": [
+    {
+      "category": "LAPTOP#PRICE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "the new upgrades": [
+    {
+      "category": "SOFTWARE#USABILITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "usb - c": [
+    {
+      "category": "PORTS#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "macbook pros": [
+    {
+      "category": "LAPTOP#PRICE",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "radeon graphics card": [
+    {
+      "category": "GRAPHICS#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "retina display": [
+    {
+      "category": "DISPLAY#GENERAL",
+      "freq": 5,
+      "prob": 0.8333
+    },
+    {
+      "category": "DISPLAY#DESIGN_FEATURES",
+      "freq": 1,
+      "prob": 0.1667
+    }
+  ],
+  "plug": [
+    {
+      "category": "POWER_SUPPLY#GENERAL",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "firewire 800 port": [
+    {
+      "category": "PORTS#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "audio in port": [
+    {
+      "category": "PORTS#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "port": [
+    {
+      "category": "PORTS#DESIGN_FEATURES",
+      "freq": 1,
+      "prob": 0.5
+    },
+    {
+      "category": "PORTS#PORTABILITY",
+      "freq": 1,
+      "prob": 0.5
+    }
+  ],
+  "keyboard keys": [
+    {
+      "category": "KEYBOARD#DESIGN_FEATURES",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "key": [
+    {
+      "category": "KEYBOARD#DESIGN_FEATURES",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "backlighting": [
+    {
+      "category": "KEYBOARD#DESIGN_FEATURES",
+      "freq": 2,
+      "prob": 0.5
+    },
+    {
+      "category": "KEYBOARD#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 0.25
+    },
+    {
+      "category": "KEYBOARD#GENERAL",
+      "freq": 1,
+      "prob": 0.25
+    }
+  ],
+  "click": [
+    {
+      "category": "HARDWARE#DESIGN_FEATURES",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "ac wifi": [
+    {
+      "category": "PORTS#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "machine backups": [
+    {
+      "category": "SOFTWARE#USABILITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "feature": [
+    {
+      "category": "SOFTWARE#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "app store": [
+    {
+      "category": "SOFTWARE#GENERAL",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "continuity feature": [
+    {
+      "category": "SOFTWARE#DESIGN_FEATURES",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "sd port": [
+    {
+      "category": "PORTS#USABILITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "force touch trackpad": [
+    {
+      "category": "HARDWARE#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "outside box": [
+    {
+      "category": "SHIPPING#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "inside box": [
+    {
+      "category": "SHIPPING#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "this unit": [
+    {
+      "category": "LAPTOP#DESIGN_FEATURES",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "macbook": [
+    {
+      "category": "LAPTOP#GENERAL",
+      "freq": 7,
+      "prob": 0.7778
+    },
+    {
+      "category": "LAPTOP#DESIGN_FEATURES",
+      "freq": 1,
+      "prob": 0.1111
+    },
+    {
+      "category": "LAPTOP#CONNECTIVITY",
+      "freq": 1,
+      "prob": 0.1111
+    }
+  ],
+  "boots up": [
+    {
+      "category": "LAPTOP#OPERATION_PERFORMANCE",
+      "freq": 3,
+      "prob": 1.0
+    }
+  ],
+  "apple computers": [
+    {
+      "category": "LAPTOP#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "macbook pro ' s": [
+    {
+      "category": "LAPTOP#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "key board": [
+    {
+      "category": "KEYBOARD#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 0.5
+    },
+    {
+      "category": "KEYBOARD#QUALITY",
+      "freq": 1,
+      "prob": 0.5
+    }
+  ],
+  "mbp": [
+    {
+      "category": "LAPTOP#DESIGN_FEATURES",
+      "freq": 1,
+      "prob": 0.5
+    },
+    {
+      "category": "LAPTOP#QUALITY",
+      "freq": 1,
+      "prob": 0.5
+    }
+  ],
+  "mbp trackpad": [
+    {
+      "category": "KEYBOARD#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "google docs / drive": [
+    {
+      "category": "SOFTWARE#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "adobe apps": [
+    {
+      "category": "SOFTWARE#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "apple": [
+    {
+      "category": "COMPANY#GENERAL",
+      "freq": 11,
+      "prob": 0.7857
+    },
+    {
+      "category": "SUPPORT#QUALITY",
+      "freq": 1,
+      "prob": 0.0714
+    },
+    {
+      "category": "COMPANY#QUALITY",
+      "freq": 1,
+      "prob": 0.0714
+    }
+  ],
+  "iphone / mbp integration": [
+    {
+      "category": "LAPTOP#DESIGN_FEATURES",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "airdrop": [
+    {
+      "category": "SOFTWARE#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "dent": [
+    {
+      "category": "LAPTOP#DESIGN_FEATURES",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "m370x": [
+    {
+      "category": "GRAPHICS#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "mac os x": [
+    {
+      "category": "OS#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "mac": [
+    {
+      "category": "LAPTOP#GENERAL",
+      "freq": 8,
+      "prob": 0.6154
+    },
+    {
+      "category": "LAPTOP#OPERATION_PERFORMANCE",
+      "freq": 3,
+      "prob": 0.2308
+    },
+    {
+      "category": "LAPTOP#DESIGN_FEATURES",
+      "freq": 1,
+      "prob": 0.0769
+    }
+  ],
+  "apple products": [
+    {
+      "category": "COMPANY#PRICE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "size of the laptop": [
+    {
+      "category": "LAPTOP#DESIGN_FEATURES",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "pro model": [
+    {
+      "category": "LAPTOP#DESIGN_FEATURES",
+      "freq": 2,
+      "prob": 0.6667
+    },
+    {
+      "category": "LAPTOP#PORTABILITY",
+      "freq": 1,
+      "prob": 0.3333
+    }
+  ],
+  "force click trackpad": [
+    {
+      "category": "KEYBOARD#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "button": [
+    {
+      "category": "KEYBOARD#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "mac pro": [
+    {
+      "category": "LAPTOP#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "macpro": [
+    {
+      "category": "LAPTOP#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "retina": [
+    {
+      "category": "DISPLAY#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "connection cables": [
+    {
+      "category": "PORTS#QUALITY",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "mac book pro": [
+    {
+      "category": "LAPTOP#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "compatibility": [
+    {
+      "category": "LAPTOP#USABILITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "macbook pro": [
+    {
+      "category": "LAPTOP#GENERAL",
+      "freq": 2,
+      "prob": 0.6667
+    },
+    {
+      "category": "LAPTOP#QUALITY",
+      "freq": 1,
+      "prob": 0.3333
+    }
+  ],
+  "condition": [
+    {
+      "category": "LAPTOP#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "retina screen": [
+    {
+      "category": "DISPLAY#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 0.5
+    },
+    {
+      "category": "DISPLAY#QUALITY",
+      "freq": 1,
+      "prob": 0.5
+    }
+  ],
+  "itunes match": [
+    {
+      "category": "SOFTWARE#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "screen display": [
+    {
+      "category": "DISPLAY#GENERAL",
+      "freq": 2,
+      "prob": 0.6667
+    },
+    {
+      "category": "DISPLAY#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 0.3333
+    }
+  ],
+  "mac os": [
+    {
+      "category": "OS#DESIGN_FEATURES",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "display clarity": [
+    {
+      "category": "DISPLAY#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "seller": [
+    {
+      "category": "SUPPORT#GENERAL",
+      "freq": 3,
+      "prob": 0.75
+    },
+    {
+      "category": "SUPPORT#QUALITY",
+      "freq": 1,
+      "prob": 0.25
+    }
+  ],
+  "rig": [
+    {
+      "category": "LAPTOP#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "pairing bluetooth": [
+    {
+      "category": "PORTS#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "this laptop": [
+    {
+      "category": "LAPTOP#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "mac laptops": [
+    {
+      "category": "LAPTOP#OPERATION_PERFORMANCE",
+      "freq": 2,
+      "prob": 0.5
+    },
+    {
+      "category": "LAPTOP#GENERAL",
+      "freq": 1,
+      "prob": 0.25
+    },
+    {
+      "category": "LAPTOP#DESIGN_FEATURES",
+      "freq": 1,
+      "prob": 0.25
+    }
+  ],
+  "works": [
+    {
+      "category": "LAPTOP#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "flash memory": [
+    {
+      "category": "MEMORY#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "wireless mouse": [
+    {
+      "category": "KEYBOARD#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "chrome flipbook": [
+    {
+      "category": "LAPTOP#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "blue mail email app": [
+    {
+      "category": "SOFTWARE#USABILITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "desktop": [
+    {
+      "category": "LAPTOP#MISCELLANEOUS",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "hotkeys": [
+    {
+      "category": "KEYBOARD#USABILITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "gizmo": [
+    {
+      "category": "LAPTOP#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "pc": [
+    {
+      "category": "LAPTOP#GENERAL",
+      "freq": 2,
+      "prob": 0.5
+    },
+    {
+      "category": "LAPTOP#PORTABILITY",
+      "freq": 1,
+      "prob": 0.25
+    },
+    {
+      "category": "LAPTOP#USABILITY",
+      "freq": 1,
+      "prob": 0.25
+    }
+  ],
+  "hdmi": [
+    {
+      "category": "PORTS#DESIGN_FEATURES",
+      "freq": 1,
+      "prob": 0.5
+    },
+    {
+      "category": "PORTS#PORTABILITY",
+      "freq": 1,
+      "prob": 0.5
+    }
+  ],
+  "r11": [
+    {
+      "category": "LAPTOP#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "memory card": [
+    {
+      "category": "MEMORY#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "google suite": [
+    {
+      "category": "SOFTWARE#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "mouse pad": [
+    {
+      "category": "KEYBOARD#OPERATION_PERFORMANCE",
+      "freq": 3,
+      "prob": 0.6
+    },
+    {
+      "category": "KEYBOARD#QUALITY",
+      "freq": 1,
+      "prob": 0.2
+    },
+    {
+      "category": "HARDWARE#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 0.2
+    }
+  ],
+  "deal": [
+    {
+      "category": "LAPTOP#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "tracking pad": [
+    {
+      "category": "HARDWARE#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "left side speaker": [
+    {
+      "category": "MULTIMEDIA_DEVICES#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "thunderbolt ports": [
+    {
+      "category": "PORTS#DESIGN_FEATURES",
+      "freq": 1,
+      "prob": 0.5
+    },
+    {
+      "category": "PORTS#USABILITY",
+      "freq": 1,
+      "prob": 0.5
+    }
+  ],
+  "anti - reflective coating": [
+    {
+      "category": "LAPTOP#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "apple store": [
+    {
+      "category": "SUPPORT#PRICE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "aesthetics": [
+    {
+      "category": "LAPTOP#DESIGN_FEATURES",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "components": [
+    {
+      "category": "LAPTOP#PRICE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "service location": [
+    {
+      "category": "SUPPORT#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "pro computer": [
+    {
+      "category": "LAPTOP#DESIGN_FEATURES",
+      "freq": 1,
+      "prob": 0.5
+    },
+    {
+      "category": "LAPTOP#PORTABILITY",
+      "freq": 1,
+      "prob": 0.5
+    }
+  ],
+  "ui": [
+    {
+      "category": "SOFTWARE#DESIGN_FEATURES",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "keyboard case": [
+    {
+      "category": "KEYBOARD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "keyboard cover": [
+    {
+      "category": "KEYBOARD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "asus chromebook": [
+    {
+      "category": "LAPTOP#GENERAL",
+      "freq": 7,
+      "prob": 0.7
+    },
+    {
+      "category": "LAPTOP#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 0.1
+    },
+    {
+      "category": "LAPTOP#QUALITY",
+      "freq": 1,
+      "prob": 0.1
+    }
+  ],
+  "asus chromebooks": [
+    {
+      "category": "LAPTOP#GENERAL",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "motherboard": [
+    {
+      "category": "MOTHERBOARD#QUALITY",
+      "freq": 1,
+      "prob": 0.5
+    },
+    {
+      "category": "MOTHERBOARD#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 0.5
+    }
+  ],
+  "android nougat": [
+    {
+      "category": "OS#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "stock video player": [
+    {
+      "category": "SOFTWARE#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "vlc app": [
+    {
+      "category": "SOFTWARE#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "play access": [
+    {
+      "category": "SOFTWARE#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "c302": [
+    {
+      "category": "LAPTOP#GENERAL",
+      "freq": 7,
+      "prob": 0.5385
+    },
+    {
+      "category": "LAPTOP#DESIGN_FEATURES",
+      "freq": 5,
+      "prob": 0.3846
+    },
+    {
+      "category": "FANS&COOLING#QUALITY",
+      "freq": 1,
+      "prob": 0.0769
+    }
+  ],
+  "android / play rollout": [
+    {
+      "category": "SOFTWARE#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "builds": [
+    {
+      "category": "LAPTOP#DESIGN_FEATURES",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "keyboard dock": [
+    {
+      "category": "KEYBOARD#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "asus c302": [
+    {
+      "category": "LAPTOP#GENERAL",
+      "freq": 5,
+      "prob": 0.625
+    },
+    {
+      "category": "LAPTOP#DESIGN_FEATURES",
+      "freq": 2,
+      "prob": 0.25
+    },
+    {
+      "category": "LAPTOP#USABILITY",
+      "freq": 1,
+      "prob": 0.125
+    }
+  ],
+  "m3 processor": [
+    {
+      "category": "CPU#OPERATION_PERFORMANCE",
+      "freq": 2,
+      "prob": 0.4
+    },
+    {
+      "category": "CPU#GENERAL",
+      "freq": 2,
+      "prob": 0.4
+    },
+    {
+      "category": "CPU#QUALITY",
+      "freq": 1,
+      "prob": 0.2
+    }
+  ],
+  "chrome tabs / apps": [
+    {
+      "category": "SOFTWARE#OPERATION_PERFORMANCE",
+      "freq": 2,
+      "prob": 0.5
+    },
+    {
+      "category": "SOFTWARE#USABILITY",
+      "freq": 2,
+      "prob": 0.5
+    }
+  ],
+  "jstorrent": [
+    {
+      "category": "SOFTWARE#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "android support": [
+    {
+      "category": "SUPPORT#GENERAL",
+      "freq": 1,
+      "prob": 0.5
+    },
+    {
+      "category": "SOFTWARE#GENERAL",
+      "freq": 1,
+      "prob": 0.5
+    }
+  ],
+  "asus tech support": [
+    {
+      "category": "SUPPORT#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "machinery": [
+    {
+      "category": "LAPTOP#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "graphics card": [
+    {
+      "category": "GRAPHICS#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "google ' s own services": [
+    {
+      "category": "SOFTWARE#DESIGN_FEATURES",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "fast charger": [
+    {
+      "category": "POWER_SUPPLY#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "charging": [
+    {
+      "category": "POWER_SUPPLY#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "wifi was": [
+    {
+      "category": "PORTS#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "linux": [
+    {
+      "category": "OS#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "audio drivers": [
+    {
+      "category": "SOFTWARE#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "customer service and support": [
+    {
+      "category": "SUPPORT#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "vlc media player": [
+    {
+      "category": "SOFTWARE#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "amazon customer service": [
+    {
+      "category": "SUPPORT#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "a key": [
+    {
+      "category": "KEYBOARD#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "chrome computer": [
+    {
+      "category": "LAPTOP#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "audio out": [
+    {
+      "category": "MULTIMEDIA_DEVICES#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "warranty support": [
+    {
+      "category": "SUPPORT#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "power adapter / charger": [
+    {
+      "category": "POWER_SUPPLY#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "online support": [
+    {
+      "category": "SUPPORT#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "space bar": [
+    {
+      "category": "KEYBOARD#QUALITY",
+      "freq": 1,
+      "prob": 0.5
+    },
+    {
+      "category": "KEYBOARD#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 0.5
+    }
+  ],
+  "amazon prime videos and gogo": [
+    {
+      "category": "SOFTWARE#USABILITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "home automation apps": [
+    {
+      "category": "SOFTWARE#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "edges": [
+    {
+      "category": "HARDWARE#DESIGN_FEATURES",
+      "freq": 1,
+      "prob": 0.5
+    },
+    {
+      "category": "LAPTOP#DESIGN_FEATURES",
+      "freq": 1,
+      "prob": 0.5
+    }
+  ],
+  "tablet mode": [
+    {
+      "category": "LAPTOP#DESIGN_FEATURES",
+      "freq": 2,
+      "prob": 0.25
+    },
+    {
+      "category": "LAPTOP#GENERAL",
+      "freq": 2,
+      "prob": 0.25
+    },
+    {
+      "category": "LAPTOP#OPERATION_PERFORMANCE",
+      "freq": 2,
+      "prob": 0.25
+    }
+  ],
+  "tablet / computer with streaming": [
+    {
+      "category": "LAPTOP#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "netflix": [
+    {
+      "category": "SOFTWARE#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 0.5
+    },
+    {
+      "category": "SOFTWARE#GENERAL",
+      "freq": 1,
+      "prob": 0.5
+    }
+  ],
+  "hulu seem": [
+    {
+      "category": "SOFTWARE#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "amazon prime": [
+    {
+      "category": "SOFTWARE#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "xfinity stream": [
+    {
+      "category": "SOFTWARE#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "asus customer support": [
+    {
+      "category": "SUPPORT#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "customer support": [
+    {
+      "category": "SUPPORT#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "hinge": [
+    {
+      "category": "HARDWARE#QUALITY",
+      "freq": 2,
+      "prob": 0.5
+    },
+    {
+      "category": "LAPTOP#QUALITY",
+      "freq": 2,
+      "prob": 0.5
+    }
+  ],
+  "warranty service": [
+    {
+      "category": "WARRANTY#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "cursor": [
+    {
+      "category": "KEYBOARD#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "wifi card": [
+    {
+      "category": "HARDWARE#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "wifi connectivity": [
+    {
+      "category": "PORTS#CONNECTIVITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "asus unit": [
+    {
+      "category": "LAPTOP#GENERAL",
+      "freq": 1,
+      "prob": 0.5
+    },
+    {
+      "category": "LAPTOP#QUALITY",
+      "freq": 1,
+      "prob": 0.5
+    }
+  ],
+  "app game": [
+    {
+      "category": "SOFTWARE#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "google play store": [
+    {
+      "category": "SOFTWARE#USABILITY",
+      "freq": 1,
+      "prob": 0.3333
+    },
+    {
+      "category": "SOFTWARE#GENERAL",
+      "freq": 1,
+      "prob": 0.3333
+    },
+    {
+      "category": "SOFTWARE#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 0.3333
+    }
+  ],
+  "google ' s half baked sustem": [
+    {
+      "category": "OS#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "look": [
+    {
+      "category": "LAPTOP#DESIGN_FEATURES",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "specific unit": [
+    {
+      "category": "LAPTOP#QUALITY",
+      "freq": 1,
+      "prob": 0.5
+    },
+    {
+      "category": "LAPTOP#PRICE",
+      "freq": 1,
+      "prob": 0.5
+    }
+  ],
+  "scaling": [
+    {
+      "category": "SOFTWARE#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "colors": [
+    {
+      "category": "DISPLAY#GENERAL",
+      "freq": 1,
+      "prob": 0.5
+    },
+    {
+      "category": "DISPLAY#DESIGN_FEATURES",
+      "freq": 1,
+      "prob": 0.5
+    }
+  ],
+  "app and os update download speeds": [
+    {
+      "category": "LAPTOP#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "side speakers": [
+    {
+      "category": "MULTIMEDIA_DEVICES#DESIGN_FEATURES",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "sound volume": [
+    {
+      "category": "MULTIMEDIA_DEVICES#OPERATION_PERFORMANCE",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "usb - c ports": [
+    {
+      "category": "PORTS#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 0.5
+    },
+    {
+      "category": "PORTS#GENERAL",
+      "freq": 1,
+      "prob": 0.5
+    }
+  ],
+  "play store": [
+    {
+      "category": "SOFTWARE#GENERAL",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "some apps": [
+    {
+      "category": "SOFTWARE#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "screen ratio": [
+    {
+      "category": "DISPLAY#GENERAL",
+      "freq": 2,
+      "prob": 0.6667
+    },
+    {
+      "category": "DISPLAY#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 0.3333
+    }
+  ],
+  "rma process": [
+    {
+      "category": "HARDWARE#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "amazon prime video player": [
+    {
+      "category": "SOFTWARE#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "volume consistency": [
+    {
+      "category": "MULTIMEDIA_DEVICES#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "aluminum body": [
+    {
+      "category": "HARDWARE#DESIGN_FEATURES",
+      "freq": 3,
+      "prob": 1.0
+    }
+  ],
+  "exterior": [
+    {
+      "category": "HARDWARE#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "google play support": [
+    {
+      "category": "SUPPORT#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "headphone jack": [
+    {
+      "category": "MULTIMEDIA_DEVICES#GENERAL",
+      "freq": 1,
+      "prob": 0.5
+    },
+    {
+      "category": "MULTIMEDIA_DEVICES#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 0.5
+    }
+  ],
+  "cameras": [
+    {
+      "category": "MULTIMEDIA_DEVICES#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "guest account": [
+    {
+      "category": "SOFTWARE#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "core m3": [
+    {
+      "category": "CPU#OPERATION_PERFORMANCE",
+      "freq": 3,
+      "prob": 1.0
+    }
+  ],
+  "batterly life": [
+    {
+      "category": "BATTERY#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "keyboard output": [
+    {
+      "category": "KEYBOARD#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "equipment": [
+    {
+      "category": "POWER_SUPPLY#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 0.5
+    },
+    {
+      "category": "LAPTOP#PRICE",
+      "freq": 1,
+      "prob": 0.5
+    }
+  ],
+  "manufacturing": [
+    {
+      "category": "LAPTOP#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "tech support": [
+    {
+      "category": "SUPPORT#GENERAL",
+      "freq": 4,
+      "prob": 0.8
+    },
+    {
+      "category": "SUPPORT#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 0.2
+    }
+  ],
+  "wifi radio": [
+    {
+      "category": "PORTS#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "power _ supply failed": [
+    {
+      "category": "POWER_SUPPLY#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "units": [
+    {
+      "category": "LAPTOP#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "right arrow key": [
+    {
+      "category": "KEYBOARD#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "display glass": [
+    {
+      "category": "DISPLAY#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "gpu": [
+    {
+      "category": "GRAPHICS#OPERATION_PERFORMANCE",
+      "freq": 2,
+      "prob": 0.6667
+    },
+    {
+      "category": "GRAPHICS#GENERAL",
+      "freq": 1,
+      "prob": 0.3333
+    }
+  ],
+  "capacitor": [
+    {
+      "category": "POWER_SUPPLY#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "conductor": [
+    {
+      "category": "POWER_SUPPLY#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "steelsteries keyboard": [
+    {
+      "category": "KEYBOARD#GENERAL",
+      "freq": 1,
+      "prob": 0.5
+    },
+    {
+      "category": "KEYBOARD#DESIGN_FEATURES",
+      "freq": 1,
+      "prob": 0.5
+    }
+  ],
+  "msi software": [
+    {
+      "category": "SOFTWARE#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "burnrecovery": [
+    {
+      "category": "SOFTWARE#USABILITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "realtek audio drivers": [
+    {
+      "category": "SOFTWARE#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "msi mobo": [
+    {
+      "category": "LAPTOP#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "msi": [
+    {
+      "category": "COMPANY#GENERAL",
+      "freq": 2,
+      "prob": 0.5
+    },
+    {
+      "category": "MOTHERBOARD#QUALITY",
+      "freq": 1,
+      "prob": 0.25
+    },
+    {
+      "category": "LAPTOP#GENERAL",
+      "freq": 1,
+      "prob": 0.25
+    }
+  ],
+  "hard drive": [
+    {
+      "category": "HARD_DISC#OPERATION_PERFORMANCE",
+      "freq": 5,
+      "prob": 0.5556
+    },
+    {
+      "category": "SOFTWARE#OPERATION_PERFORMANCE",
+      "freq": 2,
+      "prob": 0.2222
+    },
+    {
+      "category": "HARD_DISC#GENERAL",
+      "freq": 1,
+      "prob": 0.1111
+    }
+  ],
+  "msi laptop": [
+    {
+      "category": "COMPANY#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "temperatures": [
+    {
+      "category": "LAPTOP#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "responsiveness of the system": [
+    {
+      "category": "OS#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "intel rst driver": [
+    {
+      "category": "SOFTWARE#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "msi dragon center (": [
+    {
+      "category": "SOFTWARE#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "driver installer": [
+    {
+      "category": "SOFTWARE#DESIGN_FEATURES",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "drivers": [
+    {
+      "category": "SOFTWARE#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "8 gigs of ram": [
+    {
+      "category": "MEMORY#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "msi product": [
+    {
+      "category": "LAPTOP#GENERAL",
+      "freq": 1,
+      "prob": 0.5
+    },
+    {
+      "category": "COMPANY#GENERAL",
+      "freq": 1,
+      "prob": 0.5
+    }
+  ],
+  "keyboard / mousepad": [
+    {
+      "category": "HARDWARE#USABILITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "description": [
+    {
+      "category": "LAPTOP#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "ram not": [
+    {
+      "category": "MEMORY#DESIGN_FEATURES",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "memory availability": [
+    {
+      "category": "MEMORY#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "responses": [
+    {
+      "category": "SUPPORT#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "keyboard layout is": [
+    {
+      "category": "KEYBOARD#DESIGN_FEATURES",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "cooler boost button": [
+    {
+      "category": "FANS&COOLING#DESIGN_FEATURES",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "fan placement": [
+    {
+      "category": "FANS&COOLING#DESIGN_FEATURES",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "system 32": [
+    {
+      "category": "OS#OPERATION_PERFORMANCE",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "computer ' s hardware": [
+    {
+      "category": "HARDWARE#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "materials": [
+    {
+      "category": "LAPTOP#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "mid - tier performance gaming laptop": [
+    {
+      "category": "LAPTOP#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "msi tech support": [
+    {
+      "category": "SUPPORT#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "gaming computer": [
+    {
+      "category": "LAPTOP#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 0.5
+    },
+    {
+      "category": "LAPTOP#GENERAL",
+      "freq": 1,
+      "prob": 0.5
+    }
+  ],
+  "support": [
+    {
+      "category": "SUPPORT#QUALITY",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "optane drive": [
+    {
+      "category": "GRAPHICS#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "msi ' s customer support": [
+    {
+      "category": "SUPPORT#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "port options": [
+    {
+      "category": "PORTS#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "picture quality": [
+    {
+      "category": "DISPLAY#DESIGN_FEATURES",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "led lights": [
+    {
+      "category": "DISPLAY#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "game card": [
+    {
+      "category": "SOFTWARE#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "search bar": [
+    {
+      "category": "SOFTWARE#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "bios": [
+    {
+      "category": "SOFTWARE#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "inside": [
+    {
+      "category": "LAPTOP#DESIGN_FEATURES",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "quality control": [
+    {
+      "category": "LAPTOP#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "harddrive activity": [
+    {
+      "category": "HARD_DISC#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "gaming labtop": [
+    {
+      "category": "LAPTOP#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "battery life on the laptop": [
+    {
+      "category": "BATTERY#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "products from this company": [
+    {
+      "category": "LAPTOP#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "internet": [
+    {
+      "category": "LAPTOP#CONNECTIVITY",
+      "freq": 1,
+      "prob": 0.3333
+    },
+    {
+      "category": "PORTS#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 0.3333
+    },
+    {
+      "category": "PORTS#USABILITY",
+      "freq": 1,
+      "prob": 0.3333
+    }
+  ],
+  "colour": [
+    {
+      "category": "DISPLAY#DESIGN_FEATURES",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "fingerprint sensor": [
+    {
+      "category": "HARDWARE#USABILITY",
+      "freq": 1,
+      "prob": 0.5
+    },
+    {
+      "category": "HARDWARE#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 0.5
+    }
+  ],
+  "delete button": [
+    {
+      "category": "KEYBOARD#DESIGN_FEATURES",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "ips screen": [
+    {
+      "category": "DISPLAY#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "keyboard flex": [
+    {
+      "category": "KEYBOARD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "8th gen intel core": [
+    {
+      "category": "CPU#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "contrast": [
+    {
+      "category": "DISPLAY#DESIGN_FEATURES",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "cd / dvd reader": [
+    {
+      "category": "OPTICAL_DRIVES#DESIGN_FEATURES",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "internal graphics": [
+    {
+      "category": "GRAPHICS#DESIGN_FEATURES",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "1tb included drive": [
+    {
+      "category": "HARD_DISC#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "processing power": [
+    {
+      "category": "CPU#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "gaming laptop": [
+    {
+      "category": "LAPTOP#PRICE",
+      "freq": 1,
+      "prob": 0.3333
+    },
+    {
+      "category": "LAPTOP#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 0.3333
+    },
+    {
+      "category": "LAPTOP#GENERAL",
+      "freq": 1,
+      "prob": 0.3333
+    }
+  ],
+  "overheating": [
+    {
+      "category": "LAPTOP#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "weight": [
+    {
+      "category": "LAPTOP#DESIGN_FEATURES",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "graphic chip": [
+    {
+      "category": "GRAPHICS#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "finger print reader": [
+    {
+      "category": "HARDWARE#DESIGN_FEATURES",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "laptops": [
+    {
+      "category": "LAPTOP#GENERAL",
+      "freq": 5,
+      "prob": 1.0
+    }
+  ],
+  "support website": [
+    {
+      "category": "SUPPORT#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "screen color": [
+    {
+      "category": "DISPLAY#DESIGN_FEATURES",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "power _ supply is": [
+    {
+      "category": "POWER_SUPPLY#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "processer": [
+    {
+      "category": "CPU#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "edge": [
+    {
+      "category": "HARDWARE#DESIGN_FEATURES",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "8th gen i5": [
+    {
+      "category": "CPU#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "wireless": [
+    {
+      "category": "PORTS#CONNECTIVITY",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "hdmi port on my chromebook": [
+    {
+      "category": "PORTS#CONNECTIVITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "manufactures": [
+    {
+      "category": "COMPANY#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "build - quality": [
+    {
+      "category": "LAPTOP#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "battery - life": [
+    {
+      "category": "BATTERY#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "web browser": [
+    {
+      "category": "SOFTWARE#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "acer chromebook": [
+    {
+      "category": "LAPTOP#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "acer warranty": [
+    {
+      "category": "WARRANTY#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "acer trackpads": [
+    {
+      "category": "HARDWARE#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "crap": [
+    {
+      "category": "LAPTOP#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "technical support": [
+    {
+      "category": "SUPPORT#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "trash": [
+    {
+      "category": "LAPTOP#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "quality build": [
+    {
+      "category": "LAPTOP#QUALITY",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "quality support": [
+    {
+      "category": "SUPPORT#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "dud": [
+    {
+      "category": "LAPTOP#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "usb ports": [
+    {
+      "category": "PORTS#OPERATION_PERFORMANCE",
+      "freq": 2,
+      "prob": 0.6667
+    },
+    {
+      "category": "PORTS#USABILITY",
+      "freq": 1,
+      "prob": 0.3333
+    }
+  ],
+  "sd card slot": [
+    {
+      "category": "PORTS#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "wireless radio in this chromebook": [
+    {
+      "category": "MULTIMEDIA_DEVICES#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "acer products": [
+    {
+      "category": "LAPTOP#GENERAL",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "word on line": [
+    {
+      "category": "SOFTWARE#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "acer ' s customer service": [
+    {
+      "category": "SUPPORT#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "boot times": [
+    {
+      "category": "OS#OPERATION_PERFORMANCE",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "wireless signals": [
+    {
+      "category": "LAPTOP#CONNECTIVITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "curser / track pad": [
+    {
+      "category": "HARDWARE#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "wix": [
+    {
+      "category": "SOFTWARE#USABILITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "display driver": [
+    {
+      "category": "DISPLAY#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "picture": [
+    {
+      "category": "DISPLAY#QUALITY",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "back - lit keyboard": [
+    {
+      "category": "KEYBOARD#GENERAL",
+      "freq": 1,
+      "prob": 0.3333
+    },
+    {
+      "category": "KEYBOARD#USABILITY",
+      "freq": 1,
+      "prob": 0.3333
+    },
+    {
+      "category": "KEYBOARD#DESIGN_FEATURES",
+      "freq": 1,
+      "prob": 0.3333
+    }
+  ],
+  "internet download speed with the acer": [
+    {
+      "category": "PORTS#CONNECTIVITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "computer ' s dedicated video card": [
+    {
+      "category": "MULTIMEDIA_DEVICES#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "hdmi out port": [
+    {
+      "category": "PORTS#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "acer tech support": [
+    {
+      "category": "SUPPORT#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "hardware support": [
+    {
+      "category": "SUPPORT#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "laptop ' s construction": [
+    {
+      "category": "LAPTOP#DESIGN_FEATURES",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "back case": [
+    {
+      "category": "LAPTOP#DESIGN_FEATURES",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "re - set button": [
+    {
+      "category": "HARDWARE#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "laptop build": [
+    {
+      "category": "LAPTOP#QUALITY",
+      "freq": 2,
+      "prob": 0.6667
+    },
+    {
+      "category": "LAPTOP#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 0.3333
+    }
+  ],
+  "machine ,": [
+    {
+      "category": "LAPTOP#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "better life": [
+    {
+      "category": "BATTERY#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "cover / lid": [
+    {
+      "category": "HARDWARE#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "pointer": [
+    {
+      "category": "Out_Of_Scope#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "keyboard lighting": [
+    {
+      "category": "KEYBOARD#DESIGN_FEATURES",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "acer computer": [
+    {
+      "category": "LAPTOP#USABILITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "apple support": [
+    {
+      "category": "SUPPORT#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "acer garbage": [
+    {
+      "category": "LAPTOP#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "keyboard construction": [
+    {
+      "category": "KEYBOARD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "blue screen": [
+    {
+      "category": "LAPTOP#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "bluetooth speakers": [
+    {
+      "category": "MULTIMEDIA_DEVICES#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "laptop ' s cpu": [
+    {
+      "category": "CPU#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "starts up": [
+    {
+      "category": "LAPTOP#OPERATION_PERFORMANCE",
+      "freq": 3,
+      "prob": 0.6
+    },
+    {
+      "category": "OS#OPERATION_PERFORMANCE",
+      "freq": 2,
+      "prob": 0.4
+    }
+  ],
+  "laptop material": [
+    {
+      "category": "LAPTOP#DESIGN_FEATURES",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "speed fast": [
+    {
+      "category": "LAPTOP#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "audio for this laptop": [
+    {
+      "category": "MULTIMEDIA_DEVICES#DESIGN_FEATURES",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "laptop ' s tocuhpad": [
+    {
+      "category": "HARDWARE#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "blank screen": [
+    {
+      "category": "LAPTOP#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "flex": [
+    {
+      "category": "LAPTOP#DESIGN_FEATURES",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "fingerprint reader": [
+    {
+      "category": "HARDWARE#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "screen looks": [
+    {
+      "category": "DISPLAY#DESIGN_FEATURES",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "windows": [
+    {
+      "category": "OS#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "junky": [
+    {
+      "category": "LAPTOP#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "sound went": [
+    {
+      "category": "MULTIMEDIA_DEVICES#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "laptop screen": [
+    {
+      "category": "DISPLAY#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "light bleed": [
+    {
+      "category": "DISPLAY#OPERATION_PERFORMANCE",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "specs for this computer": [
+    {
+      "category": "LAPTOP#DESIGN_FEATURES",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "power plug": [
+    {
+      "category": "POWER_SUPPLY#CONNECTIVITY",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "vivobook f510ua": [
+    {
+      "category": "LAPTOP#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "sound of speakers": [
+    {
+      "category": "MULTIMEDIA_DEVICES#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "trackpad sensitivity": [
+    {
+      "category": "HARDWARE#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "win 8": [
+    {
+      "category": "OS#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "surface texture of the case": [
+    {
+      "category": "LAPTOP#DESIGN_FEATURES",
+      "freq": 1,
+      "prob": 0.5
+    },
+    {
+      "category": "LAPTOP#USABILITY",
+      "freq": 1,
+      "prob": 0.5
+    }
+  ],
+  "surface": [
+    {
+      "category": "DISPLAY#DESIGN_FEATURES",
+      "freq": 4,
+      "prob": 1.0
+    }
+  ],
+  "ui elements": [
+    {
+      "category": "OS#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "asus c302ca": [
+    {
+      "category": "LAPTOP#GENERAL",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "boot time": [
+    {
+      "category": "OS#QUALITY",
+      "freq": 2,
+      "prob": 0.6667
+    },
+    {
+      "category": "OS#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 0.3333
+    }
+  ],
+  "sleep time": [
+    {
+      "category": "OS#QUALITY",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "wake time": [
+    {
+      "category": "OS#QUALITY",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "system settings": [
+    {
+      "category": "OS#DESIGN_FEATURES",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "desktop / application options": [
+    {
+      "category": "SOFTWARE#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "stock aluminum case": [
+    {
+      "category": "LAPTOP#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "trackpads": [
+    {
+      "category": "HARDWARE#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "usb - c adaptor": [
+    {
+      "category": "PORTS#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "arm processors": [
+    {
+      "category": "CPU#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "web pages": [
+    {
+      "category": "SOFTWARE#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "default scaling": [
+    {
+      "category": "DISPLAY#OPERATION_PERFORMANCE",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "brightness": [
+    {
+      "category": "DISPLAY#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "clarity": [
+    {
+      "category": "DISPLAY#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "microsd slot": [
+    {
+      "category": "PORTS#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "flip 2": [
+    {
+      "category": "LAPTOP#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "tablet device": [
+    {
+      "category": "LAPTOP#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "asus flip c302": [
+    {
+      "category": "LAPTOP#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "backlit": [
+    {
+      "category": "KEYBOARD#GENERAL",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "hinges": [
+    {
+      "category": "HARDWARE#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "aluminium case": [
+    {
+      "category": "LAPTOP#QUALITY",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "side mounted speakers": [
+    {
+      "category": "MULTIMEDIA_DEVICES#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "key travel": [
+    {
+      "category": "KEYBOARD#OPERATION_PERFORMANCE",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "aluminum build": [
+    {
+      "category": "LAPTOP#QUALITY",
+      "freq": 3,
+      "prob": 1.0
+    }
+  ],
+  "screen brightness": [
+    {
+      "category": "DISPLAY#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "this": [
+    {
+      "category": "LAPTOP#PORTABILITY",
+      "freq": 1,
+      "prob": 0.5
+    },
+    {
+      "category": "LAPTOP#GENERAL",
+      "freq": 1,
+      "prob": 0.5
+    }
+  ],
+  "office 365": [
+    {
+      "category": "SOFTWARE#DESIGN_FEATURES",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "charged time": [
+    {
+      "category": "POWER_SUPPLY#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "speaker volume": [
+    {
+      "category": "MULTIMEDIA_DEVICES#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "quality of sound": [
+    {
+      "category": "MULTIMEDIA_DEVICES#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "customer / warranty service": [
+    {
+      "category": "SUPPORT#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "layout": [
+    {
+      "category": "KEYBOARD#OPERATION_PERFORMANCE",
+      "freq": 2,
+      "prob": 0.6667
+    },
+    {
+      "category": "LAPTOP#DESIGN_FEATURES",
+      "freq": 1,
+      "prob": 0.3333
+    }
+  ],
+  "asus flip": [
+    {
+      "category": "LAPTOP#GENERAL",
+      "freq": 4,
+      "prob": 1.0
+    }
+  ],
+  "android app": [
+    {
+      "category": "SOFTWARE#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "product build": [
+    {
+      "category": "LAPTOP#DESIGN_FEATURES",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "metal case": [
+    {
+      "category": "LAPTOP#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "fit": [
+    {
+      "category": "LAPTOP#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "finish": [
+    {
+      "category": "LAPTOP#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "360 - degree hinges": [
+    {
+      "category": "LAPTOP#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "guy": [
+    {
+      "category": "LAPTOP#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 0.5
+    },
+    {
+      "category": "LAPTOP#GENERAL",
+      "freq": 1,
+      "prob": 0.5
+    }
+  ],
+  "color spread": [
+    {
+      "category": "DISPLAY#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "m5": [
+    {
+      "category": "CPU#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "built": [
+    {
+      "category": "LAPTOP#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "backlit keys": [
+    {
+      "category": "KEYBOARD#GENERAL",
+      "freq": 1,
+      "prob": 0.5
+    },
+    {
+      "category": "KEYBOARD#QUALITY",
+      "freq": 1,
+      "prob": 0.5
+    }
+  ],
+  "tablet form": [
+    {
+      "category": "LAPTOP#OPERATION_PERFORMANCE",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "keybooard": [
+    {
+      "category": "KEYBOARD#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "trackbad": [
+    {
+      "category": "KEYBOARD#GENERAL",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "batrey charges": [
+    {
+      "category": "POWER_SUPPLY#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "64gb ssd": [
+    {
+      "category": "HARD_DISC#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "lpddr3 memory": [
+    {
+      "category": "MEMORY#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "speaker screen": [
+    {
+      "category": "MULTIMEDIA_DEVICES#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "panel": [
+    {
+      "category": "DISPLAY#DESIGN_FEATURES",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "usb - c charger": [
+    {
+      "category": "POWER_SUPPLY#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "updates": [
+    {
+      "category": "OS#USABILITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "screen ' s color gamut": [
+    {
+      "category": "DISPLAY#DESIGN_FEATURES",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "voice to text": [
+    {
+      "category": "MULTIMEDIA_DEVICES#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "aluminum case": [
+    {
+      "category": "LAPTOP#DESIGN_FEATURES",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "openvpn support": [
+    {
+      "category": "SUPPORT#DESIGN_FEATURES",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "touchpads": [
+    {
+      "category": "KEYBOARD#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "mobile device": [
+    {
+      "category": "LAPTOP#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "android app support": [
+    {
+      "category": "SUPPORT#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "puppy": [
+    {
+      "category": "LAPTOP#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "100gb google drive offer": [
+    {
+      "category": "SOFTWARE#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "size": [
+    {
+      "category": "LAPTOP#DESIGN_FEATURES",
+      "freq": 3,
+      "prob": 1.0
+    }
+  ],
+  "302": [
+    {
+      "category": "LAPTOP#QUALITY",
+      "freq": 2,
+      "prob": 0.6667
+    },
+    {
+      "category": "LAPTOP#DESIGN_FEATURES",
+      "freq": 1,
+      "prob": 0.3333
+    }
+  ],
+  "usb - c connectors": [
+    {
+      "category": "PORTS#DESIGN_FEATURES",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "back light": [
+    {
+      "category": "KEYBOARD#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "color": [
+    {
+      "category": "LAPTOP#DESIGN_FEATURES",
+      "freq": 3,
+      "prob": 1.0
+    }
+  ],
+  "keystrokes": [
+    {
+      "category": "KEYBOARD#USABILITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "screen touches": [
+    {
+      "category": "KEYBOARD#USABILITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "asus chromebook flip 302": [
+    {
+      "category": "LAPTOP#DESIGN_FEATURES",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "4 gb of memory": [
+    {
+      "category": "MEMORY#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "workmanship": [
+    {
+      "category": "LAPTOP#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "android experience": [
+    {
+      "category": "SOFTWARE#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "asus products": [
+    {
+      "category": "LAPTOP#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "gmail accounts": [
+    {
+      "category": "SOFTWARE#DESIGN_FEATURES",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "google environment": [
+    {
+      "category": "SOFTWARE#USABILITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "android environment": [
+    {
+      "category": "SOFTWARE#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "touch screen capability": [
+    {
+      "category": "KEYBOARD#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "bezel": [
+    {
+      "category": "LAPTOP#DESIGN_FEATURES",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "footprint": [
+    {
+      "category": "LAPTOP#DESIGN_FEATURES",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "* backlit * keyboard": [
+    {
+      "category": "KEYBOARD#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "* * usb - c * * ports": [
+    {
+      "category": "PORTS#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "asus chromebook flip": [
+    {
+      "category": "LAPTOP#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "definition": [
+    {
+      "category": "DISPLAY#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "m3": [
+    {
+      "category": "LAPTOP#OPERATION_PERFORMANCE",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "netflix app": [
+    {
+      "category": "SOFTWARE#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "battery time usage": [
+    {
+      "category": "BATTERY#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "laptop keyboard": [
+    {
+      "category": "KEYBOARD#USABILITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "asus chromebook flip c302ca": [
+    {
+      "category": "LAPTOP#OPERATION_PERFORMANCE",
+      "freq": 2,
+      "prob": 0.6667
+    },
+    {
+      "category": "LAPTOP#GENERAL",
+      "freq": 1,
+      "prob": 0.3333
+    }
+  ],
+  "intel i3 processor": [
+    {
+      "category": "CPU#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "videos": [
+    {
+      "category": "SOFTWARE#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "streaming content": [
+    {
+      "category": "SOFTWARE#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "build quality control": [
+    {
+      "category": "LAPTOP#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "flip functions": [
+    {
+      "category": "HARDWARE#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "zoom": [
+    {
+      "category": "HARDWARE#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "google hangouts": [
+    {
+      "category": "SOFTWARE#OPERATION_PERFORMANCE",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "tapping": [
+    {
+      "category": "KEYBOARD#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "asus devices": [
+    {
+      "category": "LAPTOP#GENERAL",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "android features": [
+    {
+      "category": "SOFTWARE#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "touch - screen": [
+    {
+      "category": "DISPLAY#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "boots": [
+    {
+      "category": "OS#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "back lit keys": [
+    {
+      "category": "KEYBOARD#USABILITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "i3 processor": [
+    {
+      "category": "CPU#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "startup": [
+    {
+      "category": "OS#OPERATION_PERFORMANCE",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "caps lock key": [
+    {
+      "category": "KEYBOARD#DESIGN_FEATURES",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "startup time": [
+    {
+      "category": "OS#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "computer mode": [
+    {
+      "category": "LAPTOP#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "back light keyboard": [
+    {
+      "category": "KEYBOARD#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "360 degrees flipping": [
+    {
+      "category": "LAPTOP#DESIGN_FEATURES",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "side buttons": [
+    {
+      "category": "HARDWARE#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 0.5
+    },
+    {
+      "category": "HARDWARE#DESIGN_FEATURES",
+      "freq": 1,
+      "prob": 0.5
+    }
+  ],
+  "body of the chromebook": [
+    {
+      "category": "LAPTOP#DESIGN_FEATURES",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "back lighting": [
+    {
+      "category": "KEYBOARD#DESIGN_FEATURES",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "asus speakers": [
+    {
+      "category": "MULTIMEDIA_DEVICES#DESIGN_FEATURES",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "google print": [
+    {
+      "category": "SOFTWARE#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "microsd card": [
+    {
+      "category": "Out_Of_Scope#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "asus chromebook c302ca": [
+    {
+      "category": "LAPTOP#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "c302ca": [
+    {
+      "category": "LAPTOP#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "footprint 1080p chromebook": [
+    {
+      "category": "LAPTOP#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "quality": [
+    {
+      "category": "LAPTOP#QUALITY",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "construction": [
+    {
+      "category": "LAPTOP#DESIGN_FEATURES",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "build materials": [
+    {
+      "category": "LAPTOP#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "silver bullet": [
+    {
+      "category": "LAPTOP#OPERATION_PERFORMANCE",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "chrome extensions": [
+    {
+      "category": "SOFTWARE#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "bluetooth connection": [
+    {
+      "category": "PORTS#CONNECTIVITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "travel": [
+    {
+      "category": "KEYBOARD#PORTABILITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "google ecosystem": [
+    {
+      "category": "Out_Of_Scope#USABILITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "computer company": [
+    {
+      "category": "COMPANY#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "travel / feedback": [
+    {
+      "category": "LAPTOP#PORTABILITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "1080p screen": [
+    {
+      "category": "DISPLAY#QUALITY",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "play store / android apps": [
+    {
+      "category": "SOFTWARE#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "charges": [
+    {
+      "category": "POWER_SUPPLY#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "reboots": [
+    {
+      "category": "OS#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "games": [
+    {
+      "category": "SOFTWARE#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "chromebook device": [
+    {
+      "category": "LAPTOP#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "included charger": [
+    {
+      "category": "POWER_SUPPLY#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "downloading android apps": [
+    {
+      "category": "SOFTWARE#USABILITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "devices": [
+    {
+      "category": "LAPTOP#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "websites": [
+    {
+      "category": "SOFTWARE#DESIGN_FEATURES",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "traveling": [
+    {
+      "category": "LAPTOP#PORTABILITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "typing": [
+    {
+      "category": "KEYBOARD#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "touchescreen": [
+    {
+      "category": "DISPLAY#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "support of the play store": [
+    {
+      "category": "SOFTWARE#DESIGN_FEATURES",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "working unit": [
+    {
+      "category": "LAPTOP#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "operation": [
+    {
+      "category": "LAPTOP#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "asus customer service": [
+    {
+      "category": "SUPPORT#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "performs": [
+    {
+      "category": "LAPTOP#OPERATION_PERFORMANCE",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ]
+}

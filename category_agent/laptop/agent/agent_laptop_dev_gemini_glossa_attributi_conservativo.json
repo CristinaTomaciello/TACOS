@@ -1,0 +1,24 @@
+{
+  "domain": "laptop",
+  "split": "dev",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_opts": {
+    "mostra_score": false,
+    "mostra_prior": false,
+    "glossa_attributi": true,
+    "few_shot": false,
+    "chiedi_motivazione": false,
+    "conservativo": true
+  },
+  "n_casi": 100,
+  "accuracy": 0.6,
+  "acc_top1_subset": 0.63,
+  "oracle_subset": 0.84,
+  "cambi": 19,
+  "cambi_buoni": 3,
+  "cambi_cattivi": 6,
+  "parsing": {
+    "ok": 100
+  }
+}

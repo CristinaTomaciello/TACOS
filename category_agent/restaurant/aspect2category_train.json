@@ -1,0 +1,5015 @@
+{
+  "place": [
+    {
+      "category": "RESTAURANT#GENERAL",
+      "freq": 53,
+      "prob": 0.424
+    },
+    {
+      "category": "AMBIENCE#GENERAL",
+      "freq": 44,
+      "prob": 0.352
+    },
+    {
+      "category": "RESTAURANT#MISCELLANEOUS",
+      "freq": 19,
+      "prob": 0.152
+    }
+  ],
+  "staff": [
+    {
+      "category": "SERVICE#GENERAL",
+      "freq": 37,
+      "prob": 0.9737
+    },
+    {
+      "category": "RESTAURANT#MISCELLANEOUS",
+      "freq": 1,
+      "prob": 0.0263
+    }
+  ],
+  "__NULL__": [
+    {
+      "category": "RESTAURANT#GENERAL",
+      "freq": 220,
+      "prob": 0.363
+    },
+    {
+      "category": "SERVICE#GENERAL",
+      "freq": 118,
+      "prob": 0.1947
+    },
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 87,
+      "prob": 0.1436
+    }
+  ],
+  "food": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 193,
+      "prob": 0.8813
+    },
+    {
+      "category": "FOOD#PRICES",
+      "freq": 18,
+      "prob": 0.0822
+    },
+    {
+      "category": "FOOD#STYLE_OPTIONS",
+      "freq": 8,
+      "prob": 0.0365
+    }
+  ],
+  "portions": [
+    {
+      "category": "FOOD#STYLE_OPTIONS",
+      "freq": 9,
+      "prob": 1.0
+    }
+  ],
+  "saul": [
+    {
+      "category": "RESTAURANT#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "foie gras terrine with figs": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "duck confit": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "wine list": [
+    {
+      "category": "DRINKS#STYLE_OPTIONS",
+      "freq": 10,
+      "prob": 0.8333
+    },
+    {
+      "category": "DRINKS#PRICES",
+      "freq": 2,
+      "prob": 0.1667
+    }
+  ],
+  "restaurant": [
+    {
+      "category": "RESTAURANT#GENERAL",
+      "freq": 29,
+      "prob": 0.58
+    },
+    {
+      "category": "AMBIENCE#GENERAL",
+      "freq": 12,
+      "prob": 0.24
+    },
+    {
+      "category": "RESTAURANT#PRICES",
+      "freq": 5,
+      "prob": 0.1
+    }
+  ],
+  "cart attendant": [
+    {
+      "category": "SERVICE#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "chow fun": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "pork shu mai": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "fish": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 10,
+      "prob": 0.7143
+    },
+    {
+      "category": "FOOD#STYLE_OPTIONS",
+      "freq": 2,
+      "prob": 0.1429
+    },
+    {
+      "category": "RESTAURANT#GENERAL",
+      "freq": 1,
+      "prob": 0.0714
+    }
+  ],
+  "service": [
+    {
+      "category": "SERVICE#GENERAL",
+      "freq": 169,
+      "prob": 0.9883
+    },
+    {
+      "category": "AMBIENCE#GENERAL",
+      "freq": 2,
+      "prob": 0.0117
+    }
+  ],
+  "oysters": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "restaurant saul": [
+    {
+      "category": "RESTAURANT#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "decor": [
+    {
+      "category": "AMBIENCE#GENERAL",
+      "freq": 24,
+      "prob": 1.0
+    }
+  ],
+  "duck breast special": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "thai fusion stuff": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "grilled chicken special with edamame puree": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "edamame pureed": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 0.5
+    },
+    {
+      "category": "FOOD#STYLE_OPTIONS",
+      "freq": 1,
+      "prob": 0.5
+    }
+  ],
+  "vent": [
+    {
+      "category": "AMBIENCE#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "spot": [
+    {
+      "category": "RESTAURANT#MISCELLANEOUS",
+      "freq": 4,
+      "prob": 0.5
+    },
+    {
+      "category": "RESTAURANT#GENERAL",
+      "freq": 2,
+      "prob": 0.25
+    },
+    {
+      "category": "AMBIENCE#GENERAL",
+      "freq": 1,
+      "prob": 0.125
+    }
+  ],
+  "ambiance": [
+    {
+      "category": "AMBIENCE#GENERAL",
+      "freq": 6,
+      "prob": 1.0
+    }
+  ],
+  "waiter": [
+    {
+      "category": "SERVICE#GENERAL",
+      "freq": 19,
+      "prob": 1.0
+    }
+  ],
+  "sushi": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 24,
+      "prob": 0.96
+    },
+    {
+      "category": "FOOD#STYLE_OPTIONS",
+      "freq": 1,
+      "prob": 0.04
+    }
+  ],
+  "rice to fish ration": [
+    {
+      "category": "FOOD#STYLE_OPTIONS",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "half price sushi deal": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "crowd": [
+    {
+      "category": "RESTAURANT#MISCELLANEOUS",
+      "freq": 3,
+      "prob": 1.0
+    }
+  ],
+  "dishes": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 14,
+      "prob": 0.875
+    },
+    {
+      "category": "FOOD#STYLE_OPTIONS",
+      "freq": 1,
+      "prob": 0.0625
+    },
+    {
+      "category": "FOOD#PRICES",
+      "freq": 1,
+      "prob": 0.0625
+    }
+  ],
+  "somosas": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "chai": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "chole": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "dhosas": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "dhal": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "kitchen": [
+    {
+      "category": "SERVICE#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "view": [
+    {
+      "category": "LOCATION#GENERAL",
+      "freq": 4,
+      "prob": 1.0
+    }
+  ],
+  "lava cake dessert": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "cosette": [
+    {
+      "category": "AMBIENCE#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "french onion soup": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "desserts": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "ambience": [
+    {
+      "category": "AMBIENCE#GENERAL",
+      "freq": 15,
+      "prob": 1.0
+    }
+  ],
+  "pizza": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 26,
+      "prob": 0.8667
+    },
+    {
+      "category": "FOOD#PRICES",
+      "freq": 2,
+      "prob": 0.0667
+    },
+    {
+      "category": "FOOD#STYLE_OPTIONS",
+      "freq": 2,
+      "prob": 0.0667
+    }
+  ],
+  "cheese": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "ingredients": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 8,
+      "prob": 1.0
+    }
+  ],
+  "crust": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 7,
+      "prob": 1.0
+    }
+  ],
+  "meals": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 4,
+      "prob": 1.0
+    }
+  ],
+  "seafood": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 3,
+      "prob": 1.0
+    }
+  ],
+  "menu": [
+    {
+      "category": "FOOD#STYLE_OPTIONS",
+      "freq": 10,
+      "prob": 0.7143
+    },
+    {
+      "category": "FOOD#PRICES",
+      "freq": 2,
+      "prob": 0.1429
+    },
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 2,
+      "prob": 0.1429
+    }
+  ],
+  "pastrami": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "portion": [
+    {
+      "category": "FOOD#STYLE_OPTIONS",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "fried shrimp": [
+    {
+      "category": "FOOD#STYLE_OPTIONS",
+      "freq": 1,
+      "prob": 0.5
+    },
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 0.5
+    }
+  ],
+  "signs": [
+    {
+      "category": "RESTAURANT#MISCELLANEOUS",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "specials menus": [
+    {
+      "category": "FOOD#STYLE_OPTIONS",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "waitstaff": [
+    {
+      "category": "SERVICE#GENERAL",
+      "freq": 5,
+      "prob": 1.0
+    }
+  ],
+  "leon": [
+    {
+      "category": "RESTAURANT#GENERAL",
+      "freq": 2,
+      "prob": 0.6667
+    },
+    {
+      "category": "AMBIENCE#GENERAL",
+      "freq": 1,
+      "prob": 0.3333
+    }
+  ],
+  "specials": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 5,
+      "prob": 1.0
+    }
+  ],
+  "atmosphere": [
+    {
+      "category": "AMBIENCE#GENERAL",
+      "freq": 32,
+      "prob": 1.0
+    }
+  ],
+  "french bistro fare": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "wine": [
+    {
+      "category": "DRINKS#QUALITY",
+      "freq": 4,
+      "prob": 0.6667
+    },
+    {
+      "category": "DRINKS#PRICES",
+      "freq": 2,
+      "prob": 0.3333
+    }
+  ],
+  "zucchero pomodori": [
+    {
+      "category": "RESTAURANT#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "gnocchi": [
+    {
+      "category": "RESTAURANT#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "hostess": [
+    {
+      "category": "SERVICE#GENERAL",
+      "freq": 6,
+      "prob": 1.0
+    }
+  ],
+  "wait": [
+    {
+      "category": "SERVICE#GENERAL",
+      "freq": 6,
+      "prob": 1.0
+    }
+  ],
+  "glass of wine": [
+    {
+      "category": "DRINKS#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "people": [
+    {
+      "category": "SERVICE#GENERAL",
+      "freq": 5,
+      "prob": 1.0
+    }
+  ],
+  "atmoshpere": [
+    {
+      "category": "AMBIENCE#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "toppings": [
+    {
+      "category": "FOOD#PRICES",
+      "freq": 2,
+      "prob": 0.3333
+    },
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 2,
+      "prob": 0.3333
+    },
+    {
+      "category": "FOOD#STYLE_OPTIONS",
+      "freq": 2,
+      "prob": 0.3333
+    }
+  ],
+  "lunch": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "sauce": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 5,
+      "prob": 1.0
+    }
+  ],
+  "waitress": [
+    {
+      "category": "SERVICE#GENERAL",
+      "freq": 14,
+      "prob": 1.0
+    }
+  ],
+  "thai food": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 3,
+      "prob": 1.0
+    }
+  ],
+  "planet thailand": [
+    {
+      "category": "RESTAURANT#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "rolls": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 6,
+      "prob": 0.5455
+    },
+    {
+      "category": "FOOD#STYLE_OPTIONS",
+      "freq": 5,
+      "prob": 0.4545
+    }
+  ],
+  "sashimi": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 3,
+      "prob": 1.0
+    }
+  ],
+  "crunchy tuna": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "garden terrace": [
+    {
+      "category": "AMBIENCE#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "steak tartare": [
+    {
+      "category": "FOOD#STYLE_OPTIONS",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "open kitchen": [
+    {
+      "category": "AMBIENCE#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "wine selection": [
+    {
+      "category": "DRINKS#STYLE_OPTIONS",
+      "freq": 1,
+      "prob": 0.5
+    },
+    {
+      "category": "DRINKS#PRICES",
+      "freq": 1,
+      "prob": 0.5
+    }
+  ],
+  "gigondas": [
+    {
+      "category": "DRINKS#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "house champagne": [
+    {
+      "category": "DRINKS#PRICES",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "vibe": [
+    {
+      "category": "AMBIENCE#GENERAL",
+      "freq": 5,
+      "prob": 1.0
+    }
+  ],
+  "french food": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "vt ' s": [
+    {
+      "category": "RESTAURANT#MISCELLANEOUS",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "neighborhood": [
+    {
+      "category": "LOCATION#GENERAL",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "setting": [
+    {
+      "category": "AMBIENCE#GENERAL",
+      "freq": 5,
+      "prob": 1.0
+    }
+  ],
+  "mizu": [
+    {
+      "category": "RESTAURANT#GENERAL",
+      "freq": 3,
+      "prob": 1.0
+    }
+  ],
+  "moules": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "lobster ravioli": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "maitre d '": [
+    {
+      "category": "SERVICE#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "dessert": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 10,
+      "prob": 0.7692
+    },
+    {
+      "category": "FOOD#STYLE_OPTIONS",
+      "freq": 2,
+      "prob": 0.1538
+    },
+    {
+      "category": "FOOD#PRICES",
+      "freq": 1,
+      "prob": 0.0769
+    }
+  ],
+  "drinks": [
+    {
+      "category": "DRINKS#QUALITY",
+      "freq": 7,
+      "prob": 0.7
+    },
+    {
+      "category": "DRINKS#PRICES",
+      "freq": 3,
+      "prob": 0.3
+    }
+  ],
+  "chef ' s specials": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "downstairs lounge": [
+    {
+      "category": "AMBIENCE#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "exotic food": [
+    {
+      "category": "FOOD#STYLE_OPTIONS",
+      "freq": 1,
+      "prob": 0.5
+    },
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 0.5
+    }
+  ],
+  "bar": [
+    {
+      "category": "DRINKS#STYLE_OPTIONS",
+      "freq": 1,
+      "prob": 0.3333
+    },
+    {
+      "category": "RESTAURANT#MISCELLANEOUS",
+      "freq": 1,
+      "prob": 0.3333
+    },
+    {
+      "category": "AMBIENCE#GENERAL",
+      "freq": 1,
+      "prob": 0.3333
+    }
+  ],
+  "beers": [
+    {
+      "category": "DRINKS#STYLE_OPTIONS",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "wines": [
+    {
+      "category": "DRINKS#PRICES",
+      "freq": 3,
+      "prob": 0.6
+    },
+    {
+      "category": "DRINKS#QUALITY",
+      "freq": 1,
+      "prob": 0.2
+    },
+    {
+      "category": "DRINKS#STYLE_OPTIONS",
+      "freq": 1,
+      "prob": 0.2
+    }
+  ],
+  "shows": [
+    {
+      "category": "AMBIENCE#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "actors": [
+    {
+      "category": "AMBIENCE#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "server": [
+    {
+      "category": "SERVICE#GENERAL",
+      "freq": 5,
+      "prob": 1.0
+    }
+  ],
+  "tuna": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "wasabe potatoes": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "outdoor atmosphere": [
+    {
+      "category": "LOCATION#GENERAL",
+      "freq": 1,
+      "prob": 0.5
+    },
+    {
+      "category": "AMBIENCE#GENERAL",
+      "freq": 1,
+      "prob": 0.5
+    }
+  ],
+  "mozzarella": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "appetizer selection": [
+    {
+      "category": "FOOD#STYLE_OPTIONS",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "wait staff": [
+    {
+      "category": "SERVICE#GENERAL",
+      "freq": 9,
+      "prob": 1.0
+    }
+  ],
+  "pie": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "salad": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 0.5
+    },
+    {
+      "category": "FOOD#PRICES",
+      "freq": 1,
+      "prob": 0.5
+    }
+  ],
+  "chicken pot pie": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "cheeseburger": [
+    {
+      "category": "FOOD#STYLE_OPTIONS",
+      "freq": 1,
+      "prob": 0.5
+    },
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 0.5
+    }
+  ],
+  "bagels": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 11,
+      "prob": 0.8462
+    },
+    {
+      "category": "FOOD#STYLE_OPTIONS",
+      "freq": 2,
+      "prob": 0.1538
+    }
+  ],
+  "1st ave spot": [
+    {
+      "category": "RESTAURANT#MISCELLANEOUS",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "uni hand roll": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "sake menu": [
+    {
+      "category": "DRINKS#STYLE_OPTIONS",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "lobster teriyaki": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "rose special roll": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "pork belly": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "wine list selection": [
+    {
+      "category": "DRINKS#STYLE_OPTIONS",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "wine - by - the - glass": [
+    {
+      "category": "DRINKS#STYLE_OPTIONS",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "traditional french decour": [
+    {
+      "category": "AMBIENCE#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "hall": [
+    {
+      "category": "AMBIENCE#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "cafe spice": [
+    {
+      "category": "RESTAURANT#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "seating": [
+    {
+      "category": "AMBIENCE#GENERAL",
+      "freq": 6,
+      "prob": 0.75
+    },
+    {
+      "category": "SERVICE#GENERAL",
+      "freq": 2,
+      "prob": 0.25
+    }
+  ],
+  "raw vegatables in side orders": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "semi - private boths": [
+    {
+      "category": "AMBIENCE#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "red eye": [
+    {
+      "category": "RESTAURANT#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "live jazz band": [
+    {
+      "category": "AMBIENCE#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "meal": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 10,
+      "prob": 0.8333
+    },
+    {
+      "category": "FOOD#PRICES",
+      "freq": 1,
+      "prob": 0.0833
+    },
+    {
+      "category": "FOOD#STYLE_OPTIONS",
+      "freq": 1,
+      "prob": 0.0833
+    }
+  ],
+  "red eye grill": [
+    {
+      "category": "RESTAURANT#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "is": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "balance of herbs and tomatoes": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "jekyll and hyde pub": [
+    {
+      "category": "RESTAURANT#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "hidden bathrooms": [
+    {
+      "category": "AMBIENCE#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "pumkin tortelini": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "entertainment": [
+    {
+      "category": "AMBIENCE#GENERAL",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "bagel": [
+    {
+      "category": "FOOD#STYLE_OPTIONS",
+      "freq": 2,
+      "prob": 0.6667
+    },
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 0.3333
+    }
+  ],
+  "lobster roll": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "lobster": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 3,
+      "prob": 1.0
+    }
+  ],
+  "santa fe chopped salad": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "fish and chips": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 0.5
+    },
+    {
+      "category": "FOOD#PRICES",
+      "freq": 1,
+      "prob": 0.5
+    }
+  ],
+  "chow fun and chow see": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "scallion pancakes": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "fried dumplings": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "pad penang": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "salads": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 7,
+      "prob": 1.0
+    }
+  ],
+  "pam ' s special fried fish": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "spicy tuna roll": [
+    {
+      "category": "FOOD#STYLE_OPTIONS",
+      "freq": 1,
+      "prob": 0.3333
+    },
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 0.3333
+    },
+    {
+      "category": "FOOD#PRICES",
+      "freq": 1,
+      "prob": 0.3333
+    }
+  ],
+  "yellowtail": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "all you can eat deal": [
+    {
+      "category": "FOOD#STYLE_OPTIONS",
+      "freq": 1,
+      "prob": 0.5
+    },
+    {
+      "category": "FOOD#PRICES",
+      "freq": 1,
+      "prob": 0.5
+    }
+  ],
+  "big wong": [
+    {
+      "category": "RESTAURANT#GENERAL",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "waiters": [
+    {
+      "category": "SERVICE#GENERAL",
+      "freq": 6,
+      "prob": 1.0
+    }
+  ],
+  "congee": [
+    {
+      "category": "FOOD#PRICES",
+      "freq": 1,
+      "prob": 0.5
+    },
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 0.5
+    }
+  ],
+  "noodles": [
+    {
+      "category": "FOOD#PRICES",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "rice dishes": [
+    {
+      "category": "FOOD#PRICES",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "takeout": [
+    {
+      "category": "SERVICE#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "caesar salad": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "arugula and goat cheese": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "pasta dish": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "tiramisu chocolate cake": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "manager": [
+    {
+      "category": "SERVICE#GENERAL",
+      "freq": 11,
+      "prob": 1.0
+    }
+  ],
+  "good": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "patis": [
+    {
+      "category": "RESTAURANT#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "raddichio": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "mushroom pizza": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "sangria": [
+    {
+      "category": "DRINKS#QUALITY",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "bombay beer": [
+    {
+      "category": "DRINKS#STYLE_OPTIONS",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "homemade": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "filet mignon dish": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "ambient": [
+    {
+      "category": "AMBIENCE#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "beef and noodle soup dishes": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "tables": [
+    {
+      "category": "AMBIENCE#GENERAL",
+      "freq": 3,
+      "prob": 1.0
+    }
+  ],
+  "teodora": [
+    {
+      "category": "RESTAURANT#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "rosemary or orange flavoring": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "expresso": [
+    {
+      "category": "DRINKS#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "myagi": [
+    {
+      "category": "RESTAURANT#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "tuna tartar appetizer": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "dining room": [
+    {
+      "category": "AMBIENCE#GENERAL",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "lobster bisque": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "new england chowder": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "prime rib": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "bottles of korbett": [
+    {
+      "category": "DRINKS#STYLE_OPTIONS",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "chicken vindaloo": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "chef ' s tasting menu": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "selection of wines": [
+    {
+      "category": "DRINKS#STYLE_OPTIONS",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "prixe fixe tasting menu": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 0.5
+    },
+    {
+      "category": "FOOD#PRICES",
+      "freq": 1,
+      "prob": 0.5
+    }
+  ],
+  "lemon salad": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "grilled branzino": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "prune": [
+    {
+      "category": "RESTAURANT#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "jekyll and hyde": [
+    {
+      "category": "RESTAURANT#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "iced tea": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "delivery": [
+    {
+      "category": "SERVICE#GENERAL",
+      "freq": 5,
+      "prob": 1.0
+    }
+  ],
+  "cream cheeses": [
+    {
+      "category": "FOOD#STYLE_OPTIONS",
+      "freq": 2,
+      "prob": 0.6667
+    },
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 0.3333
+    }
+  ],
+  "lox": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "resturant": [
+    {
+      "category": "AMBIENCE#GENERAL",
+      "freq": 3,
+      "prob": 0.75
+    },
+    {
+      "category": "RESTAURANT#PRICES",
+      "freq": 1,
+      "prob": 0.25
+    }
+  ],
+  "shabu - shabu restaurant": [
+    {
+      "category": "RESTAURANT#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "shabu - shabu": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "owner": [
+    {
+      "category": "SERVICE#GENERAL",
+      "freq": 2,
+      "prob": 0.6667
+    },
+    {
+      "category": "RESTAURANT#MISCELLANEOUS",
+      "freq": 1,
+      "prob": 0.3333
+    }
+  ],
+  "taxan": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "location": [
+    {
+      "category": "LOCATION#GENERAL",
+      "freq": 4,
+      "prob": 1.0
+    }
+  ],
+  "green curry with vegetables": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "quantity": [
+    {
+      "category": "FOOD#STYLE_OPTIONS",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "ravioli": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "trattoria": [
+    {
+      "category": "AMBIENCE#GENERAL",
+      "freq": 1,
+      "prob": 0.5
+    },
+    {
+      "category": "RESTAURANT#GENERAL",
+      "freq": 1,
+      "prob": 0.5
+    }
+  ],
+  "regular menu - fare": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "parmesean porcini souffle": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "lamb glazed with balsamic vinegar": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "candle - light": [
+    {
+      "category": "AMBIENCE#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "marinara / arrabiatta sauce": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "wine choices": [
+    {
+      "category": "DRINKS#STYLE_OPTIONS",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "pepperoni": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "family style salad": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "the": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 0.5
+    },
+    {
+      "category": "SERVICE#GENERAL",
+      "freq": 1,
+      "prob": 0.5
+    }
+  ],
+  "amma": [
+    {
+      "category": "RESTAURANT#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "vegetarian dishes": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "non - veg selections": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "sea bass": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "dal bukhara rocks .": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "kababs": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "dal bukhara": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "haru on park s": [
+    {
+      "category": "RESTAURANT#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "rice": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 7,
+      "prob": 1.0
+    }
+  ],
+  "all - u - can - eat sushi": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "soy sauce": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "waitstaffs": [
+    {
+      "category": "SERVICE#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "roth ' s": [
+    {
+      "category": "RESTAURANT#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "dinner": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 3,
+      "prob": 0.6
+    },
+    {
+      "category": "FOOD#PRICES",
+      "freq": 2,
+      "prob": 0.4
+    }
+  ],
+  "planet thai": [
+    {
+      "category": "RESTAURANT#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "svc": [
+    {
+      "category": "SERVICE#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "pad thai": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 4,
+      "prob": 1.0
+    }
+  ],
+  "sandwiches": [
+    {
+      "category": "FOOD#PRICES",
+      "freq": 4,
+      "prob": 0.5
+    },
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 3,
+      "prob": 0.375
+    },
+    {
+      "category": "FOOD#STYLE_OPTIONS",
+      "freq": 1,
+      "prob": 0.125
+    }
+  ],
+  "chennai garden": [
+    {
+      "category": "RESTAURANT#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "indian": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "meat dishes": [
+    {
+      "category": "FOOD#STYLE_OPTIONS",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "seats": [
+    {
+      "category": "AMBIENCE#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "portion sizes": [
+    {
+      "category": "FOOD#STYLE_OPTIONS",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "yuka": [
+    {
+      "category": "RESTAURANT#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "mermaid inn": [
+    {
+      "category": "RESTAURANT#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "lobster sandwich": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 3,
+      "prob": 0.75
+    },
+    {
+      "category": "FOOD#PRICES",
+      "freq": 1,
+      "prob": 0.25
+    }
+  ],
+  "spaghetti with scallops and shrimp": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "halibut special": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "steak": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "foods": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "jelly fish": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "drunken chicken": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "soupy dumplings": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "stir fry blue crab": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "cheese plate": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 0.3333
+    },
+    {
+      "category": "FOOD#STYLE_OPTIONS",
+      "freq": 1,
+      "prob": 0.3333
+    },
+    {
+      "category": "FOOD#PRICES",
+      "freq": 1,
+      "prob": 0.3333
+    }
+  ],
+  "bruschettas": [
+    {
+      "category": "FOOD#STYLE_OPTIONS",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "paninis": [
+    {
+      "category": "FOOD#STYLE_OPTIONS",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "tramezzinis": [
+    {
+      "category": "FOOD#STYLE_OPTIONS",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "asparagus": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "truffle oil": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "parmesan bruschetta": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "cafe noir": [
+    {
+      "category": "RESTAURANT#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "thai cuisine": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "customer service": [
+    {
+      "category": "SERVICE#GENERAL",
+      "freq": 3,
+      "prob": 1.0
+    }
+  ],
+  "gentleman": [
+    {
+      "category": "SERVICE#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "casimir": [
+    {
+      "category": "RESTAURANT#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "outside table": [
+    {
+      "category": "AMBIENCE#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "unisex bathroom": [
+    {
+      "category": "AMBIENCE#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "caviar": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "salmon dish": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "change mojito": [
+    {
+      "category": "DRINKS#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "dim sum": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 3,
+      "prob": 0.6
+    },
+    {
+      "category": "FOOD#PRICES",
+      "freq": 2,
+      "prob": 0.4
+    }
+  ],
+  "back patio": [
+    {
+      "category": "AMBIENCE#GENERAL",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "music": [
+    {
+      "category": "AMBIENCE#GENERAL",
+      "freq": 4,
+      "prob": 1.0
+    }
+  ],
+  "buffet": [
+    {
+      "category": "FOOD#STYLE_OPTIONS",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "cheesecake": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "pastries": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "cheeseburgers": [
+    {
+      "category": "FOOD#STYLE_OPTIONS",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "burgers": [
+    {
+      "category": "FOOD#STYLE_OPTIONS",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "pastrami sandwich on a roll": [
+    {
+      "category": "FOOD#STYLE_OPTIONS",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "spice": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "tom kha soup": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "thai": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 3,
+      "prob": 1.0
+    }
+  ],
+  "pesto pizza": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "spicy italian cheese": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "back garden sitting area": [
+    {
+      "category": "AMBIENCE#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "french fries": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "scallops": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "martinis": [
+    {
+      "category": "DRINKS#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "japanese comfort food": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "lamb sausages": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "sardines with biscuits": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "large whole shrimp": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "pistachio ice cream": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "ceviche mix ( special )": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "crab dumplings": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "assorted sashimi": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "two types of sake": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "banana tempura": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "thai restaurant": [
+    {
+      "category": "RESTAURANT#MISCELLANEOUS",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "gulab jamun ( dessert )": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "guacamole + shrimp appetizer": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "filet": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "frites": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "pizza place": [
+    {
+      "category": "RESTAURANT#MISCELLANEOUS",
+      "freq": 1,
+      "prob": 0.5
+    },
+    {
+      "category": "RESTAURANT#GENERAL",
+      "freq": 1,
+      "prob": 0.5
+    }
+  ],
+  "mare": [
+    {
+      "category": "RESTAURANT#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "pizzeria": [
+    {
+      "category": "RESTAURANT#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "pizzas": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "sophia pizza": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "blond wood decor": [
+    {
+      "category": "AMBIENCE#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "premium sake": [
+    {
+      "category": "DRINKS#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "kitchen food": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "cuisine": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "entree": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 2,
+      "prob": 0.6667
+    },
+    {
+      "category": "FOOD#STYLE_OPTIONS",
+      "freq": 1,
+      "prob": 0.3333
+    }
+  ],
+  "strawberry daiquiries": [
+    {
+      "category": "DRINKS#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "taiwanese food": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 2,
+      "prob": 0.6667
+    },
+    {
+      "category": "FOOD#PRICES",
+      "freq": 1,
+      "prob": 0.3333
+    }
+  ],
+  "cold appetizer dishes": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "mahi mahi ( on saffron risotto": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "chicken and mashed potatos": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "crab cakes": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "garden": [
+    {
+      "category": "AMBIENCE#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "joint": [
+    {
+      "category": "RESTAURANT#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "selection of thin crust pizza": [
+    {
+      "category": "FOOD#STYLE_OPTIONS",
+      "freq": 1,
+      "prob": 0.5
+    },
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 0.5
+    }
+  ],
+  "basil slice": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "calzones": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 4,
+      "prob": 1.0
+    }
+  ],
+  "counter service": [
+    {
+      "category": "SERVICE#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "pizza 33": [
+    {
+      "category": "RESTAURANT#GENERAL",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "dosas": [
+    {
+      "category": "FOOD#STYLE_OPTIONS",
+      "freq": 1,
+      "prob": 0.5
+    },
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 0.5
+    }
+  ],
+  "room": [
+    {
+      "category": "AMBIENCE#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "clerks": [
+    {
+      "category": "SERVICE#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "italian food": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "apppetizers": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "sushimi cucumber roll": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "spreads": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 2,
+      "prob": 0.6667
+    },
+    {
+      "category": "FOOD#PRICES",
+      "freq": 1,
+      "prob": 0.3333
+    }
+  ],
+  "beverage selections": [
+    {
+      "category": "DRINKS#STYLE_OPTIONS",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "williamsburg spot": [
+    {
+      "category": "RESTAURANT#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "proprietor": [
+    {
+      "category": "SERVICE#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "coffee": [
+    {
+      "category": "DRINKS#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "soup for the udon": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "japanese cuisine": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "bottle": [
+    {
+      "category": "DRINKS#PRICES",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "margheritta slice": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "atmoshere": [
+    {
+      "category": "AMBIENCE#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "winnie": [
+    {
+      "category": "SERVICE#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "brioche and lollies": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "salmon": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 4,
+      "prob": 0.8
+    },
+    {
+      "category": "FOOD#PRICES",
+      "freq": 1,
+      "prob": 0.2
+    }
+  ],
+  "crab salad": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "lucky strike": [
+    {
+      "category": "RESTAURANT#GENERAL",
+      "freq": 3,
+      "prob": 1.0
+    }
+  ],
+  "mussels in spicy tomato sauce": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "fries": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "late night atmosphere": [
+    {
+      "category": "AMBIENCE#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "martini": [
+    {
+      "category": "DRINKS#QUALITY",
+      "freq": 1,
+      "prob": 0.3333
+    },
+    {
+      "category": "DRINKS#STYLE_OPTIONS",
+      "freq": 1,
+      "prob": 0.3333
+    },
+    {
+      "category": "DRINKS#PRICES",
+      "freq": 1,
+      "prob": 0.3333
+    }
+  ],
+  "vanilla shanty": [
+    {
+      "category": "DRINKS#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "in - house lady dj": [
+    {
+      "category": "AMBIENCE#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "suan": [
+    {
+      "category": "RESTAURANT#GENERAL",
+      "freq": 2,
+      "prob": 0.6667
+    },
+    {
+      "category": "RESTAURANT#PRICES",
+      "freq": 1,
+      "prob": 0.3333
+    }
+  ],
+  "noodles with shrimp and chicken and coconut juice": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "terrace": [
+    {
+      "category": "AMBIENCE#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "indian food": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 7,
+      "prob": 0.875
+    },
+    {
+      "category": "FOOD#STYLE_OPTIONS",
+      "freq": 1,
+      "prob": 0.125
+    }
+  ],
+  "chef": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "balsamic vinegar over icecream": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "turnip cake": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "roast pork buns": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "egg custards": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "braised lamb shank in red wine": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "interior decor": [
+    {
+      "category": "AMBIENCE#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "pad se ew chicken": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "ginger house": [
+    {
+      "category": "RESTAURANT#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "chinese restaurant": [
+    {
+      "category": "RESTAURANT#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "management": [
+    {
+      "category": "SERVICE#GENERAL",
+      "freq": 4,
+      "prob": 1.0
+    }
+  ],
+  "rao": [
+    {
+      "category": "RESTAURANT#GENERAL",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "indian cuisine": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "shrimp appetizers": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "eats": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 0.5
+    },
+    {
+      "category": "FOOD#PRICES",
+      "freq": 1,
+      "prob": 0.5
+    }
+  ],
+  "cheff": [
+    {
+      "category": "FOOD#STYLE_OPTIONS",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "just": [
+    {
+      "category": "SERVICE#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "baked clams octopus": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "lamb": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "bar scene": [
+    {
+      "category": "AMBIENCE#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "appetizers": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 4,
+      "prob": 1.0
+    }
+  ],
+  "veal": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 2,
+      "prob": 0.6667
+    },
+    {
+      "category": "FOOD#STYLE_OPTIONS",
+      "freq": 1,
+      "prob": 0.3333
+    }
+  ],
+  "anti - pasta": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "calamari": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "pasta mains": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 0.5
+    },
+    {
+      "category": "FOOD#STYLE_OPTIONS",
+      "freq": 1,
+      "prob": 0.5
+    }
+  ],
+  "measures of liquers": [
+    {
+      "category": "DRINKS#STYLE_OPTIONS",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "seasonal beer": [
+    {
+      "category": "DRINKS#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "heartland brewery": [
+    {
+      "category": "RESTAURANT#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "beer": [
+    {
+      "category": "DRINKS#STYLE_OPTIONS",
+      "freq": 2,
+      "prob": 0.6667
+    },
+    {
+      "category": "DRINKS#QUALITY",
+      "freq": 1,
+      "prob": 0.3333
+    }
+  ],
+  "shrimp scampi": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "antipasti": [
+    {
+      "category": "FOOD#STYLE_OPTIONS",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "corona": [
+    {
+      "category": "RESTAURANT#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "atomosphere": [
+    {
+      "category": "AMBIENCE#GENERAL",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "porcini mushroom pasta special": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "seafood tagliatelle": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "tiramisu": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "bbq ribs": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 0.5
+    },
+    {
+      "category": "FOOD#STYLE_OPTIONS",
+      "freq": 1,
+      "prob": 0.5
+    }
+  ],
+  "main dining room": [
+    {
+      "category": "AMBIENCE#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "ceiling": [
+    {
+      "category": "AMBIENCE#GENERAL",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "patio": [
+    {
+      "category": "AMBIENCE#GENERAL",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "hot sauce": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "drink": [
+    {
+      "category": "DRINKS#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "cheescake": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "outdoor seating": [
+    {
+      "category": "AMBIENCE#GENERAL",
+      "freq": 3,
+      "prob": 1.0
+    }
+  ],
+  "chicken casserole": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 0.5
+    },
+    {
+      "category": "FOOD#STYLE_OPTIONS",
+      "freq": 1,
+      "prob": 0.5
+    }
+  ],
+  "chicken": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 2,
+      "prob": 0.6667
+    },
+    {
+      "category": "FOOD#STYLE_OPTIONS",
+      "freq": 1,
+      "prob": 0.3333
+    }
+  ],
+  "beef": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "lamb dishes": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "reuben sandwich": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "bloom ' s": [
+    {
+      "category": "RESTAURANT#GENERAL",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "sauces": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 3,
+      "prob": 1.0
+    }
+  ],
+  "wines by the glass": [
+    {
+      "category": "DRINKS#STYLE_OPTIONS",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "setting / atmosphere": [
+    {
+      "category": "AMBIENCE#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "pakistani food": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "faan": [
+    {
+      "category": "RESTAURANT#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "design": [
+    {
+      "category": "AMBIENCE#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "bottles of wine": [
+    {
+      "category": "DRINKS#PRICES",
+      "freq": 1,
+      "prob": 0.5
+    },
+    {
+      "category": "DRINKS#QUALITY",
+      "freq": 1,
+      "prob": 0.5
+    }
+  ],
+  "mussles": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "seabass": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "goat cheese salad": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "penne w / chicken": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "desert": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "jukebox": [
+    {
+      "category": "AMBIENCE#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "pastas": [
+    {
+      "category": "FOOD#STYLE_OPTIONS",
+      "freq": 1,
+      "prob": 0.5
+    },
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 0.5
+    }
+  ],
+  "sassy lassi": [
+    {
+      "category": "DRINKS#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "roti rolls": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "unda ( egg ) rolls": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "spices": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "onions": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "eggs": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "roti": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "toons": [
+    {
+      "category": "AMBIENCE#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "beef noodle soup": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "rao ' s": [
+    {
+      "category": "RESTAURANT#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "indoor": [
+    {
+      "category": "AMBIENCE#GENERAL",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "dumplings": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "$ 10 10 - piece dim sum combo": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "crabmeat lasagna": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "chocolate bread pudding": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "egg noodles in the beef broth with shrimp dumplings and slices of bbq roast pork": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "ow ley soh": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "chinese food": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 0.5
+    },
+    {
+      "category": "FOOD#PRICES",
+      "freq": 1,
+      "prob": 0.5
+    }
+  ],
+  "jazz duo": [
+    {
+      "category": "AMBIENCE#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "wine by the glass": [
+    {
+      "category": "DRINKS#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "japanese tapas": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 0.5
+    },
+    {
+      "category": "FOOD#STYLE_OPTIONS",
+      "freq": 1,
+      "prob": 0.5
+    }
+  ],
+  "yakitori ( bbq meats )": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "sushi chef": [
+    {
+      "category": "RESTAURANT#MISCELLANEOUS",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "rice avenue": [
+    {
+      "category": "AMBIENCE#GENERAL",
+      "freq": 1,
+      "prob": 0.3333
+    },
+    {
+      "category": "LOCATION#GENERAL",
+      "freq": 1,
+      "prob": 0.3333
+    },
+    {
+      "category": "RESTAURANT#PRICES",
+      "freq": 1,
+      "prob": 0.3333
+    }
+  ],
+  "wait - staff": [
+    {
+      "category": "SERVICE#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "baluchi ' s": [
+    {
+      "category": "RESTAURANT#PRICES",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "nigiri": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "all you can eat sushi": [
+    {
+      "category": "FOOD#PRICES",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "areo": [
+    {
+      "category": "RESTAURANT#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "servers": [
+    {
+      "category": "SERVICE#GENERAL",
+      "freq": 5,
+      "prob": 1.0
+    }
+  ],
+  "view of the new york city skiline": [
+    {
+      "category": "LOCATION#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "table by the window": [
+    {
+      "category": "LOCATION#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "personal pans": [
+    {
+      "category": "FOOD#STYLE_OPTIONS",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "delivery guys": [
+    {
+      "category": "SERVICE#GENERAL",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "scene": [
+    {
+      "category": "AMBIENCE#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "penne a la vodka": [
+    {
+      "category": "FOOD#STYLE_OPTIONS",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "pasta penne": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 0.5
+    },
+    {
+      "category": "FOOD#STYLE_OPTIONS",
+      "freq": 1,
+      "prob": 0.5
+    }
+  ],
+  "mussels": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "host": [
+    {
+      "category": "SERVICE#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "crew": [
+    {
+      "category": "SERVICE#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "dining garden": [
+    {
+      "category": "AMBIENCE#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "jazz bar": [
+    {
+      "category": "AMBIENCE#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "thin crust pizzas": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "lasagna menu": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "bbq salmon": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "crispy duck": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "al di la": [
+    {
+      "category": "RESTAURANT#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "risottos": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "sepia": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "braised rabbit": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "dog": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 3,
+      "prob": 1.0
+    }
+  ],
+  "establishment": [
+    {
+      "category": "RESTAURANT#MISCELLANEOUS",
+      "freq": 1,
+      "prob": 0.5
+    },
+    {
+      "category": "RESTAURANT#GENERAL",
+      "freq": 1,
+      "prob": 0.5
+    }
+  ],
+  "pork souvlaki": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "eggplant pizza": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "half / half pizza": [
+    {
+      "category": "FOOD#STYLE_OPTIONS",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "interior": [
+    {
+      "category": "AMBIENCE#GENERAL",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "sake": [
+    {
+      "category": "DRINKS#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "delivery guy": [
+    {
+      "category": "SERVICE#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "millennium roll": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "views of the city": [
+    {
+      "category": "LOCATION#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "seafood spaghetti": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "space": [
+    {
+      "category": "AMBIENCE#GENERAL",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "indo - chinese food": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "restaraunt": [
+    {
+      "category": "RESTAURANT#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "vitello alla marsala": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "mushrooms": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "potato balls": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "bartender": [
+    {
+      "category": "SERVICE#GENERAL",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "waitresses": [
+    {
+      "category": "SERVICE#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "japanese food": [
+    {
+      "category": "FOOD#PRICES",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "the four seasons": [
+    {
+      "category": "RESTAURANT#PRICES",
+      "freq": 2,
+      "prob": 0.5
+    },
+    {
+      "category": "RESTAURANT#GENERAL",
+      "freq": 1,
+      "prob": 0.25
+    },
+    {
+      "category": "RESTAURANT#MISCELLANEOUS",
+      "freq": 1,
+      "prob": 0.25
+    }
+  ],
+  "red dragon roll": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "seafood dynamite": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "back garden area": [
+    {
+      "category": "AMBIENCE#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "dancing , white river and millenium rolls": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "guacamole": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 0.5
+    },
+    {
+      "category": "FOOD#PRICES",
+      "freq": 1,
+      "prob": 0.5
+    }
+  ],
+  "margaritas": [
+    {
+      "category": "DRINKS#QUALITY",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "indian place": [
+    {
+      "category": "RESTAURANT#MISCELLANEOUS",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "drink menu": [
+    {
+      "category": "DRINKS#STYLE_OPTIONS",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "voss bottles of water": [
+    {
+      "category": "DRINKS#PRICES",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "view of river and nyc": [
+    {
+      "category": "LOCATION#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "survice": [
+    {
+      "category": "SERVICE#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "egyptian restaurant": [
+    {
+      "category": "AMBIENCE#GENERAL",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "baba ganoush": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "belly dancers": [
+    {
+      "category": "AMBIENCE#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "hookah": [
+    {
+      "category": "AMBIENCE#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "raymond": [
+    {
+      "category": "SERVICE#GENERAL",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "pacifico": [
+    {
+      "category": "RESTAURANT#MISCELLANEOUS",
+      "freq": 1,
+      "prob": 0.5
+    },
+    {
+      "category": "RESTAURANT#GENERAL",
+      "freq": 1,
+      "prob": 0.5
+    }
+  ],
+  "omlette for brunch": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "quacamole": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "wings with chimmichuri": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "chicken in the salads": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "portobello and asparagus mole": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "indian restaurant": [
+    {
+      "category": "RESTAURANT#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "gyros": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "gyro meat": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "sausages": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "greek and cypriot dishes": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "gyro": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "booths": [
+    {
+      "category": "AMBIENCE#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "dish": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 2,
+      "prob": 0.6667
+    },
+    {
+      "category": "FOOD#PRICES",
+      "freq": 1,
+      "prob": 0.3333
+    }
+  ],
+  "rooms": [
+    {
+      "category": "AMBIENCE#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "views": [
+    {
+      "category": "LOCATION#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "paul": [
+    {
+      "category": "SERVICE#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "water ' s edge": [
+    {
+      "category": "RESTAURANT#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "bathroom": [
+    {
+      "category": "AMBIENCE#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "bar drinks": [
+    {
+      "category": "DRINKS#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "stuff tilapia": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "mens bathroom": [
+    {
+      "category": "AMBIENCE#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "bread": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 3,
+      "prob": 1.0
+    }
+  ],
+  "appetizer of olives": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "main course": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "pear torte": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "boths": [
+    {
+      "category": "AMBIENCE#GENERAL",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "service button": [
+    {
+      "category": "SERVICE#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "looks": [
+    {
+      "category": "AMBIENCE#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "greg": [
+    {
+      "category": "SERVICE#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "runner": [
+    {
+      "category": "SERVICE#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "bev": [
+    {
+      "category": "DRINKS#PRICES",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "dogs": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "trimmings": [
+    {
+      "category": "FOOD#STYLE_OPTIONS",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "hot dog": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 3,
+      "prob": 0.75
+    },
+    {
+      "category": "FOOD#STYLE_OPTIONS",
+      "freq": 1,
+      "prob": 0.25
+    }
+  ],
+  "casa la femme": [
+    {
+      "category": "RESTAURANT#GENERAL",
+      "freq": 4,
+      "prob": 0.6667
+    },
+    {
+      "category": "RESTAURANT#PRICES",
+      "freq": 1,
+      "prob": 0.1667
+    },
+    {
+      "category": "RESTAURANT#MISCELLANEOUS",
+      "freq": 1,
+      "prob": 0.1667
+    }
+  ],
+  "cocktail with citrus vodka and lemon and lime juice and mint leaves": [
+    {
+      "category": "DRINKS#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "belly dancing show": [
+    {
+      "category": "AMBIENCE#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "mushroom sauce": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "yamato": [
+    {
+      "category": "RESTAURANT#MISCELLANEOUS",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "triple color and norwegetan rolls": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 0.5
+    },
+    {
+      "category": "FOOD#STYLE_OPTIONS",
+      "freq": 1,
+      "prob": 0.5
+    }
+  ],
+  "special roll": [
+    {
+      "category": "FOOD#STYLE_OPTIONS",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "regular roll": [
+    {
+      "category": "FOOD#STYLE_OPTIONS",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "banana chocolate dessert": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "green tea tempura": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "modern japanese": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "scheme of mirrors": [
+    {
+      "category": "AMBIENCE#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "modern japanese food": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "mirrors": [
+    {
+      "category": "AMBIENCE#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "indo chinese food": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "chinese style indian food": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "chicken lollipop": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "chilli chicken": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "patsy ' s pizza": [
+    {
+      "category": "RESTAURANT#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "hot dogs": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 6,
+      "prob": 1.0
+    }
+  ],
+  "indian chinese food": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "indian chinese": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "village underground": [
+    {
+      "category": "RESTAURANT#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "dj": [
+    {
+      "category": "AMBIENCE#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "dinner for two": [
+    {
+      "category": "FOOD#PRICES",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "environment": [
+    {
+      "category": "AMBIENCE#GENERAL",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "vanison": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "bison": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "dessserts": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "selection of bottled beer": [
+    {
+      "category": "DRINKS#STYLE_OPTIONS",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "fried oysters and clams": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 0.5
+    },
+    {
+      "category": "FOOD#STYLE_OPTIONS",
+      "freq": 1,
+      "prob": 0.5
+    }
+  ],
+  "lobster knuckles": [
+    {
+      "category": "FOOD#STYLE_OPTIONS",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "` ` salt encrusted shrimp ' ' appetizer": [
+    {
+      "category": "FOOD#STYLE_OPTIONS",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "thai style fried sea bass": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "grilled mahi mahi": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 0.5
+    },
+    {
+      "category": "FOOD#STYLE_OPTIONS",
+      "freq": 1,
+      "prob": 0.5
+    }
+  ],
+  "bukhara grill": [
+    {
+      "category": "RESTAURANT#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "lunch buffet": [
+    {
+      "category": "FOOD#PRICES",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "bukhara": [
+    {
+      "category": "RESTAURANT#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "kimchee": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 3,
+      "prob": 1.0
+    }
+  ],
+  "korean fair": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "four course prix fix menu": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "white organza tent": [
+    {
+      "category": "AMBIENCE#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "bibimbap": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "stone bowl": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 0.5
+    },
+    {
+      "category": "FOOD#PRICES",
+      "freq": 1,
+      "prob": 0.5
+    }
+  ],
+  "nakgi - bokum": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "stir - fried squid": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "side dishes": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "risotto": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "farro salad": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "mashed yukon potatoes": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "margherita pizza": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 4,
+      "prob": 0.8
+    },
+    {
+      "category": "RESTAURANT#GENERAL",
+      "freq": 1,
+      "prob": 0.2
+    }
+  ],
+  "east village pizza": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "slice of nyc pizza": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "modern japanese brasserie": [
+    {
+      "category": "RESTAURANT#GENERAL",
+      "freq": 2,
+      "prob": 0.5
+    },
+    {
+      "category": "AMBIENCE#GENERAL",
+      "freq": 2,
+      "prob": 0.5
+    }
+  ],
+  "unmarked wooden doors": [
+    {
+      "category": "AMBIENCE#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "private booths": [
+    {
+      "category": "AMBIENCE#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "glass ceilings": [
+    {
+      "category": "AMBIENCE#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "bbe $ 29 fixe prix menu": [
+    {
+      "category": "FOOD#PRICES",
+      "freq": 1,
+      "prob": 0.5
+    },
+    {
+      "category": "FOOD#STYLE_OPTIONS",
+      "freq": 1,
+      "prob": 0.5
+    }
+  ],
+  "sashimi amuse bouche": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "grilled black cod": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "grilled salmon dish": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "entrees": [
+    {
+      "category": "FOOD#STYLE_OPTIONS",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "frozen black sesame mousse": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "matcha ( powdered green tea ) and blueberry cheesecake": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "zenkichi": [
+    {
+      "category": "AMBIENCE#GENERAL",
+      "freq": 2,
+      "prob": 0.6667
+    },
+    {
+      "category": "RESTAURANT#GENERAL",
+      "freq": 1,
+      "prob": 0.3333
+    }
+  ],
+  "pita bread": [
+    {
+      "category": "FOOD#PRICES",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "shabu shabu": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "meat": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "kimchi": [
+    {
+      "category": "FOOD#PRICES",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "korean food": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "fusion twists": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "pork belly tacos": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "pork croquette sandwich": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "bun": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "main entree": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "mirrored walls": [
+    {
+      "category": "AMBIENCE#GENERAL",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "sitting space": [
+    {
+      "category": "AMBIENCE#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "appetizer": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "fit - out": [
+    {
+      "category": "AMBIENCE#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "furnishings": [
+    {
+      "category": "AMBIENCE#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "palce": [
+    {
+      "category": "RESTAURANT#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "spinach": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "pita": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "hummus": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "grilled octopus": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "eggplant": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 0.5
+    },
+    {
+      "category": "FOOD#PRICES",
+      "freq": 1,
+      "prob": 0.5
+    }
+  ],
+  "slamwich": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "bark": [
+    {
+      "category": "RESTAURANT#GENERAL",
+      "freq": 1,
+      "prob": 0.5
+    },
+    {
+      "category": "RESTAURANT#PRICES",
+      "freq": 1,
+      "prob": 0.5
+    }
+  ],
+  "front of house staff": [
+    {
+      "category": "SERVICE#GENERAL",
+      "freq": 3,
+      "prob": 1.0
+    }
+  ],
+  "fish dishes": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "bfc": [
+    {
+      "category": "RESTAURANT#MISCELLANEOUS",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "girl": [
+    {
+      "category": "SERVICE#GENERAL",
+      "freq": 2,
+      "prob": 1.0
+    }
+  ],
+  "maitre - d": [
+    {
+      "category": "SERVICE#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "bottle of wine": [
+    {
+      "category": "DRINKS#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "frontman": [
+    {
+      "category": "SERVICE#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "flank steak": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "the four seasons restaurant": [
+    {
+      "category": "RESTAURANT#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "fish tacos": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "fire place": [
+    {
+      "category": "AMBIENCE#GENERAL",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ],
+  "pasta": [
+    {
+      "category": "FOOD#QUALITY",
+      "freq": 1,
+      "prob": 1.0
+    }
+  ]
+}

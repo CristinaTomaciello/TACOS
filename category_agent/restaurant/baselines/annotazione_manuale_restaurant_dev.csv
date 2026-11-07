@@ -1,0 +1,23 @@
+id,frase,aspect,opinion,candidati,tua_scelta,gold_NASCOSTO
+0,"how this place survives the competitive west village market in this economy , or any other for that matter , is beyond me .",place,NULL,1. RESTAURANT#PRICES | 2. RESTAURANT#MISCELLANEOUS | 3. SERVICE#GENERAL | 4. RESTAURANT#GENERAL | 5. FOOD#PRICES,,RESTAURANT#GENERAL
+1,this place is always very crowded and popular .,place,popular,1. AMBIENCE#GENERAL | 2. RESTAURANT#GENERAL | 3. RESTAURANT#MISCELLANEOUS | 4. LOCATION#GENERAL | 5. RESTAURANT#PRICES,,RESTAURANT#MISCELLANEOUS
+2,fine dining restaurant quality .,dining,fine,1. RESTAURANT#GENERAL | 2. SERVICE#GENERAL | 3. FOOD#QUALITY | 4. AMBIENCE#GENERAL | 5. LOCATION#GENERAL,,FOOD#QUALITY
+3,"do not get the go go hamburgers , no matter what the reviews say .",go go hamburgers,NULL,1. RESTAURANT#MISCELLANEOUS | 2. RESTAURANT#PRICES | 3. FOOD#QUALITY | 4. LOCATION#GENERAL | 5. RESTAURANT#GENERAL,,FOOD#QUALITY
+4,it is definitely a good spot for snacks and chat .,spot,good,1. RESTAURANT#MISCELLANEOUS | 2. RESTAURANT#GENERAL | 3. LOCATION#GENERAL | 4. AMBIENCE#GENERAL | 5. DRINKS#QUALITY,,RESTAURANT#GENERAL
+5,not what i would expect for the price and prestige of this location .,location,NULL,1. RESTAURANT#GENERAL | 2. RESTAURANT#MISCELLANEOUS | 3. AMBIENCE#GENERAL | 4. LOCATION#GENERAL | 5. RESTAURANT#PRICES,,RESTAURANT#MISCELLANEOUS;RESTAURANT#PRICES
+6,the characters really make for an enjoyable experience .,characters,enjoyable,1. SERVICE#GENERAL | 2. RESTAURANT#GENERAL | 3. AMBIENCE#GENERAL | 4. FOOD#STYLE_OPTIONS | 5. DRINKS#QUALITY,,AMBIENCE#GENERAL
+7,"the place is a bit hidden away , but once you get there , it ' s all worth it .",place,hidden away,1. AMBIENCE#GENERAL | 2. RESTAURANT#GENERAL | 3. RESTAURANT#MISCELLANEOUS | 4. LOCATION#GENERAL | 5. DRINKS#STYLE_OPTIONS,,LOCATION#GENERAL
+8,the food options rule .,food,NULL,1. SERVICE#GENERAL | 2. FOOD#QUALITY | 3. FOOD#PRICES | 4. AMBIENCE#GENERAL | 5. FOOD#STYLE_OPTIONS,,FOOD#STYLE_OPTIONS
+9,not worth it .,NULL,not worth,1. RESTAURANT#GENERAL | 2. RESTAURANT#PRICES | 3. RESTAURANT#MISCELLANEOUS | 4. FOOD#PRICES | 5. DRINKS#STYLE_OPTIONS,,FOOD#PRICES
+10,chicken teriyaki had tomato or pimentos on top ? ?,chicken teriyaki,NULL,1. FOOD#QUALITY | 2. FOOD#STYLE_OPTIONS | 3. RESTAURANT#PRICES | 4. RESTAURANT#MISCELLANEOUS | 5. RESTAURANT#GENERAL,,FOOD#STYLE_OPTIONS
+11,"rather than preparing vegetarian dish , the chef presented me with a plate of steamed vegetables ( minus sauce , seasoning , or any form or aesthetic presentation ) .",chef,NULL,1. FOOD#QUALITY | 2. SERVICE#GENERAL | 3. FOOD#STYLE_OPTIONS | 4. FOOD#PRICES | 5. RESTAURANT#PRICES,,SERVICE#GENERAL
+12,i thought the restaurant was nice and clean .,restaurant,nice,1. AMBIENCE#GENERAL | 2. RESTAURANT#GENERAL | 3. RESTAURANT#MISCELLANEOUS | 4. RESTAURANT#PRICES | 5. LOCATION#GENERAL,,RESTAURANT#GENERAL
+13,"everything was wonderful ; food , drinks , staff , mileau .",mileau,wonderful,1. RESTAURANT#GENERAL | 2. SERVICE#GENERAL | 3. AMBIENCE#GENERAL | 4. LOCATION#GENERAL | 5. FOOD#QUALITY,,AMBIENCE#GENERAL
+14,eat at your own risk .,NULL,NULL,1. RESTAURANT#GENERAL | 2. FOOD#QUALITY | 3. RESTAURANT#PRICES | 4. RESTAURANT#MISCELLANEOUS | 5. SERVICE#GENERAL,,FOOD#QUALITY
+15,not what i would expect for the price and prestige of this location .,NULL,NULL,1. RESTAURANT#GENERAL | 2. RESTAURANT#PRICES | 3. RESTAURANT#MISCELLANEOUS | 4. SERVICE#GENERAL | 5. FOOD#QUALITY,,SERVICE#GENERAL
+16,"the place is a bit hidden away , but once you get there , it ' s all worth it .",place,worth,1. RESTAURANT#GENERAL | 2. RESTAURANT#MISCELLANEOUS | 3. AMBIENCE#GENERAL | 4. LOCATION#GENERAL | 5. DRINKS#QUALITY,,LOCATION#GENERAL
+17,"for those that go once and do n ' t enjoy it , all i can say is that they just do n ' t get it .",NULL,NULL,1. RESTAURANT#GENERAL | 2. RESTAURANT#MISCELLANEOUS | 3. RESTAURANT#PRICES | 4. SERVICE#GENERAL | 5. FOOD#STYLE_OPTIONS,,RESTAURANT#MISCELLANEOUS
+18,save your money and your time and go somewhere else .,NULL,NULL,1. RESTAURANT#PRICES | 2. RESTAURANT#GENERAL | 3. FOOD#PRICES | 4. FOOD#QUALITY | 5. RESTAURANT#MISCELLANEOUS,,RESTAURANT#GENERAL
+19,this place is always very crowded and popular .,place,crowded,1. AMBIENCE#GENERAL | 2. LOCATION#GENERAL | 3. RESTAURANT#MISCELLANEOUS | 4. RESTAURANT#GENERAL | 5. RESTAURANT#PRICES,,RESTAURANT#MISCELLANEOUS
+20,just awsome .,NULL,awsome,1. RESTAURANT#GENERAL | 2. FOOD#QUALITY | 3. LOCATION#GENERAL | 4. DRINKS#QUALITY | 5. RESTAURANT#MISCELLANEOUS,,FOOD#QUALITY
+21,"the bread was stale , the salad was overpriced and empty .",salad,empty,1. AMBIENCE#GENERAL | 2. FOOD#PRICES | 3. FOOD#STYLE_OPTIONS | 4. FOOD#QUALITY | 5. DRINKS#QUALITY,,FOOD#STYLE_OPTIONS

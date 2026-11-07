@@ -1,0 +1,2 @@
+provider,opzioni,n,accuracy,vs_top1,netto,parsing_ko
+qwen,glossa_attributi+few_shot+conservativo,566,0.8834,0.0018,1,24

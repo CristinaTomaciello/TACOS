@@ -1,0 +1,68 @@
+{
+  "domain": "restaurant",
+  "modulo_lm": "unsloth/Qwen3.5-4B-GGUF",
+  "reflection_lm": "gemini/gemini-3.1-flash-lite",
+  "gepa_auto": "light",
+  "n_train": 60,
+  "n_val": 60,
+  "n_test": 60,
+  "chiamate_gemini": 15,
+  "chiamate_locali": 863,
+  "errore_gepa": null,
+  "iniziale": {
+    "validation": {
+      "nome": "iniziale / validation",
+      "n": 60,
+      "accuracy": 0.8166666666666667,
+      "top1": 0.8666666666666667,
+      "oracle": 0.9666666666666667,
+      "cambi": 7,
+      "cambi_buoni": 1,
+      "cambi_cattivi": 4,
+      "netto": -3,
+      "parse_ko": 0
+    },
+    "test": {
+      "nome": "iniziale / test",
+      "n": 60,
+      "accuracy": 0.85,
+      "top1": 0.8666666666666667,
+      "oracle": 1.0,
+      "cambi": 2,
+      "cambi_buoni": 0,
+      "cambi_cattivi": 1,
+      "netto": -1,
+      "parse_ko": 0
+    }
+  },
+  "gepa": {
+    "validation": {
+      "nome": "GEPA / validation",
+      "n": 60,
+      "accuracy": 0.85,
+      "top1": 0.8666666666666667,
+      "oracle": 0.9666666666666667,
+      "cambi": 3,
+      "cambi_buoni": 0,
+      "cambi_cattivi": 1,
+      "netto": -1,
+      "parse_ko": 0
+    },
+    "test": {
+      "nome": "GEPA / test",
+      "n": 60,
+      "accuracy": 0.8666666666666667,
+      "top1": 0.8666666666666667,
+      "oracle": 1.0,
+      "cambi": 1,
+      "cambi_buoni": 0,
+      "cambi_cattivi": 0,
+      "netto": 0,
+      "parse_ko": 0
+    }
+  },
+  "istruzione_iniziale": "Choose the correct aspect category from a closed list of candidates.\n\nThe part before the # symbol (the entity) is almost always already correct among\nthe candidates. The difficulty lies in choosing the ATTRIBUTE after the #, which\ndepends on WHAT the opinion says about the aspect.\n\nThe attribute after # has these meanings:\nGENERAL: overall judgment on the entity.\nQUALITY: taste, freshness, preparation, how well food or service is delivered.\nSTYLE_OPTIONS: variety, choice, selection, type, presentation.\nPRICES: cost, value for money.\nMISCELLANEOUS: aspects not covered by the above.\n\nThe first candidate is the classifier's top choice and is correct about\n85% of the time. Change it only if you are confident it is\nwrong. If the distinction is genuinely ambiguous, keep the first candidate.\n\nAnswer with the exact category name, copied from the candidate list.",
+  "istruzioni_gepa": {
+    "scegli": "1. PRIORITIZATION: The first candidate in the provided list is the model's most confident prediction. You must trust this prediction unless you identify an objective, undeniable error in the category domain or attribute. Do not change the first candidate due to minor ambiguity or subjective preference.\n2. ENTITY ALIGNMENT: Focus on the subject identified in the sentence. If the subject relates to the tangible product or consumption experience (e.g., food, drink, physical features), prioritize categories related to those entities before resorting to generic 'RESTAURANT' or 'GENERAL' categories.\n3. ATTRIBUTE DEFINITIONS:\n   - QUALITY: Focus on the execution or standard of the product/service.\n   - PRICES: Focus strictly on financial cost or value.\n   - STYLE_OPTIONS: Focus on physical variety or availability of choices.\n   - GENERAL: Use only when the sentiment is broad and cannot be mapped to the above specific attributes.\n4. TASK BOUNDARY: You must select exactly one category from the list. Prioritize the provided list structure. If in doubt, select the first candidate."
+  }
+}

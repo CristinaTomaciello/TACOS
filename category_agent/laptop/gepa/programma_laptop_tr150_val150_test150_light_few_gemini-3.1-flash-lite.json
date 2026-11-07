@@ -1,0 +1,40 @@
+{
+  "scegli": {
+    "traces": [],
+    "train": [],
+    "demos": [],
+    "signature": {
+      "instructions": "Choose the correct aspect category from the provided candidate list. \n\nDecision Rules:\n1. **Trust the Top Candidate:** Always prioritize the first candidate in the list unless there is a clear, objective error. If the choice is ambiguous, the classifier’s first suggestion is the default preference.\n2. **GENERAL vs. Specific Attributes:**\n   - Use GENERAL only for vague, holistic, or non-descriptive praise/criticism (e.g., \"it is nice,\" \"i love this\").\n   - If an opinion refers to how a component functions (e.g., \"great\"), categorize it as OPERATION_PERFORMANCE.\n   - If an opinion refers to the physical build, aesthetics, or visual characteristics (e.g., \"cool back light\"), use DESIGN_FEATURES. \n3. **Attribute Precision:** \n   - OPERATION_PERFORMANCE: Focuses on functionality, responsiveness, or \"how well it works.\"\n   - DESIGN_FEATURES: Focuses on physical form, appearance, or specific components that define the look or layout.\n   - QUALITY: Focuses on durability, materials, or meeting objective performance standards.\n4. **Maintain Task Boundary:** Never invent a category. If no specific attribute is clearly applicable, default to the top-ranked candidate provided, as it frequently reflects the underlying ground-truth distribution for general opinions.\n\nAnswer with the exact category name from the list.",
+      "fields": [
+        {
+          "prefix": "Sentence:",
+          "description": "The review sentence."
+        },
+        {
+          "prefix": "Aspect:",
+          "description": "The aspect term, or (implicit)."
+        },
+        {
+          "prefix": "Opinion:",
+          "description": "The opinion term, or (implicit)."
+        },
+        {
+          "prefix": "Candidates:",
+          "description": "Numbered list of candidate categories."
+        },
+        {
+          "prefix": "Category:",
+          "description": "Exactly one category from the list."
+        }
+      ]
+    },
+    "lm": null
+  },
+  "metadata": {
+    "dependency_versions": {
+      "python": "3.13",
+      "dspy": "3.3.1",
+      "cloudpickle": "3.1"
+    }
+  }
+}

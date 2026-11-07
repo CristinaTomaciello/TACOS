@@ -1,0 +1,66 @@
+{
+  "domain": "restaurant",
+  "split": "dev",
+  "n_casi": 172,
+  "risultati": {
+    "top1": {
+      "nome": "0. top-1 (ModernBERT)",
+      "accuracy": 0.8488372093023255,
+      "corretti": 146,
+      "totale": 172,
+      "cambi": 0,
+      "cambi_buoni": 0,
+      "cambi_cattivi": 0,
+      "guadagno_netto": 0
+    },
+    "oracle": {
+      "nome": "   oracle (tetto)",
+      "accuracy": 0.9767441860465116,
+      "corretti": 168,
+      "totale": 172,
+      "cambi": 22,
+      "cambi_buoni": 22,
+      "cambi_cattivi": 0,
+      "guadagno_netto": 22
+    },
+    "prior": {
+      "nome": "A. prior (min_prob=0.7)",
+      "accuracy": 0.8255813953488372,
+      "corretti": 142,
+      "totale": 172,
+      "cambi": 6,
+      "cambi_buoni": 0,
+      "cambi_cattivi": 4,
+      "guadagno_netto": -4
+    },
+    "lessicale": {
+      "nome": "B. lessicale (peso_opi=0.0)",
+      "accuracy": 0.8430232558139535,
+      "corretti": 145,
+      "totale": 172,
+      "cambi": 5,
+      "cambi_buoni": 1,
+      "cambi_cattivi": 2,
+      "guadagno_netto": -1
+    },
+    "combinata": {
+      "nome": "C. mb=1.0 pr=0.3 lx=0.0",
+      "accuracy": 0.8546511627906976,
+      "corretti": 147,
+      "totale": 172,
+      "cambi": 4,
+      "cambi_buoni": 1,
+      "cambi_cattivi": 0,
+      "guadagno_netto": 1
+    }
+  },
+  "pesi_migliori": {
+    "w_mb": 1.0,
+    "w_prior": 0.3,
+    "w_lex": 0.0,
+    "peso_opinione": 0.0,
+    "min_prob": 0.7
+  },
+  "target_per_agente": 0.8546511627906976,
+  "oracle": 0.9767441860465116
+}

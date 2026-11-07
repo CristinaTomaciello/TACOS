@@ -1,0 +1,95 @@
+{
+  "run_id": "laptop_tr150_val150_test150_light_few_gemini-3.1-flash-lite",
+  "domain": "laptop",
+  "modulo_lm": "unsloth/Qwen3.5-4B-GGUF",
+  "reflection_lm": "gemini/gemini-3.1-flash-lite",
+  "gepa_auto": "light",
+  "few_shot_iniziale": true,
+  "n_train": 150,
+  "n_val": 150,
+  "n_test": 150,
+  "chiamate_gemini": 8,
+  "chiamate_locali": 1694,
+  "errore_gepa": null,
+  "iniziale": {
+    "validation": {
+      "nome": "iniziale / validation",
+      "n": 150,
+      "accuracy": 0.5466666666666666,
+      "top1": 0.6,
+      "oracle": 0.82,
+      "cambi": 46,
+      "cambi_buoni": 8,
+      "cambi_cattivi": 16,
+      "netto": -8,
+      "parse_ko": 0
+    },
+    "test": {
+      "nome": "iniziale / test",
+      "n": 150,
+      "accuracy": 0.6333333333333333,
+      "top1": 0.5733333333333334,
+      "oracle": 0.8666666666666667,
+      "cambi": 57,
+      "cambi_buoni": 23,
+      "cambi_cattivi": 14,
+      "netto": 9,
+      "parse_ko": 0
+    }
+  },
+  "gepa": {
+    "validation": {
+      "nome": "GEPA / validation",
+      "n": 150,
+      "accuracy": 0.5933333333333334,
+      "top1": 0.6,
+      "oracle": 0.82,
+      "cambi": 31,
+      "cambi_buoni": 8,
+      "cambi_cattivi": 9,
+      "netto": -1,
+      "parse_ko": 0
+    },
+    "test": {
+      "nome": "GEPA / test",
+      "n": 150,
+      "accuracy": 0.6,
+      "top1": 0.5733333333333334,
+      "oracle": 0.8666666666666667,
+      "cambi": 35,
+      "cambi_buoni": 13,
+      "cambi_cattivi": 9,
+      "netto": 4,
+      "parse_ko": 0
+    }
+  },
+  "istruzione_iniziale": "Choose the correct aspect category from a closed list of candidates.\n\nThe part before the # symbol (the entity) is almost always already correct among\nthe candidates. The difficulty lies in choosing the ATTRIBUTE after the #, which\ndepends on WHAT the opinion says about the aspect.\n\nThe attribute after # has these meanings:\nGENERAL: overall judgment, no specific aspect referenced.\nQUALITY: build quality, reliability, durability, manufacturing defects.\nDESIGN_FEATURES: physical appearance, size, materials, design choices.\nOPERATION_PERFORMANCE: speed, responsiveness, how it works during use.\nUSABILITY: ease of use, comfort, user experience.\nPRICE: cost, value for money.\nPORTABILITY: weight, portability, battery life on the go.\nCONNECTIVITY: ports, wireless, connections.\n\nEXAMPLES:\nSentence: \"my initial impressions is that it is very attractive .\"\nAspect: \"NULL\" | Opinion: \"attractive\"\nCandidates: LAPTOP#GENERAL, LAPTOP#DESIGN_FEATURES, LAPTOP#QUALITY, DISPLAY#DESIGN_FEATURES, LAPTOP#USABILITY\nAnswer: LAPTOP#GENERAL\n(reason: 'attractive' is a broad positive judgment, it does not point at a specific design property)\n\nSentence: \"after one charge , the battery would not take charge .\"\nAspect: \"battery\" | Opinion: \"NULL\"\nCandidates: BATTERY#OPERATION_PERFORMANCE, BATTERY#QUALITY, BATTERY#GENERAL, POWER_SUPPLY#OPERATION_PERFORMANCE, LAPTOP#OPERATION_PERFORMANCE\nAnswer: BATTERY#OPERATION_PERFORMANCE\n(reason: something not working is about operation, not build quality)\n\nSentence: \"battery charger is super tiny and lightweight .\"\nAspect: \"battery charger\" | Opinion: \"lightweight\"\nCandidates: BATTERY#GENERAL, POWER_SUPPLY#DESIGN_FEATURES, BATTERY#DESIGN_FEATURES, LAPTOP#PORTABILITY, BATTERY#PORTABILITY\nAnswer: POWER_SUPPLY#DESIGN_FEATURES\n(reason: the charger is a power supply, distinct from the battery)\n\nThe first candidate is the classifier's top choice and is correct about\n60% of the time. Change it only if you are confident it is\nwrong. If the distinction is genuinely ambiguous, keep the first candidate.\n\nTwo frequent mistakes to avoid:\n- do not over-specify: if the opinion is a broad judgment ('nice', 'attractive',\n  'great') without pointing at a concrete property, GENERAL is usually right\n- a malfunction or something not working is OPERATION_PERFORMANCE, not QUALITY.\n  Use QUALITY only for build quality, materials and durability\n\nAnswer with the exact category name, copied verbatim from the candidate list.",
+  "istruzioni_gepa": {
+    "scegli": "Choose the correct aspect category from the provided candidate list. \n\nDecision Rules:\n1. **Trust the Top Candidate:** Always prioritize the first candidate in the list unless there is a clear, objective error. If the choice is ambiguous, the classifier\u2019s first suggestion is the default preference.\n2. **GENERAL vs. Specific Attributes:**\n   - Use GENERAL only for vague, holistic, or non-descriptive praise/criticism (e.g., \"it is nice,\" \"i love this\").\n   - If an opinion refers to how a component functions (e.g., \"great\"), categorize it as OPERATION_PERFORMANCE.\n   - If an opinion refers to the physical build, aesthetics, or visual characteristics (e.g., \"cool back light\"), use DESIGN_FEATURES. \n3. **Attribute Precision:** \n   - OPERATION_PERFORMANCE: Focuses on functionality, responsiveness, or \"how well it works.\"\n   - DESIGN_FEATURES: Focuses on physical form, appearance, or specific components that define the look or layout.\n   - QUALITY: Focuses on durability, materials, or meeting objective performance standards.\n4. **Maintain Task Boundary:** Never invent a category. If no specific attribute is clearly applicable, default to the top-ranked candidate provided, as it frequently reflects the underlying ground-truth distribution for general opinions.\n\nAnswer with the exact category name from the list."
+  },
+  "config": {
+    "model_repo": "unsloth/Qwen3.5-4B-GGUF",
+    "model_file": "Qwen3.5-4B-Q4_K_M.gguf",
+    "model_alias": "local-qwen",
+    "model_dir": "/content/gepa/models",
+    "context_length": 8192,
+    "max_tokens": 128,
+    "gpu_layers": -1,
+    "enable_thinking": false,
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "seed": 42,
+    "server_host": "127.0.0.1",
+    "server_port": 8000,
+    "server_timeout": 600,
+    "server_log": "/content/gepa/llama_server.log",
+    "reflection_model": "gemini/gemini-3.1-flash-lite",
+    "reflection_temperature": 1.0,
+    "reflection_max_tokens": 4096,
+    "budget_gemini": 400,
+    "gepa_auto": "light",
+    "opt_train_size": 150,
+    "opt_val_size": 150,
+    "opt_test_size": 150
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "domain": "restaurant",
+  "split": "test",
+  "provider": "qwen",
+  "model": "Qwen/Qwen3-4B-Instruct-2507",
+  "prompt_opts": {
+    "mostra_score": false,
+    "mostra_prior": false,
+    "glossa_attributi": true,
+    "few_shot": true,
+    "chiedi_motivazione": false,
+    "conservativo": true
+  },
+  "n_casi": 566,
+  "accuracy": 0.8833922261484098,
+  "acc_top1_subset": 0.8816254416961131,
+  "oracle_subset": 0.9787985865724381,
+  "cambi": 75,
+  "cambi_buoni": 32,
+  "cambi_cattivi": 31,
+  "parsing": {
+    "ok": 542,
+    "invalida": 24
+  }
+}

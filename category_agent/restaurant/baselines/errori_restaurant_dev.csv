@@ -1,0 +1,26 @@
+sentence,aspect,opinion,scelta,gold,top1
+i am bringing my whole family back next time .,NULL,NULL,RESTAURANT#GENERAL,['RESTAURANT#MISCELLANEOUS'],RESTAURANT#GENERAL
+fine dining restaurant quality .,dining,fine,RESTAURANT#GENERAL,['FOOD#QUALITY'],RESTAURANT#GENERAL
+the food options rule .,food,NULL,FOOD#QUALITY,['FOOD#STYLE_OPTIONS'],SERVICE#GENERAL
+but they do .,NULL,NULL,RESTAURANT#GENERAL,['SERVICE#GENERAL'],RESTAURANT#GENERAL
+this place is always very crowded and popular .,place,crowded,AMBIENCE#GENERAL,['RESTAURANT#MISCELLANEOUS'],AMBIENCE#GENERAL
+this place is always very crowded and popular .,place,popular,AMBIENCE#GENERAL,['RESTAURANT#MISCELLANEOUS'],AMBIENCE#GENERAL
+the characters really make for an enjoyable experience .,characters,enjoyable,SERVICE#GENERAL,['AMBIENCE#GENERAL'],SERVICE#GENERAL
+a little overpriced but worth it once you take a bite .,NULL,worth,RESTAURANT#GENERAL,['FOOD#QUALITY'],RESTAURANT#GENERAL
+just awsome .,NULL,awsome,RESTAURANT#GENERAL,['FOOD#QUALITY'],RESTAURANT#GENERAL
+"everything was wonderful ; food , drinks , staff , mileau .",mileau,wonderful,RESTAURANT#GENERAL,['AMBIENCE#GENERAL'],RESTAURANT#GENERAL
+it is definitely a good spot for snacks and chat .,spot,good,RESTAURANT#MISCELLANEOUS,['RESTAURANT#GENERAL'],RESTAURANT#MISCELLANEOUS
+"do not get the go go hamburgers , no matter what the reviews say .",go go hamburgers,NULL,RESTAURANT#MISCELLANEOUS,['FOOD#QUALITY'],RESTAURANT#MISCELLANEOUS
+"for those that go once and do n ' t enjoy it , all i can say is that they just do n ' t get it .",NULL,NULL,RESTAURANT#GENERAL,['RESTAURANT#MISCELLANEOUS'],RESTAURANT#GENERAL
+not worth it .,NULL,not worth,RESTAURANT#GENERAL,['FOOD#PRICES'],RESTAURANT#GENERAL
+"the place is a bit hidden away , but once you get there , it ' s all worth it .",place,hidden away,AMBIENCE#GENERAL,['LOCATION#GENERAL'],AMBIENCE#GENERAL
+"the place is a bit hidden away , but once you get there , it ' s all worth it .",place,worth,RESTAURANT#GENERAL,['LOCATION#GENERAL'],RESTAURANT#GENERAL
+i thought the restaurant was nice and clean .,restaurant,nice,AMBIENCE#GENERAL,['RESTAURANT#GENERAL'],AMBIENCE#GENERAL
+chicken teriyaki had tomato or pimentos on top ? ?,chicken teriyaki,NULL,FOOD#QUALITY,['FOOD#STYLE_OPTIONS'],FOOD#QUALITY
+just go to yamato and order the red dragon roll .,yamato,NULL,FOOD#STYLE_OPTIONS,['RESTAURANT#GENERAL'],FOOD#STYLE_OPTIONS
+save your money and your time and go somewhere else .,NULL,NULL,RESTAURANT#PRICES,['RESTAURANT#GENERAL'],RESTAURANT#PRICES
+not what i would expect for the price and prestige of this location .,NULL,NULL,RESTAURANT#GENERAL,['SERVICE#GENERAL'],RESTAURANT#GENERAL
+not what i would expect for the price and prestige of this location .,location,NULL,LOCATION#GENERAL,"['RESTAURANT#MISCELLANEOUS', 'RESTAURANT#PRICES']",RESTAURANT#GENERAL
+"rather than preparing vegetarian dish , the chef presented me with a plate of steamed vegetables ( minus sauce , seasoning , or any form or aesthetic presentation ) .",chef,NULL,FOOD#QUALITY,['SERVICE#GENERAL'],FOOD#QUALITY
+eat at your own risk .,NULL,NULL,RESTAURANT#GENERAL,['FOOD#QUALITY'],RESTAURANT#GENERAL
+"the bread was stale , the salad was overpriced and empty .",salad,empty,FOOD#PRICES,['FOOD#STYLE_OPTIONS'],AMBIENCE#GENERAL

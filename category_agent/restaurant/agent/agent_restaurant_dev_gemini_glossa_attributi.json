@@ -1,0 +1,25 @@
+{
+  "domain": "restaurant",
+  "split": "dev",
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-lite",
+  "prompt_opts": {
+    "mostra_score": false,
+    "mostra_prior": false,
+    "glossa_attributi": true,
+    "few_shot": false,
+    "chiedi_motivazione": false,
+    "conservativo": false
+  },
+  "n_casi": 172,
+  "accuracy": 0.813953488372093,
+  "acc_top1_subset": 0.8488372093023255,
+  "oracle_subset": 0.9767441860465116,
+  "cambi": 33,
+  "cambi_buoni": 9,
+  "cambi_cattivi": 15,
+  "parsing": {
+    "ok": 171,
+    "invalida": 1
+  }
+}

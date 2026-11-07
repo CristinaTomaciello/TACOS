@@ -1,0 +1,18 @@
+{
+  "domain": "laptop",
+  "split": "test",
+  "top_k": 5,
+  "invalid_threshold": 0.7800000000000005,
+  "n_categories": 121,
+  "n_sentences": 816,
+  "n_pairs_generated": 1474,
+  "n_pairs_gold": 753,
+  "n_pairs_discarded_by_threshold": 777,
+  "n_gold_quadruples": 1156,
+  "n_pairs_with_prior": 1244,
+  "cat_top1_on_gold_pairs": 0.5945,
+  "cat_topk_on_gold_pairs": 0.8679,
+  "margine_agente": 0.2734,
+  "tempo_s": 105.7,
+  "generato_il": "2026-09-11T16:10:27"
+}

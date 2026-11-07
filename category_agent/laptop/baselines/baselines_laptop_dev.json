@@ -1,0 +1,66 @@
+{
+  "domain": "laptop",
+  "split": "dev",
+  "n_casi": 296,
+  "risultati": {
+    "top1": {
+      "nome": "0. top-1 (ModernBERT)",
+      "accuracy": 0.6182432432432432,
+      "corretti": 183,
+      "totale": 296,
+      "cambi": 0,
+      "cambi_buoni": 0,
+      "cambi_cattivi": 0,
+      "guadagno_netto": 0
+    },
+    "oracle": {
+      "nome": "   oracle (tetto)",
+      "accuracy": 0.8445945945945946,
+      "corretti": 250,
+      "totale": 296,
+      "cambi": 67,
+      "cambi_buoni": 67,
+      "cambi_cattivi": 0,
+      "guadagno_netto": 67
+    },
+    "prior": {
+      "nome": "A. prior (min_prob=0.5)",
+      "accuracy": 0.625,
+      "corretti": 185,
+      "totale": 296,
+      "cambi": 27,
+      "cambi_buoni": 10,
+      "cambi_cattivi": 8,
+      "guadagno_netto": 2
+    },
+    "lessicale": {
+      "nome": "B. lessicale (peso_opi=0.0)",
+      "accuracy": 0.5743243243243243,
+      "corretti": 170,
+      "totale": 296,
+      "cambi": 34,
+      "cambi_buoni": 7,
+      "cambi_cattivi": 20,
+      "guadagno_netto": -13
+    },
+    "combinata": {
+      "nome": "C. mb=1.0 pr=2.0 lx=0.0",
+      "accuracy": 0.6317567567567568,
+      "corretti": 187,
+      "totale": 296,
+      "cambi": 44,
+      "cambi_buoni": 15,
+      "cambi_cattivi": 11,
+      "guadagno_netto": 4
+    }
+  },
+  "pesi_migliori": {
+    "w_mb": 1.0,
+    "w_prior": 2.0,
+    "w_lex": 0.0,
+    "peso_opinione": 0.0,
+    "min_prob": 0.5
+  },
+  "target_per_agente": 0.6317567567567568,
+  "oracle": 0.8445945945945946
+}

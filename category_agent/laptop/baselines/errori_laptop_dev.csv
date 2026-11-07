@@ -1,0 +1,110 @@
+sentence,aspect,opinion,scelta,gold,top1
+- biggest disappointment is the track pad .,track pad,disappointment,KEYBOARD#GENERAL,['HARDWARE#GENERAL'],HARDWARE#OPERATION_PERFORMANCE
+i can not stand the trackpad or the keyboard keys .,trackpad,NULL,HARDWARE#OPERATION_PERFORMANCE,['KEYBOARD#GENERAL'],HARDWARE#OPERATION_PERFORMANCE
+i can not stand the trackpad or the keyboard keys .,keyboard keys,NULL,KEYBOARD#DESIGN_FEATURES,['KEYBOARD#GENERAL'],KEYBOARD#DESIGN_FEATURES
+the keyboard is stiff and unresponsive to my typing at times .,keyboard,stiff,KEYBOARD#DESIGN_FEATURES,['KEYBOARD#QUALITY'],KEYBOARD#DESIGN_FEATURES
+the keyboard is stiff and unresponsive to my typing at times .,keyboard,unresponsive,KEYBOARD#DESIGN_FEATURES,['KEYBOARD#QUALITY'],KEYBOARD#DESIGN_FEATURES
+the chromebook r 11 was hardly used and only a few months old .,chromebook r 11,NULL,LAPTOP#OPERATION_PERFORMANCE,['LAPTOP#USABILITY'],LAPTOP#OPERATION_PERFORMANCE
+one day it just would not power up .,NULL,NULL,LAPTOP#OPERATION_PERFORMANCE,['BATTERY#OPERATION_PERFORMANCE'],LAPTOP#OPERATION_PERFORMANCE
+some apps don ' t work but the play store is still in beta right now,apps,NULL,SOFTWARE#OPERATION_PERFORMANCE,['SOFTWARE#GENERAL'],SOFTWARE#OPERATION_PERFORMANCE
+external speakers were decent sounding until right one gave away and now is heavily distorted at even mid vol .,external speakers,NULL,MULTIMEDIA_DEVICES#OPERATION_PERFORMANCE,['MULTIMEDIA_DEVICES#GENERAL'],MULTIMEDIA_DEVICES#OPERATION_PERFORMANCE
+keyboard is decent with good travel .,keyboard,decent,KEYBOARD#GENERAL,['KEYBOARD#PORTABILITY'],KEYBOARD#GENERAL
+keyboard is decent with good travel .,keyboard,good,KEYBOARD#GENERAL,['KEYBOARD#PORTABILITY'],KEYBOARD#GENERAL
+overall this is a good system for the price and i do recommend the ssd for the price .,system,good,OS#OPERATION_PERFORMANCE,['OS#PRICE'],LAPTOP#PRICE
+overall this is a good system for the price and i do recommend the ssd for the price .,ssd,recommend,HARD_DISC#OPERATION_PERFORMANCE,['HARD_DISC#PRICE'],LAPTOP#PRICE
+it seems like there is a problem with the processor because it constantly starts and stops while i ' m trying to surf the web .,processor,NULL,CPU#OPERATION_PERFORMANCE,['CPU#GENERAL'],LAPTOP#OPERATION_PERFORMANCE
+"bought this on may , barely used it and now 4 months later it ' s randomly shutting down every few minutes .",NULL,NULL,LAPTOP#OPERATION_PERFORMANCE,['LAPTOP#GENERAL'],LAPTOP#OPERATION_PERFORMANCE
+this computer is loud !,computer,loud,LAPTOP#GENERAL,['LAPTOP#DESIGN_FEATURES'],LAPTOP#OPERATION_PERFORMANCE
+"i am so disgusted and disheartened by my dealings with asus support , it ' s hard to believe .",asus support,disgusted,SUPPORT#GENERAL,['SUPPORT#QUALITY'],LAPTOP#GENERAL
+"i am so disgusted and disheartened by my dealings with asus support , it ' s hard to believe .",asus support,disheartened,SUPPORT#GENERAL,['SUPPORT#QUALITY'],LAPTOP#GENERAL
+buy this computer and you ' ll be very happy with it .,computer,happy,LAPTOP#GENERAL,['LAPTOP#PRICE'],LAPTOP#GENERAL
+- an optical drive if you ever want to play a classic game or watch a dvd .,optical drive,NULL,HARD_DISC#OPERATION_PERFORMANCE,['OPTICAL_DRIVES#GENERAL'],HARD_DISC#OPERATION_PERFORMANCE
+"i ' ve been happy being able to plug in and run overwatch from time to time on this laptop , with higher settings .",laptop,happy,LAPTOP#GENERAL,['LAPTOP#DESIGN_FEATURES'],LAPTOP#OPERATION_PERFORMANCE
+this is the best laptop for the price .,laptop,best,LAPTOP#GENERAL,['LAPTOP#PRICE'],LAPTOP#PRICE
+the picture clarity is amazing and the backlit keyboard is awesome .,picture clarity,amazing,DISPLAY#OPERATION_PERFORMANCE,['DISPLAY#QUALITY'],DISPLAY#OPERATION_PERFORMANCE
+the picture clarity is amazing and the backlit keyboard is awesome .,backlit keyboard,awesome,KEYBOARD#GENERAL,['KEYBOARD#DESIGN_FEATURES'],KEYBOARD#GENERAL
+"overall , this budget laptop ticks all the boxes and there is nothing on the market that is new with so many features crammed in at this price .",budget laptop,NULL,LAPTOP#PRICE,['LAPTOP#GENERAL'],LAPTOP#PRICE
+also love that access to the hd / ssd and ram slots is really easy .,hd / ssd,love,LAPTOP#GENERAL,['MEMORY#DESIGN_FEATURES'],LAPTOP#GENERAL
+acer seems to be the only one who puts together stuff like this .,acer,NULL,COMPANY#GENERAL,['LAPTOP#GENERAL'],COMPANY#GENERAL
+it boots in seconds although i usually just leave it on constantly .,boots,NULL,OS#OPERATION_PERFORMANCE,['LAPTOP#OPERATION_PERFORMANCE'],OS#OPERATION_PERFORMANCE
+- the spacebar is finicky .,spacebar,finicky,HARDWARE#OPERATION_PERFORMANCE,['KEYBOARD#DESIGN_FEATURES'],HARDWARE#OPERATION_PERFORMANCE
+the chromebook has instant connection and a hugely impressive 8 - hour battery life when left on .,chromebook,NULL,LAPTOP#OPERATION_PERFORMANCE,['LAPTOP#CONNECTIVITY'],LAPTOP#OPERATION_PERFORMANCE
+"if you are in the google echo system , then this is great .",google echo system,great,LAPTOP#GENERAL,['SOFTWARE#GENERAL'],LAPTOP#GENERAL
+"this is a functional laptop , perfect for work and casual internet browsing .",laptop,perfect,LAPTOP#GENERAL,['LAPTOP#OPERATION_PERFORMANCE'],LAPTOP#GENERAL
+i wanted an inexpensive chromebook and this fit the bill .,chromebook,inexpensive,LAPTOP#GENERAL,['LAPTOP#PRICE'],LAPTOP#PRICE
+can ' t really find a viewing angle where all of it looks right at the same time .,NULL,NULL,LAPTOP#GENERAL,['DISPLAY#OPERATION_PERFORMANCE'],LAPTOP#DESIGN_FEATURES
+the chromebook was packaged well and we saw no defects ( ours was used ) .,chromebook,well,LAPTOP#OPERATION_PERFORMANCE,['SHIPPING#QUALITY'],LAPTOP#OPERATION_PERFORMANCE
+love the screen resolution .,screen resolution,love,DISPLAY#DESIGN_FEATURES,['DISPLAY#OPERATION_PERFORMANCE'],DISPLAY#DESIGN_FEATURES
+my only complaint is that the mouse keypad is a little big .,mouse keypad,complaint,KEYBOARD#DESIGN_FEATURES,['MOUSE#DESIGN_FEATURES'],KEYBOARD#DESIGN_FEATURES
+my only complaint is that the mouse keypad is a little big .,mouse keypad,big,KEYBOARD#DESIGN_FEATURES,['MOUSE#DESIGN_FEATURES'],KEYBOARD#DESIGN_FEATURES
+i will never use another microsoft program as long as i live .,microsoft program,NULL,LAPTOP#GENERAL,['SOFTWARE#GENERAL'],LAPTOP#GENERAL
+"it has a full size keyboard , a number pad , a camera , and great big screen !",camera,NULL,MULTIMEDIA_DEVICES#GENERAL,['KEYBOARD#DESIGN_FEATURES'],MULTIMEDIA_DEVICES#GENERAL
+navigates well .,navigates,well,LAPTOP#OPERATION_PERFORMANCE,['Out_Of_Scope#GENERAL'],LAPTOP#OPERATION_PERFORMANCE
+"i tried it , and it is very limited for the current price of $ 550 .",NULL,limited,LAPTOP#PRICE,['LAPTOP#OPERATION_PERFORMANCE'],LAPTOP#PRICE
+another expensive & poorly executed samsung product .,samsung product,poorly,COMPANY#GENERAL,['LAPTOP#OPERATION_PERFORMANCE'],COMPANY#GENERAL
+"thankfully , this time , acer has gotten that part right .",acer,thankfully,LAPTOP#GENERAL,['COMPANY#GENERAL'],LAPTOP#GENERAL
+"for home users , these cheap machines fit many use cases from casual browsing and two - screening , to watching videos and calling family .",machines,NULL,LAPTOP#PRICE,['LAPTOP#OPERATION_PERFORMANCE'],LAPTOP#PRICE
+"the processor on this chromebook is one of the best you can get on a chromebook at this price ( i did plenty of research ) , but you start to notice a lag when you have more than 3 browsers open at once .",processor,best,CPU#OPERATION_PERFORMANCE,['CPU#PRICE'],CPU#OPERATION_PERFORMANCE
+"maybe that ' s a consequence of how the retina display is built , but yeah , it ' s harder to keep the screen clean .",screen,NULL,DISPLAY#DESIGN_FEATURES,['DISPLAY#GENERAL'],DISPLAY#OPERATION_PERFORMANCE
+"i do wish the screen were bigger , but i had to go with the 13 ` ` due to budget constraints , so that ' s on me .",screen,NULL,DISPLAY#DESIGN_FEATURES,['DISPLAY#GENERAL'],DISPLAY#DESIGN_FEATURES
+"neat and sleek build , great display and very nice os",os,nice,OS#OPERATION_PERFORMANCE,['OS#GENERAL'],OS#OPERATION_PERFORMANCE
+less of a fault of the much lauded diving board and more a factor of the very well designed new hardware .,hardware,well,HARDWARE#GENERAL,['HARDWARE#DESIGN_FEATURES'],HARDWARE#GENERAL
+it arrived on time and in excellent condition and my hubby has been happily using it now for several weeks with no problems .,NULL,excellent,LAPTOP#GENERAL,['SHIPPING#GENERAL'],LAPTOP#OPERATION_PERFORMANCE
+this laptop has all the necessary ports .,laptop,NULL,LAPTOP#GENERAL,['LAPTOP#DESIGN_FEATURES'],LAPTOP#DESIGN_FEATURES
+"it feels responsive to me , and i went to settings to customize the speed , clicking , and scrolling .",NULL,responsive,LAPTOP#OPERATION_PERFORMANCE,['HARDWARE#OPERATION_PERFORMANCE'],LAPTOP#OPERATION_PERFORMANCE
+the only drawback is that it only comes with 32 gb of hard drive .,hard drive,drawback,HARD_DISC#OPERATION_PERFORMANCE,['HARD_DISC#DESIGN_FEATURES'],HARD_DISC#OPERATION_PERFORMANCE
+configuring the printer was a little tricky but not bad .,printer,not bad,MULTIMEDIA_DEVICES#GENERAL,['MULTIMEDIA_DEVICES#OPERATION_PERFORMANCE'],MULTIMEDIA_DEVICES#GENERAL
+this is where the r11 gets interesting .,r11,interesting,LAPTOP#GENERAL,['LAPTOP#USABILITY'],LAPTOP#GENERAL
+"did i mention , i can access all my word , excel , and powerpoint files using the google apps .",google apps,NULL,SOFTWARE#GENERAL,['SOFTWARE#USABILITY'],SOFTWARE#GENERAL
+"unfortunately , this particular computer is 100 % unusable after only 2 years and 2 weeks .",computer,unusable,LAPTOP#OPERATION_PERFORMANCE,['LAPTOP#USABILITY'],LAPTOP#OPERATION_PERFORMANCE
+it is a timeless design and a very respectable screen .,screen,respectable,DISPLAY#DESIGN_FEATURES,['DISPLAY#GENERAL'],DISPLAY#DESIGN_FEATURES
+"apple has always priced their hardware high , but you could always make an argument for the style , nice hardware and the unique osx experience .",hardware,high,HARDWARE#GENERAL,['COMPANY#PRICE'],HARDWARE#GENERAL
+the intel iris sucks .,intel iris,sucks,LAPTOP#GENERAL,['HARD_DISC#OPERATION_PERFORMANCE'],LAPTOP#GENERAL
+i can ' t use my printer because it ' s not supported .,printer,NULL,LAPTOP#CONNECTIVITY,['PORTS#USABILITY'],LAPTOP#CONNECTIVITY
+"now i ' m just down to some gripes that are probably here to stay : the bluetooth on this thing is really fussy , the non - functional video output ( using usb - c video out through an hdmi cable sends just a blank desktop background and no audio , even if i am playing a movie or youtube visibly on the c302 screen ) , and that it can ' t hold a vpn connection without dropping it every 20 - 30 minutes .",bluetooth,fussy,LAPTOP#OPERATION_PERFORMANCE,['HARDWARE#OPERATION_PERFORMANCE'],LAPTOP#OPERATION_PERFORMANCE
+"sometimes they felt a bit half - baked , but i loved the idea , and the keyboard made a world of difference in what you could do with that tablet .",keyboard,NULL,KEYBOARD#DESIGN_FEATURES,['KEYBOARD#GENERAL'],KEYBOARD#DESIGN_FEATURES
+"this seems to be a somewhat common issue with chromebooks but this asus model doesn ' t have a way to preform an external reset , which is a big problem if you ' ve setup any personal info on it and it has to be sent back .",asus model,NULL,LAPTOP#OPERATION_PERFORMANCE,['LAPTOP#GENERAL'],LAPTOP#OPERATION_PERFORMANCE
+"unlike other asus laptops i ' ve tried , this unit won the display roulette .",unit,NULL,LAPTOP#OPERATION_PERFORMANCE,['LAPTOP#DESIGN_FEATURES'],LAPTOP#OPERATION_PERFORMANCE
+"the first issue is that the speakers are on either side of the computer , and you can barely hear them on max volume .",speakers,NULL,MULTIMEDIA_DEVICES#OPERATION_PERFORMANCE,['MULTIMEDIA_DEVICES#DESIGN_FEATURES'],MULTIMEDIA_DEVICES#OPERATION_PERFORMANCE
+it also had charging problems and got terrible warranty support .,warranty support,terrible,SUPPORT#GENERAL,['WARRANTY#GENERAL'],SUPPORT#QUALITY
+"don ' t get me wrong , the device flips back and forth very well .",device,well,LAPTOP#OPERATION_PERFORMANCE,['LAPTOP#DESIGN_FEATURES'],LAPTOP#OPERATION_PERFORMANCE
+this computer is really hard to use .,computer,hard,LAPTOP#GENERAL,['LAPTOP#USABILITY'],LAPTOP#USABILITY
+"decent enough build , but the mouse pad is terrible .",mouse pad,terrible,KEYBOARD#OPERATION_PERFORMANCE,['KEYBOARD#GENERAL'],HARDWARE#OPERATION_PERFORMANCE
+"i went through two of them , both came with sharp edges that made them dangerous and uncomfortable to use .",NULL,dangerous,LAPTOP#GENERAL,['LAPTOP#DESIGN_FEATURES'],LAPTOP#GENERAL
+"i went through two of them , both came with sharp edges that made them dangerous and uncomfortable to use .",NULL,uncomfortable,LAPTOP#GENERAL,['LAPTOP#DESIGN_FEATURES'],LAPTOP#GENERAL
+"i really liked it when i first got it , it performs very well and the software is very easy to use .",software,easy,SOFTWARE#GENERAL,['SOFTWARE#USABILITY'],LAPTOP#USABILITY
+"using wifi the signal seems to drop , not sure if the wifi adapter needs an update but there are issues .",wifi adapter,NULL,PORTS#OPERATION_PERFORMANCE,['SOFTWARE#OPERATION_PERFORMANCE'],PORTS#OPERATION_PERFORMANCE
+"the mouse pad is very touchy , but i use a separate bluetooth mouse anyways .",mouse pad,touchy,KEYBOARD#OPERATION_PERFORMANCE,['HARDWARE#OPERATION_PERFORMANCE'],HARDWARE#OPERATION_PERFORMANCE
+beautiful screen .,screen,beautiful,DISPLAY#DESIGN_FEATURES,['DISPLAY#GENERAL'],DISPLAY#DESIGN_FEATURES
+"monitor screen is ok , sometimes the contrast is poor but looks better in games .",monitor screen,ok,DISPLAY#GENERAL,['DISPLAY#OPERATION_PERFORMANCE'],DISPLAY#GENERAL
+"monitor screen is ok , sometimes the contrast is poor but looks better in games .",contrast,poor,DISPLAY#DESIGN_FEATURES,['DISPLAY#OPERATION_PERFORMANCE'],DISPLAY#OPERATION_PERFORMANCE
+"monitor screen is ok , sometimes the contrast is poor but looks better in games .",contrast,better,DISPLAY#DESIGN_FEATURES,['DISPLAY#OPERATION_PERFORMANCE'],DISPLAY#DESIGN_FEATURES
+"now , i have been stressed with fixing this laptop since every day has been something new that i need to fix with it .",laptop,NULL,LAPTOP#GENERAL,['LAPTOP#OPERATION_PERFORMANCE'],LAPTOP#GENERAL
+"battery life doesn ' t seem to be more than 5 hours , but i expected that going in .",battery life,NULL,BATTERY#OPERATION_PERFORMANCE,['BATTERY#QUALITY'],BATTERY#OPERATION_PERFORMANCE
+other than that its components are actually very good .,components,good,LAPTOP#PRICE,['LAPTOP#GENERAL'],LAPTOP#GENERAL
+"disadvantage of amazon seller , it was delivered to my usps not my home .",amazon seller,disadvantage,SUPPORT#GENERAL,['SHIPPING#QUALITY'],SUPPORT#GENERAL
+"it ' s light weight , sleek , the screen resolution is great and it runs very well for everyday use .",screen resolution,great,DISPLAY#DESIGN_FEATURES,['DISPLAY#GENERAL'],DISPLAY#DESIGN_FEATURES
+"moreover , the 8th gen i5 cpu is amazing .",8th gen i5 cpu,amazing,CPU#OPERATION_PERFORMANCE,['CPU#GENERAL'],CPU#OPERATION_PERFORMANCE
+"on it ' s own , it performance great !",NULL,great,LAPTOP#GENERAL,['LAPTOP#OPERATION_PERFORMANCE'],LAPTOP#GENERAL
+"opening it was a little hard but once opened , it ' s easy to add the ram or ssd .",NULL,easy,LAPTOP#OPERATION_PERFORMANCE,['LAPTOP#DESIGN_FEATURES'],LAPTOP#USABILITY
+"less than that , for me , the screen looks dull .",screen,dull,DISPLAY#DESIGN_FEATURES,['DISPLAY#QUALITY'],DISPLAY#QUALITY
+"the laptop was shipped in what looked like a new case but upon opening it , it appeared used and repackaged .",laptop,NULL,LAPTOP#GENERAL,['SHIPPING#QUALITY'],LAPTOP#QUALITY
+had problems with my acer chromebook from the very start .,acer chromebook,NULL,LAPTOP#GENERAL,['LAPTOP#OPERATION_PERFORMANCE'],LAPTOP#GENERAL
+before the review this package has nice presentation and solid build .,build,solid,LAPTOP#DESIGN_FEATURES,['LAPTOP#QUALITY'],LAPTOP#QUALITY
+it ` ` feels ` ` solid .,NULL,solid,LAPTOP#DESIGN_FEATURES,['LAPTOP#QUALITY'],LAPTOP#DESIGN_FEATURES
+having ram problems after 1 .,ram,NULL,MEMORY#OPERATION_PERFORMANCE,['HARD_DISC#GENERAL'],MEMORY#OPERATION_PERFORMANCE
+"unfortunately i was never able to complete this task , because after booting the laptop it suddenly shut - off on me and wouldn ' t turn back on again .",laptop,NULL,LAPTOP#GENERAL,['LAPTOP#OPERATION_PERFORMANCE'],LAPTOP#OPERATION_PERFORMANCE
+i ' m extremely disappointed with the performance of this laptop .,laptop,disappointed,LAPTOP#GENERAL,['LAPTOP#OPERATION_PERFORMANCE'],LAPTOP#OPERATION_PERFORMANCE
+it gets what you need done .,NULL,NULL,LAPTOP#GENERAL,['LAPTOP#OPERATION_PERFORMANCE'],LAPTOP#GENERAL
+i received the item after 18 days of ordering .,item,NULL,LAPTOP#GENERAL,['SHIPPING#GENERAL'],LAPTOP#GENERAL
+asus has really set a new standard with the c302ca ' s internals and physical design .,asus,NULL,COMPANY#GENERAL,['COMPANY#DESIGN_FEATURES'],COMPANY#GENERAL
+one of the features of chromeos that i find very convenient is the way in which all of your configuration settings are stored in the cloud with your gmail account .,chromeos,convenient,OS#OPERATION_PERFORMANCE,['OS#DESIGN_FEATURES'],OS#OPERATION_PERFORMANCE
+update : the c302 now supports google play store services on the stable channel .,c302,NULL,LAPTOP#GENERAL,['SUPPORT#GENERAL'],LAPTOP#USABILITY
+can get pretty warm running an intensive android app for a while .,android app,warm,SOFTWARE#OPERATION_PERFORMANCE,['LAPTOP#QUALITY'],SOFTWARE#OPERATION_PERFORMANCE
+"after two years , or almost , the worst thing about this machine is lack of printer support .",machine,worst,LAPTOP#GENERAL,['LAPTOP#DESIGN_FEATURES'],LAPTOP#GENERAL
+"setup was fast and easy , but then again i ' ve been a gmail / gcal / gdocs purist for a while now .",setup,fast,OS#OPERATION_PERFORMANCE,['LAPTOP#USABILITY'],OS#OPERATION_PERFORMANCE
+"setup was fast and easy , but then again i ' ve been a gmail / gcal / gdocs purist for a while now .",setup,easy,OS#USABILITY,['LAPTOP#USABILITY'],OS#USABILITY
+battery life is outstanding .,battery life,outstanding,BATTERY#OPERATION_PERFORMANCE,['BATTERY#GENERAL'],BATTERY#OPERATION_PERFORMANCE
+"easy set up , nice picture , responsive mouse pad , very lightweight , etc .",set up,easy,LAPTOP#USABILITY,['LAPTOP#OPERATION_PERFORMANCE'],LAPTOP#USABILITY
+"i ' m four months into owning this lean , mean , little machine .",machine,mean,LAPTOP#GENERAL,['LAPTOP#DESIGN_FEATURES'],LAPTOP#GENERAL
+cons : no usb ports .,usb ports,cons,PORTS#OPERATION_PERFORMANCE,['PORTS#DESIGN_FEATURES'],PORTS#GENERAL

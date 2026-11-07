@@ -1,0 +1,25 @@
+{
+  "domain": "laptop",
+  "split": "test",
+  "provider": "qwen",
+  "model": "Qwen/Qwen3-4B-Instruct-2507",
+  "prompt_opts": {
+    "mostra_score": false,
+    "mostra_prior": false,
+    "glossa_attributi": true,
+    "few_shot": true,
+    "chiedi_motivazione": false,
+    "conservativo": true
+  },
+  "n_casi": 753,
+  "accuracy": 0.5444887118193891,
+  "acc_top1_subset": 0.5976095617529881,
+  "oracle_subset": 0.8671978751660027,
+  "cambi": 273,
+  "cambi_buoni": 67,
+  "cambi_cattivi": 107,
+  "parsing": {
+    "ok": 706,
+    "invalida": 47
+  }
+}

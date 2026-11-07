@@ -1,0 +1,7 @@
+provider,opzioni,n,accuracy,vs_top1,netto,parsing_ko
+gemini,glossa_attributi+few_shot+conservativo,100,0.63,0.0,0,0
+gemini,glossa_attributi,100,0.6,-0.03,-3,0
+gemini,glossa_attributi+conservativo,100,0.6,-0.03,-3,0
+qwen,glossa_attributi+few_shot+conservativo,296,0.5473,-0.0709,-21,11
+qwen,glossa_attributi+conservativo,296,0.5338,-0.0845,-25,62
+qwen,glossa_attributi,296,0.5169,-0.1014,-30,66

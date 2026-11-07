@@ -1,0 +1,40 @@
+{
+  "scegli": {
+    "traces": [],
+    "train": [],
+    "demos": [],
+    "signature": {
+      "instructions": "1. PRIORITIZATION: The first candidate in the provided list is the model's most confident prediction. You must trust this prediction unless you identify an objective, undeniable error in the category domain or attribute. Do not change the first candidate due to minor ambiguity or subjective preference.\n2. ENTITY ALIGNMENT: Focus on the subject identified in the sentence. If the subject relates to the tangible product or consumption experience (e.g., food, drink, physical features), prioritize categories related to those entities before resorting to generic 'RESTAURANT' or 'GENERAL' categories.\n3. ATTRIBUTE DEFINITIONS:\n   - QUALITY: Focus on the execution or standard of the product/service.\n   - PRICES: Focus strictly on financial cost or value.\n   - STYLE_OPTIONS: Focus on physical variety or availability of choices.\n   - GENERAL: Use only when the sentiment is broad and cannot be mapped to the above specific attributes.\n4. TASK BOUNDARY: You must select exactly one category from the list. Prioritize the provided list structure. If in doubt, select the first candidate.",
+      "fields": [
+        {
+          "prefix": "Sentence:",
+          "description": "The review sentence."
+        },
+        {
+          "prefix": "Aspect:",
+          "description": "The aspect term, or (implicit)."
+        },
+        {
+          "prefix": "Opinion:",
+          "description": "The opinion term, or (implicit)."
+        },
+        {
+          "prefix": "Candidates:",
+          "description": "Numbered list of candidate categories."
+        },
+        {
+          "prefix": "Category:",
+          "description": "Exactly one category from the list."
+        }
+      ]
+    },
+    "lm": null
+  },
+  "metadata": {
+    "dependency_versions": {
+      "python": "3.13",
+      "dspy": "3.3.1",
+      "cloudpickle": "3.1"
+    }
+  }
+}

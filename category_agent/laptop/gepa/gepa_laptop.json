@@ -1,0 +1,68 @@
+{
+  "domain": "laptop",
+  "modulo_lm": "unsloth/Qwen3.5-4B-GGUF",
+  "reflection_lm": "gemini/gemini-2.5-flash-lite",
+  "gepa_auto": "light",
+  "n_train": 60,
+  "n_val": 60,
+  "n_test": 60,
+  "chiamate_gemini": 59,
+  "chiamate_locali": 863,
+  "errore_gepa": null,
+  "iniziale": {
+    "validation": {
+      "nome": "iniziale / validation",
+      "n": 60,
+      "accuracy": 0.5333333333333333,
+      "top1": 0.6,
+      "oracle": 0.85,
+      "cambi": 14,
+      "cambi_buoni": 3,
+      "cambi_cattivi": 7,
+      "netto": -4,
+      "parse_ko": 0
+    },
+    "test": {
+      "nome": "iniziale / test",
+      "n": 60,
+      "accuracy": 0.5,
+      "top1": 0.5833333333333334,
+      "oracle": 0.8333333333333334,
+      "cambi": 12,
+      "cambi_buoni": 1,
+      "cambi_cattivi": 6,
+      "netto": -5,
+      "parse_ko": 0
+    }
+  },
+  "gepa": {
+    "validation": {
+      "nome": "GEPA / validation",
+      "n": 60,
+      "accuracy": 0.7,
+      "top1": 0.6,
+      "oracle": 0.85,
+      "cambi": 14,
+      "cambi_buoni": 7,
+      "cambi_cattivi": 1,
+      "netto": 6,
+      "parse_ko": 0
+    },
+    "test": {
+      "nome": "GEPA / test",
+      "n": 60,
+      "accuracy": 0.55,
+      "top1": 0.5833333333333334,
+      "oracle": 0.8333333333333334,
+      "cambi": 16,
+      "cambi_buoni": 1,
+      "cambi_cattivi": 3,
+      "netto": -2,
+      "parse_ko": 0
+    }
+  },
+  "istruzione_iniziale": "Choose the correct aspect category from a closed list of candidates.\n\nThe part before the # symbol (the entity) is almost always already correct among\nthe candidates. The difficulty lies in choosing the ATTRIBUTE after the #, which\ndepends on WHAT the opinion says about the aspect.\n\nThe attribute after # has these meanings:\nGENERAL: overall judgment, no specific aspect referenced.\nQUALITY: build quality, reliability, durability, manufacturing defects.\nDESIGN_FEATURES: physical appearance, size, materials, design choices.\nOPERATION_PERFORMANCE: speed, responsiveness, how it works during use.\nUSABILITY: ease of use, comfort, user experience.\nPRICE: cost, value for money.\nPORTABILITY: weight, portability, battery life on the go.\nCONNECTIVITY: ports, wireless, connections.\n\nThe first candidate is the classifier's top choice and is correct about\n60% of the time. Change it only if you are confident it is\nwrong. If the distinction is genuinely ambiguous, keep the first candidate.\n\nAnswer with the exact category name, copied from the candidate list.",
+  "istruzioni_gepa": {
+    "scegli": "Choose the correct aspect category from a closed list of candidates.\n\nThe part before the # symbol (the entity) is almost always already correct among\nthe candidates. The difficulty lies in choosing the ATTRIBUTE after the #, which\ndepends on WHAT the opinion says about the aspect.\n\nThe attribute after # has these meanings:\nGENERAL: Overall judgment or sentiment about the entity, or a positive/negative descriptor of a specific *feature* when it doesn't relate to the feature's physical characteristics, design, or performance. For example, saying a \"backlighting is great\" falls under GENERAL.\nQUALITY: Build quality, reliability, durability, manufacturing defects. Concerns about how well it's made or if it will last. This category also applies to issues with *support* or *service* that indicate a lack of quality or a defect in handling problems (e.g., \"refused to fix it\").\nDESIGN_FEATURES: Physical appearance, aesthetic choices, materials used, shape, size, specific design elements (e.g., button placement, screen bezels).\nOPERATION_PERFORMANCE: Speed, responsiveness, how it works during use, functionality. This category should be chosen when the opinion describes how well the device *operates*, its *speed*, or how a feature *functions* (e.g., \"work nearly across the board\").\nUSABILITY: Ease of use, comfort, user experience, intuitiveness.\nPRICE: Cost, value for money. This category should be chosen when the opinion explicitly refers to the *cost* or *value* of the item.\nPORTABILITY: Weight, portability, battery life *when on the go*.\nCONNECTIVITY: Ports, wireless, connections.\n\nThe first candidate is the classifier's top choice and is correct about\n60% of the time. Change it only if you are confident it is\nwrong. If the distinction is genuinely ambiguous or subtle, keep the first candidate. Do not overrule the first candidate unless there is a clear reason based on the definitions. Specifically, if an opinion mentions speed or how well something works, it is likely OPERATION_PERFORMANCE, not PRICE, even if price is also mentioned in the sentence.\n\nAnswer with the exact category name, copied from the candidate list."
+  }
+}
