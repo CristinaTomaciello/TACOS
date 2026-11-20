@@ -1,0 +1,52 @@
+{
+  "pipeline": "final: GLiNER2.5 -> candidates relation + cartesian -> GLiNER2.5-Decide _s1neg",
+  "domain": "laptop",
+  "stage2_variant": "hier",
+  "stage2_checkpoint": "/workspace/pipeline_gliner25/results_step2/laptop/seed_42_hier_splittasks_s1neg/training/best",
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "torch": "2.11.0+cu128",
+  "date": "2026-11-16T16:43:25",
+  "n_sentences": 816,
+  "n_repeats": 3,
+  "n_params_stage1_plus_stage2": 680025644,
+  "stage1_threshold": 0.5,
+  "linked_threshold": 0.7,
+  "linked_threshold_cart": 0.8,
+  "stage1_batch_size": 16,
+  "stage2_batch_size": 8,
+  "stage1_max_len": 256,
+  "stage2_max_len": 256,
+  "stage1_seconds_mean": 6.549691234870504,
+  "stage2_seconds_mean": 31.67128873694067,
+  "total_seconds_mean": 38.220979971811175,
+  "total_seconds_std": 3.623191495887149,
+  "total_seconds_min": 34.34425544179976,
+  "ms_per_sentence_mean": 46.83943623996468,
+  "sentences_per_second_mean": 21.349531084807825,
+  "peak_gpu_memory_gb": 2.914257526397705,
+  "candidates": 2658,
+  "candidates_cartesian": 1657,
+  "candidates_per_sentence": 3.2573529411764706,
+  "pairs_kept_by_linked": 987,
+  "quadruples_predicted": 987,
+  "runs": [
+    {
+      "stage1_s": 5.805209181737155,
+      "stage2_s": 28.539046260062605,
+      "total_s": 34.34425544179976
+    },
+    {
+      "stage1_s": 5.989618634805083,
+      "stage2_s": 32.807456445880234,
+      "total_s": 38.79707508068532
+    },
+    {
+      "stage1_s": 7.854245888069272,
+      "stage2_s": 33.66736350487918,
+      "total_s": 41.52160939294845
+    }
+  ],
+  "check_stage1_sentences_different_from_saved": 0,
+  "check_ACOS_f1_this_run": 0.43397106859542695,
+  "check_ACOS_f1_reported": 0.43397106859542695
+}

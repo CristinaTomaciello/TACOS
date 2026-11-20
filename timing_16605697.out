@@ -1,0 +1,6 @@
+Nodo: faretra | GPU: 3 | Inizio: Mon 16 Nov 2026 03:35:26 PM CET
+Unable to find image 'timing_env:latest' locally
+docker: Error response from daemon: pull access denied for timing_env, repository does not exist or may require 'docker login'
+
+Run 'docker run --help' for more information
+Fine: Mon 16 Nov 2026 03:35:28 PM CET

@@ -1,0 +1,51 @@
+{
+  "pipeline": "ModernBERT: Step 1 (BIO+CRF, implicit from [CLS]) -> cartesian product -> Step 2 (cross-encoder, 'invalid' threshold)",
+  "domain": "restaurant",
+  "mode": "batched",
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "torch": "2.11.0+cu128",
+  "transformers": "4.49.0",
+  "date": "2026-11-16T16:46:26",
+  "n_sentences": 583,
+  "n_repeats": 3,
+  "n_warmup_sentences": 16,
+  "n_params_step1_plus_step2": 298075488,
+  "model_loading_included": false,
+  "precision": "AMP (autocast fp16)",
+  "invalid_threshold": 0.8000000000000005,
+  "stage1_batch_size": 16,
+  "stage2_batch_size": 32,
+  "stage1_max_len": 128,
+  "stage2_max_len": 128,
+  "stage1_seconds_mean": 2.8250085723896823,
+  "stage2_seconds_mean": 2.377720017762234,
+  "total_seconds_mean": 5.202728590151916,
+  "total_seconds_std": 0.22241032088822635,
+  "total_seconds_min": 4.987315868027508,
+  "ms_per_sentence_mean": 8.924062761838622,
+  "sentences_per_second_mean": 112.05658528940806,
+  "peak_gpu_memory_gb": 1.3324670791625977,
+  "candidates": 1337,
+  "candidates_per_sentence": 2.293310463121784,
+  "quadruples_predicted": 787,
+  "runs": [
+    {
+      "stage1_s": 2.968856019899249,
+      "stage2_s": 2.462675463873893,
+      "total_s": 5.431531483773142
+    },
+    {
+      "stage1_s": 2.7087103095836937,
+      "stage2_s": 2.4806281090714037,
+      "total_s": 5.1893384186550975
+    },
+    {
+      "stage1_s": 2.7974593876861036,
+      "stage2_s": 2.1898564803414047,
+      "total_s": 4.987315868027508
+    }
+  ],
+  "check_sentences_different_from_saved_predictions": 0,
+  "check_ACOS_f1_this_run": 0.4768056371109806,
+  "check_ACOS_f1_reported": 0.4768056371109806
+}

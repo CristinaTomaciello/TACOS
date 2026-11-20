@@ -1,0 +1,456 @@
+Nodo: moro232 | GPU: 0 | Inizio: Mon Nov 16 04:33:21 PM UTC 2026
+
+== common
+  OK       common/evaluator.py
+  OK       common/acos_report.py
+
+== GLiNER2 joint
+  OK       gliner2/data/restaurant/test.jsonl
+  OK       gliner2/data/restaurant/schema_metadata.json
+  OK       gliner2/data/laptop/test.jsonl
+  OK       gliner2/data/laptop/schema_metadata.json
+  OK       gliner2/results_finetuning/restaurant/best_model
+  OK       gliner2/results_finetuning/laptop_epochs10/best_model
+  OK       gliner2/results_finetuning_v2/restaurant/best_model
+  OK       gliner2/results_finetuning_v2/laptop/best_model
+
+== GLiNER2.5 joint
+  OK       gliner25/data/restaurant/test.jsonl
+  OK       gliner25/data/restaurant/schema_metadata.json
+  OK       gliner25/data_shared_prefix/laptop/test.jsonl
+  OK       gliner25/data_shared_prefix/laptop/schema_metadata.json
+  OK       gliner25/results_finetuning/restaurant/seed_42/training/best
+  OK       gliner25/results_finetuning/laptop_shared_prefix/seed_42_20260918_141412/training/best
+  OK       gliner25/results_finetuning_v2/restaurant/seed_42/training/best
+  OK       gliner25/results_finetuning_v2/laptop_shared_prefix/seed_42_20260924_141604/training/best
+
+== GLiNER2.5 pipeline
+  OK       pipeline_gliner25/data/restaurant/step1/gold_test_canonical.jsonl
+  OK       pipeline_gliner25/data/restaurant/step1/schema_metadata.json
+  OK       pipeline_gliner25/data/restaurant/step2_decide/schema_step2.json
+  OK       pipeline_gliner25/results_step1/restaurant/seed_42/training/best
+  OK       pipeline_gliner25/results_step1/restaurant/seed_42/dev/selection.json
+  OK       pipeline_gliner25/results_step1/restaurant/seed_42/test/pair_predictions.jsonl
+  OK       pipeline_gliner25/results_step2/restaurant/seed_42_splittasks_s1neg/training/best
+  OK       pipeline_gliner25/results_pipeline_full/restaurant/seed_42_cart_s1neg/test/reports.json
+  OK       pipeline_gliner25/data/laptop/step1/gold_test_canonical.jsonl
+  OK       pipeline_gliner25/data/laptop/step1/schema_metadata.json
+  OK       pipeline_gliner25/data/laptop/step2_decide_hier/schema_step2.json
+  OK       pipeline_gliner25/results_step1/laptop/seed_42/training/best
+  OK       pipeline_gliner25/results_step1/laptop/seed_42/dev/selection.json
+  OK       pipeline_gliner25/results_step1/laptop/seed_42/test/pair_predictions.jsonl
+  OK       pipeline_gliner25/results_step2/laptop/seed_42_hier_splittasks_s1neg/training/best
+  OK       pipeline_gliner25/results_pipeline_full/laptop/seed_42_hier_cart_s1neg/test/reports.json
+
+== ModernBERT pipeline
+  OK       src/acos_model.py
+  OK       src/acos_utils.py
+  OK       baseline_moderbert_seed42/models/best_multitask_extractor_restaurant/pytorch_model.bin
+  OK       baseline_moderbert_seed42/models/best_model_restaurant
+  OK       baseline_moderbert_seed42/models/best_classifier_restaurant/pytorch_model.bin
+  OK       baseline_moderbert_seed42/data/data_coppie/restaurant_categories.pkl
+  OK       baseline_moderbert_seed42/results/results_step2/risultati_step2_rest/test_step2_restaurant.json
+  OK       baseline_moderbert_seed42/results/pred_e2e_restaurant.pt
+  OK       baseline_moderbert_seed42/results/e2e_restaurant.json
+  OK       baseline_moderbert_seed42/models/best_multitask_extractor_laptop/pytorch_model.bin
+  OK       baseline_moderbert_seed42/models/best_model_laptop
+  OK       baseline_moderbert_seed42/models/best_classifier_laptop/pytorch_model.bin
+  OK       baseline_moderbert_seed42/data/data_coppie/laptop_categories.pkl
+  OK       baseline_moderbert_seed42/results/results_step2/risultati_step2_laptop/test_step2_laptop.json
+  OK       baseline_moderbert_seed42/results/pred_e2e_laptop.pt
+  OK       baseline_moderbert_seed42/results/e2e_laptop.json
+
+All files present.
+Traceback (most recent call last):
+  File "/workspace/timing/time_modernbert.py", line 156, in <module>
+GPU: NVIDIA GeForce RTX 3090 | torch 2.11.0+cu128 | transformers 4.49.0 | src: /workspace/src
+    w_sp = run_step1(model_1, texts[:args.warmup], bs["step1_bs"])                        # warm-up
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/timing/time_modernbert.py", line 94, in run_step1
+    o = model_1(input_ids=enc["input_ids"], attention_mask=enc["attention_mask"])
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1779, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1790, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/src/acos_model.py", line 61, in forward
+    outputs = self.bert(input_ids=input_ids, attention_mask=attention_mask)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1779, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1790, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/transformers/models/modernbert/modeling_modernbert.py", line 958, in forward
+    hidden_states = self.embeddings(input_ids=input_ids, inputs_embeds=inputs_embeds)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1779, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1790, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/transformers/models/modernbert/modeling_modernbert.py", line 217, in forward
+    self.compiled_embeddings(input_ids)
+  File "/usr/local/lib/python3.11/site-packages/torch/_dynamo/eval_frame.py", line 1038, in compile_wrapper
+    raise e.remove_dynamo_frames() from None  # see TORCHDYNAMO_VERBOSE=1
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/torch/_inductor/compile_fx.py", line 1053, in _compile_fx_inner
+    raise InductorError(e, currentframe()).with_traceback(
+  File "/usr/local/lib/python3.11/site-packages/torch/_inductor/compile_fx.py", line 1037, in _compile_fx_inner
+    mb_compiled_graph = fx_codegen_and_compile(
+                        ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/torch/_inductor/compile_fx.py", line 1798, in fx_codegen_and_compile
+    return scheme.codegen_and_compile(gm, example_inputs, inputs_to_check, graph_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/torch/_inductor/compile_fx.py", line 1570, in codegen_and_compile
+    compiled_module = graph.compile_to_module()
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/torch/_inductor/graph.py", line 2499, in compile_to_module
+    return self._compile_to_module()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/torch/_inductor/graph.py", line 2505, in _compile_to_module
+    self.codegen_with_cpp_wrapper() if self.cpp_wrapper else self.codegen()
+                                                             ^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/torch/_inductor/graph.py", line 2441, in codegen
+    self.scheduler.codegen()
+  File "/usr/local/lib/python3.11/site-packages/torch/_inductor/scheduler.py", line 6592, in codegen
+    self._codegen_partitions()
+  File "/usr/local/lib/python3.11/site-packages/torch/_inductor/scheduler.py", line 6732, in _codegen_partitions
+    self._codegen(partition)
+  File "/usr/local/lib/python3.11/site-packages/torch/_inductor/scheduler.py", line 6838, in _codegen
+    self.get_backend(device).codegen_node(node)
+  File "/usr/local/lib/python3.11/site-packages/torch/_inductor/codegen/cuda_combined_scheduling.py", line 152, in codegen_node
+    return self._triton_scheduling.codegen_node(node)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/torch/_inductor/codegen/simd.py", line 1841, in codegen_node
+    return self._codegen_nodes(nodes, coalesce_analysis)  # type: ignore[arg-type]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/torch/_inductor/codegen/simd.py", line 1814, in _codegen_nodes
+    return self.codegen_node_schedule(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/torch/_inductor/codegen/simd.py", line 1921, in codegen_node_schedule
+    src_code = kernel.codegen_kernel()
+               ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/torch/_inductor/codegen/triton.py", line 5492, in codegen_kernel
+    **self.inductor_meta_common(),
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/torch/_inductor/codegen/triton.py", line 5286, in inductor_meta_common
+    "backend_hash": torch.utils._triton.triton_hash_with_backend(),
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/torch/utils/_triton.py", line 200, in triton_hash_with_backend
+    backend = triton_backend()
+              ^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/torch/utils/_triton.py", line 192, in triton_backend
+    target = driver.active.get_current_target()
+             ^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/triton/runtime/driver.py", line 28, in active
+    self._active = self.default
+                   ^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/triton/runtime/driver.py", line 22, in default
+    self._default = _create_driver()
+                    ^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/triton/runtime/driver.py", line 10, in _create_driver
+    return active_drivers[0]()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/triton/backends/nvidia/driver.py", line 720, in __init__
+    self.utils = CudaUtils()  # TODO: make static
+                 ^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/triton/backends/nvidia/driver.py", line 62, in __init__
+    mod = compile_module_from_src(
+          ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/triton/runtime/build.py", line 93, in compile_module_from_src
+    so = _build(name, src_path, tmpdir, library_dirs or [], include_dirs or [], libraries or [], ccflags or [])
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/triton/runtime/build.py", line 32, in _build
+    raise RuntimeError(
+torch._inductor.exc.InductorError: RuntimeError: Failed to find C compiler. Please specify via CC environment variable or set triton.knobs.build.impl.
+
+Set TORCHDYNAMO_VERBOSE=1 for the internal stack trace (please do this especially if you're reporting a bug to PyTorch). For even more developer context, set TORCH_LOGS="+dynamo"
+
+/usr/local/lib/python3.11/site-packages/gliner2/models/boundary/model.py:1147: RuntimeWarning: Encoder rejected attn_implementation='sdpa'; falling back to 'eager' (DebertaV2Model does not support an attention implementation through torch.nn.functional.scaled_dot_product_attention yet. Please request the support for this architecture: https://github.com/huggingface/transformers/issues/28005. If you believe this error is a bug, please open an issue in Transformers GitHub repository and load your model with the argument `attn_implementation="eager"` meanwhile. Example: `model = AutoModel.from_pretrained("openai/whisper-tiny", attn_implementation="eager")`)
+  self.encoder = self._load_encoder(
+slurmstepd: error: *** JOB 16605765 ON moro232 CANCELLED AT 2026-11-16T16:35:47 ***
+============================================================
+🧠 Model Configuration
+============================================================
+Encoder model      : microsoft/deberta-v3-large
+Counting layer     : count_lstm
+Token pooling      : first
+============================================================
+Run 1/3: Stage 1 4.6s | Stage 2 19.1s | total 23.7s
+Run 2/3: Stage 1 4.2s | Stage 2 19.1s | total 23.3s
+Run 3/3: Stage 1 3.6s | Stage 2 19.3s | total 22.8s
+
+restaurant | NVIDIA GeForce RTX 3090 | 583 test sentences
+Total (mean of 3): 23.3s ± 0.4 | Stage 1 4.1s + Stage 2 19.2s
+Per sentence: 39.9 ms | peak memory 3.90 GB
+check_stage1_sentences_different_from_saved: 0
+check_ACOS_f1_this_run: 0.5874799357945425
+check_ACOS_f1_reported: 0.5874799357945425
+Saved: /workspace/pipeline_gliner25/results_timing/restaurant/timing_end_to_end_final_cart_s1neg_NVIDIA-GeForce-RTX-3090_20261116_163611.json
+============================================================
+🧠 Model Configuration
+============================================================
+Encoder model      : microsoft/deberta-v3-base
+Counting layer     : count_lstm_v2
+Token pooling      : first
+============================================================
+gliner2 v1 restaurant | NVIDIA GeForce RTX 3090 | 583 sentences | checkpoint /workspace/gliner2/results_finetuning/restaurant/best_model
+Run 1: 5.04 s (8.6 ms/sentence)
+Run 2: 4.35 s (7.5 ms/sentence)
+Run 3: 4.16 s (7.1 ms/sentence)
+{
+  "ms_per_sentence": 7.749784679251646,
+  "total_std_s": 0.46311244869799273,
+  "batch_size": 16,
+  "test_acos_f1": 46.8937875751503,
+  "expected_test_acos_f1": 46.89
+}
+Saved: /workspace/inference_timing/gliner2_joint_v1_restaurant_NVIDIA-GeForce-RTX-3090.json
+/usr/local/lib/python3.11/site-packages/gliner2/models/boundary/model.py:1147: RuntimeWarning: Encoder rejected attn_implementation='sdpa'; falling back to 'eager' (DebertaV2Model does not support an attention implementation through torch.nn.functional.scaled_dot_product_attention yet. Please request the support for this architecture: https://github.com/huggingface/transformers/issues/28005. If you believe this error is a bug, please open an issue in Transformers GitHub repository and load your model with the argument `attn_implementation="eager"` meanwhile. Example: `model = AutoModel.from_pretrained("openai/whisper-tiny", attn_implementation="eager")`)
+  self.encoder = self._load_encoder(
+gliner25 v1 restaurant | NVIDIA GeForce RTX 3090 | 583 sentences | checkpoint /workspace/gliner25/results_finetuning/restaurant/seed_42/training/best
+Run 1: 14.95 s (25.6 ms/sentence)
+Run 2: 14.53 s (24.9 ms/sentence)
+Run 3: 14.27 s (24.5 ms/sentence)
+{
+  "ms_per_sentence": 25.01717548691729,
+  "total_std_s": 0.3426099770050416,
+  "batch_size": 16,
+  "test_acos_f1": 43.59737939249553,
+  "expected_test_acos_f1": 43.6
+}
+Saved: /workspace/inference_timing/gliner25_joint_v1_restaurant_NVIDIA-GeForce-RTX-3090.json
+============================================================
+🧠 Model Configuration
+============================================================
+Encoder model      : microsoft/deberta-v3-base
+Counting layer     : count_lstm_v2
+Token pooling      : first
+============================================================
+gliner2 v2 restaurant | NVIDIA GeForce RTX 3090 | 583 sentences | checkpoint /workspace/gliner2/results_finetuning_v2/restaurant/best_model
+Run 1: 4.90 s (8.4 ms/sentence)
+Run 2: 4.25 s (7.3 ms/sentence)
+Run 3: 4.29 s (7.4 ms/sentence)
+{
+  "ms_per_sentence": 7.684945829613097,
+  "total_std_s": 0.36209655804999086,
+  "batch_size": 16,
+  "test_acos_f1": 48.65220249835634,
+  "expected_test_acos_f1": 48.65
+}
+Saved: /workspace/inference_timing/gliner2_joint_v2_restaurant_NVIDIA-GeForce-RTX-3090.json
+/usr/local/lib/python3.11/site-packages/gliner2/models/boundary/model.py:1147: RuntimeWarning: Encoder rejected attn_implementation='sdpa'; falling back to 'eager' (DebertaV2Model does not support an attention implementation through torch.nn.functional.scaled_dot_product_attention yet. Please request the support for this architecture: https://github.com/huggingface/transformers/issues/28005. If you believe this error is a bug, please open an issue in Transformers GitHub repository and load your model with the argument `attn_implementation="eager"` meanwhile. Example: `model = AutoModel.from_pretrained("openai/whisper-tiny", attn_implementation="eager")`)
+  self.encoder = self._load_encoder(
+gliner25 v2 restaurant | NVIDIA GeForce RTX 3090 | 583 sentences | checkpoint /workspace/gliner25/results_finetuning_v2/restaurant/seed_42/training/best
+Run 1: 19.26 s (33.0 ms/sentence)
+Run 2: 16.45 s (28.2 ms/sentence)
+Run 3: 16.38 s (28.1 ms/sentence)
+{
+  "ms_per_sentence": 29.781605579755592,
+  "total_std_s": 1.643833263380243,
+  "batch_size": 16,
+  "test_acos_f1": 41.9612314709236,
+  "expected_test_acos_f1": 41.96
+}
+Saved: /workspace/inference_timing/gliner25_joint_v2_restaurant_NVIDIA-GeForce-RTX-3090.json
+Traceback (most recent call last):
+  File "/workspace/timing/time_modernbert.py", line 156, in <module>
+    w_sp = run_step1(model_1, texts[:args.warmup], bs["step1_bs"])                        # warm-up
+GPU: NVIDIA GeForce RTX 3090 | torch 2.11.0+cu128 | transformers 4.49.0 | src: /workspace/src
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/timing/time_modernbert.py", line 94, in run_step1
+    o = model_1(input_ids=enc["input_ids"], attention_mask=enc["attention_mask"])
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1779, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1790, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/src/acos_model.py", line 61, in forward
+    outputs = self.bert(input_ids=input_ids, attention_mask=attention_mask)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1779, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1790, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/transformers/models/modernbert/modeling_modernbert.py", line 958, in forward
+    hidden_states = self.embeddings(input_ids=input_ids, inputs_embeds=inputs_embeds)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1779, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1790, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/transformers/models/modernbert/modeling_modernbert.py", line 217, in forward
+    self.compiled_embeddings(input_ids)
+  File "/usr/local/lib/python3.11/site-packages/torch/_dynamo/eval_frame.py", line 1038, in compile_wrapper
+    raise e.remove_dynamo_frames() from None  # see TORCHDYNAMO_VERBOSE=1
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/torch/_inductor/compile_fx.py", line 1053, in _compile_fx_inner
+    raise InductorError(e, currentframe()).with_traceback(
+  File "/usr/local/lib/python3.11/site-packages/torch/_inductor/compile_fx.py", line 1037, in _compile_fx_inner
+    mb_compiled_graph = fx_codegen_and_compile(
+                        ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/torch/_inductor/compile_fx.py", line 1798, in fx_codegen_and_compile
+    return scheme.codegen_and_compile(gm, example_inputs, inputs_to_check, graph_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/torch/_inductor/compile_fx.py", line 1570, in codegen_and_compile
+    compiled_module = graph.compile_to_module()
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/torch/_inductor/graph.py", line 2499, in compile_to_module
+    return self._compile_to_module()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/torch/_inductor/graph.py", line 2505, in _compile_to_module
+    self.codegen_with_cpp_wrapper() if self.cpp_wrapper else self.codegen()
+                                                             ^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/torch/_inductor/graph.py", line 2441, in codegen
+    self.scheduler.codegen()
+  File "/usr/local/lib/python3.11/site-packages/torch/_inductor/scheduler.py", line 6592, in codegen
+    self._codegen_partitions()
+  File "/usr/local/lib/python3.11/site-packages/torch/_inductor/scheduler.py", line 6732, in _codegen_partitions
+    self._codegen(partition)
+  File "/usr/local/lib/python3.11/site-packages/torch/_inductor/scheduler.py", line 6838, in _codegen
+    self.get_backend(device).codegen_node(node)
+  File "/usr/local/lib/python3.11/site-packages/torch/_inductor/codegen/cuda_combined_scheduling.py", line 152, in codegen_node
+    return self._triton_scheduling.codegen_node(node)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/torch/_inductor/codegen/simd.py", line 1841, in codegen_node
+    return self._codegen_nodes(nodes, coalesce_analysis)  # type: ignore[arg-type]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/torch/_inductor/codegen/simd.py", line 1814, in _codegen_nodes
+    return self.codegen_node_schedule(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/torch/_inductor/codegen/simd.py", line 1921, in codegen_node_schedule
+    src_code = kernel.codegen_kernel()
+               ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/torch/_inductor/codegen/triton.py", line 5492, in codegen_kernel
+    **self.inductor_meta_common(),
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/torch/_inductor/codegen/triton.py", line 5286, in inductor_meta_common
+    "backend_hash": torch.utils._triton.triton_hash_with_backend(),
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/torch/utils/_triton.py", line 200, in triton_hash_with_backend
+    backend = triton_backend()
+              ^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/torch/utils/_triton.py", line 192, in triton_backend
+    target = driver.active.get_current_target()
+             ^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/triton/runtime/driver.py", line 28, in active
+    self._active = self.default
+                   ^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/triton/runtime/driver.py", line 22, in default
+    self._default = _create_driver()
+                    ^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/triton/runtime/driver.py", line 10, in _create_driver
+    return active_drivers[0]()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/triton/backends/nvidia/driver.py", line 720, in __init__
+    self.utils = CudaUtils()  # TODO: make static
+                 ^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/triton/backends/nvidia/driver.py", line 62, in __init__
+    mod = compile_module_from_src(
+          ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/triton/runtime/build.py", line 93, in compile_module_from_src
+    so = _build(name, src_path, tmpdir, library_dirs or [], include_dirs or [], libraries or [], ccflags or [])
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/triton/runtime/build.py", line 32, in _build
+    raise RuntimeError(
+torch._inductor.exc.InductorError: RuntimeError: Failed to find C compiler. Please specify via CC environment variable or set triton.knobs.build.impl.
+
+Set TORCHDYNAMO_VERBOSE=1 for the internal stack trace (please do this especially if you're reporting a bug to PyTorch). For even more developer context, set TORCH_LOGS="+dynamo"
+
+/usr/local/lib/python3.11/site-packages/gliner2/models/boundary/model.py:1147: RuntimeWarning: Encoder rejected attn_implementation='sdpa'; falling back to 'eager' (DebertaV2Model does not support an attention implementation through torch.nn.functional.scaled_dot_product_attention yet. Please request the support for this architecture: https://github.com/huggingface/transformers/issues/28005. If you believe this error is a bug, please open an issue in Transformers GitHub repository and load your model with the argument `attn_implementation="eager"` meanwhile. Example: `model = AutoModel.from_pretrained("openai/whisper-tiny", attn_implementation="eager")`)
+  self.encoder = self._load_encoder(
+============================================================
+🧠 Model Configuration
+============================================================
+Encoder model      : microsoft/deberta-v3-large
+Counting layer     : count_lstm
+Token pooling      : first
+============================================================
+Run 1/3: Stage 1 5.8s | Stage 2 28.5s | total 34.3s
+Run 2/3: Stage 1 6.0s | Stage 2 32.8s | total 38.8s
+Run 3/3: Stage 1 7.9s | Stage 2 33.7s | total 41.5s
+
+laptop | NVIDIA GeForce RTX 3090 | 816 test sentences
+Total (mean of 3): 38.2s ± 3.6 | Stage 1 6.5s + Stage 2 31.7s
+Per sentence: 46.8 ms | peak memory 2.91 GB
+check_stage1_sentences_different_from_saved: 0
+check_ACOS_f1_this_run: 0.43397106859542695
+check_ACOS_f1_reported: 0.43397106859542695
+Saved: /workspace/pipeline_gliner25/results_timing/laptop/timing_end_to_end_final_cart_s1neg_NVIDIA-GeForce-RTX-3090_20261116_164325.json
+============================================================
+🧠 Model Configuration
+============================================================
+Encoder model      : microsoft/deberta-v3-base
+Counting layer     : count_lstm_v2
+Token pooling      : first
+============================================================
+gliner2 v1 laptop | NVIDIA GeForce RTX 3090 | 816 sentences | checkpoint /workspace/gliner2/results_finetuning/laptop_epochs10/best_model
+Run 1: 9.72 s (11.9 ms/sentence)
+Run 2: 9.25 s (11.3 ms/sentence)
+Run 3: 9.50 s (11.6 ms/sentence)
+{
+  "ms_per_sentence": 11.632113054575811,
+  "total_std_s": 0.23641177398171995,
+  "batch_size": 16,
+  "test_acos_f1": 35.82395087001024,
+  "expected_test_acos_f1": 35.82
+}
+Saved: /workspace/inference_timing/gliner2_joint_v1_laptop_NVIDIA-GeForce-RTX-3090.json
+/usr/local/lib/python3.11/site-packages/gliner2/models/boundary/model.py:1147: RuntimeWarning: Encoder rejected attn_implementation='sdpa'; falling back to 'eager' (DebertaV2Model does not support an attention implementation through torch.nn.functional.scaled_dot_product_attention yet. Please request the support for this architecture: https://github.com/huggingface/transformers/issues/28005. If you believe this error is a bug, please open an issue in Transformers GitHub repository and load your model with the argument `attn_implementation="eager"` meanwhile. Example: `model = AutoModel.from_pretrained("openai/whisper-tiny", attn_implementation="eager")`)
+  self.encoder = self._load_encoder(
+gliner25 v1 laptop | NVIDIA GeForce RTX 3090 | 816 sentences | checkpoint /workspace/gliner25/results_finetuning/laptop_shared_prefix/seed_42_20260918_141412/training/best
+Run 1: 57.12 s (70.0 ms/sentence)
+Run 2: 59.04 s (72.4 ms/sentence)
+Run 3: 47.22 s (57.9 ms/sentence)
+{
+  "ms_per_sentence": 66.73756158842973,
+  "total_std_s": 6.345168966610756,
+  "batch_size": 16,
+  "test_acos_f1": 31.52610441767068,
+  "expected_test_acos_f1": 31.51
+}
+Saved: /workspace/inference_timing/gliner25_joint_v1_laptop_NVIDIA-GeForce-RTX-3090.json
+============================================================
+🧠 Model Configuration
+============================================================
+Encoder model      : microsoft/deberta-v3-base
+Counting layer     : count_lstm_v2
+Token pooling      : first
+============================================================
+gliner2 v2 laptop | NVIDIA GeForce RTX 3090 | 816 sentences | checkpoint /workspace/gliner2/results_finetuning_v2/laptop/best_model
+Run 1: 12.99 s (15.9 ms/sentence)
+Run 2: 14.10 s (17.3 ms/sentence)
+Run 3: 17.94 s (22.0 ms/sentence)
+{
+  "ms_per_sentence": 18.39437872704782,
+  "total_std_s": 2.597411689186199,
+  "batch_size": 16,
+  "test_acos_f1": 35.29411764705882,
+  "expected_test_acos_f1": 35.29
+}
+Saved: /workspace/inference_timing/gliner2_joint_v2_laptop_NVIDIA-GeForce-RTX-3090.json
+/usr/local/lib/python3.11/site-packages/gliner2/models/boundary/model.py:1147: RuntimeWarning: Encoder rejected attn_implementation='sdpa'; falling back to 'eager' (DebertaV2Model does not support an attention implementation through torch.nn.functional.scaled_dot_product_attention yet. Please request the support for this architecture: https://github.com/huggingface/transformers/issues/28005. If you believe this error is a bug, please open an issue in Transformers GitHub repository and load your model with the argument `attn_implementation="eager"` meanwhile. Example: `model = AutoModel.from_pretrained("openai/whisper-tiny", attn_implementation="eager")`)
+  self.encoder = self._load_encoder(
+gliner25 v2 laptop | NVIDIA GeForce RTX 3090 | 816 sentences | checkpoint /workspace/gliner25/results_finetuning_v2/laptop_shared_prefix/seed_42_20260924_141604/training/best
+Run 1: 73.73 s (90.4 ms/sentence)
+Run 2: 68.16 s (83.5 ms/sentence)
+Run 3: 69.21 s (84.8 ms/sentence)
+{
+  "ms_per_sentence": 86.23515322098349,
+  "total_std_s": 2.961157987885979,
+  "batch_size": 16,
+  "test_acos_f1": 31.9661733615222,
+  "expected_test_acos_f1": 31.97
+}
+Saved: /workspace/inference_timing/gliner25_joint_v2_laptop_NVIDIA-GeForce-RTX-3090.json

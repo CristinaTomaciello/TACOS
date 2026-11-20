@@ -1,0 +1,51 @@
+{
+  "pipeline": "ModernBERT: Step 1 (BIO+CRF, implicit from [CLS]) -> cartesian product -> Step 2 (cross-encoder, 'invalid' threshold)",
+  "domain": "laptop",
+  "mode": "per_sentence",
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "torch": "2.11.0+cu128",
+  "transformers": "4.49.0",
+  "date": "2026-11-16T16:58:06",
+  "n_sentences": 816,
+  "n_repeats": 3,
+  "n_warmup_sentences": 16,
+  "n_params_step1_plus_step2": 298407696,
+  "model_loading_included": false,
+  "precision": "AMP (autocast fp16)",
+  "invalid_threshold": 0.7800000000000005,
+  "stage1_batch_size": 1,
+  "stage2_batch_size": 1,
+  "stage1_max_len": 128,
+  "stage2_max_len": 128,
+  "stage1_seconds_mean": 32.172762804975115,
+  "stage2_seconds_mean": 56.41019437011952,
+  "total_seconds_mean": 88.58295717509463,
+  "total_seconds_std": 0.1705431707361097,
+  "total_seconds_min": 88.45576984714717,
+  "ms_per_sentence_mean": 108.55754555771402,
+  "sentences_per_second_mean": 9.21170421514694,
+  "peak_gpu_memory_gb": 1.2648768424987793,
+  "candidates": 1474,
+  "candidates_per_sentence": 1.8063725490196079,
+  "quadruples_predicted": 744,
+  "runs": [
+    {
+      "stage1_s": 32.337763980962336,
+      "stage2_s": 56.438988666050136,
+      "total_s": 88.77675264701247
+    },
+    {
+      "stage1_s": 32.09801617404446,
+      "stage2_s": 56.35775367310271,
+      "total_s": 88.45576984714717
+    },
+    {
+      "stage1_s": 32.08250825991854,
+      "stage2_s": 56.43384077120572,
+      "total_s": 88.51634903112426
+    }
+  ],
+  "check_sentences_different_from_saved_predictions": 1,
+  "check_ACOS_f1_this_run": 0.3768421052631579,
+  "check_ACOS_f1_reported": 0.37664387164650187
+}

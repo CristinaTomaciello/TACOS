@@ -1,0 +1,28 @@
+{
+  "model": "gliner2_joint",
+  "version": "v1",
+  "domain": "laptop",
+  "checkpoint": "/workspace/gliner2/results_finetuning/laptop_epochs10/best_model",
+  "threshold": 0.5,
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "torch": "2.11.0+cu128",
+  "python": "3.11.18",
+  "dtype": "torch.float32",
+  "n_params": 208476821,
+  "n_sentences": 816,
+  "batch_size": 16,
+  "warmup_sentences": 16,
+  "n_reps": 3,
+  "times_s": [
+    8.255349056329578,
+    7.714582235086709,
+    7.531939579639584
+  ],
+  "total_mean_s": 7.833956957018624,
+  "total_std_s": 0.3761888633631574,
+  "ms_per_sentence": 9.600437447326746,
+  "peak_gpu_memory_gb": 1.4843711853027344,
+  "same_output_across_reps": true,
+  "test_acos_f1": 35.82395087001024,
+  "expected_test_acos_f1": 35.82
+}

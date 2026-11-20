@@ -1,0 +1,28 @@
+{
+  "model": "gliner2_joint",
+  "version": "v1",
+  "domain": "restaurant",
+  "checkpoint": "/workspace/gliner2/results_finetuning/restaurant/best_model",
+  "threshold": 0.5,
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "torch": "2.11.0+cu128",
+  "python": "3.11.18",
+  "dtype": "torch.float32",
+  "n_params": 208476821,
+  "n_sentences": 583,
+  "batch_size": 16,
+  "warmup_sentences": 16,
+  "n_reps": 3,
+  "times_s": [
+    8.417434446979314,
+    6.876387248747051,
+    7.600599549245089
+  ],
+  "total_mean_s": 7.631473748323818,
+  "total_std_s": 0.7709873727379988,
+  "ms_per_sentence": 13.0900064293719,
+  "peak_gpu_memory_gb": 1.3946609497070312,
+  "same_output_across_reps": true,
+  "test_acos_f1": 46.8937875751503,
+  "expected_test_acos_f1": 46.89
+}

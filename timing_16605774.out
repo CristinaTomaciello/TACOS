@@ -1,0 +1,246 @@
+Nodo: moro232 | GPU: 0 | Inizio: Mon Nov 16 04:41:36 PM UTC 2026
+
+== common
+  OK       common/evaluator.py
+  OK       common/acos_report.py
+
+== GLiNER2 joint
+  OK       gliner2/data/restaurant/test.jsonl
+  OK       gliner2/data/restaurant/schema_metadata.json
+  OK       gliner2/data/laptop/test.jsonl
+  OK       gliner2/data/laptop/schema_metadata.json
+  OK       gliner2/results_finetuning/restaurant/best_model
+  OK       gliner2/results_finetuning/laptop_epochs10/best_model
+  OK       gliner2/results_finetuning_v2/restaurant/best_model
+  OK       gliner2/results_finetuning_v2/laptop/best_model
+
+== GLiNER2.5 joint
+  OK       gliner25/data/restaurant/test.jsonl
+  OK       gliner25/data/restaurant/schema_metadata.json
+  OK       gliner25/data_shared_prefix/laptop/test.jsonl
+  OK       gliner25/data_shared_prefix/laptop/schema_metadata.json
+  OK       gliner25/results_finetuning/restaurant/seed_42/training/best
+  OK       gliner25/results_finetuning/laptop_shared_prefix/seed_42_20260918_141412/training/best
+  OK       gliner25/results_finetuning_v2/restaurant/seed_42/training/best
+  OK       gliner25/results_finetuning_v2/laptop_shared_prefix/seed_42_20260924_141604/training/best
+
+== GLiNER2.5 pipeline
+  OK       pipeline_gliner25/data/restaurant/step1/gold_test_canonical.jsonl
+  OK       pipeline_gliner25/data/restaurant/step1/schema_metadata.json
+  OK       pipeline_gliner25/data/restaurant/step2_decide/schema_step2.json
+  OK       pipeline_gliner25/results_step1/restaurant/seed_42/training/best
+  OK       pipeline_gliner25/results_step1/restaurant/seed_42/dev/selection.json
+  OK       pipeline_gliner25/results_step1/restaurant/seed_42/test/pair_predictions.jsonl
+  OK       pipeline_gliner25/results_step2/restaurant/seed_42_splittasks_s1neg/training/best
+  OK       pipeline_gliner25/results_pipeline_full/restaurant/seed_42_cart_s1neg/test/reports.json
+  OK       pipeline_gliner25/data/laptop/step1/gold_test_canonical.jsonl
+  OK       pipeline_gliner25/data/laptop/step1/schema_metadata.json
+  OK       pipeline_gliner25/data/laptop/step2_decide_hier/schema_step2.json
+  OK       pipeline_gliner25/results_step1/laptop/seed_42/training/best
+  OK       pipeline_gliner25/results_step1/laptop/seed_42/dev/selection.json
+  OK       pipeline_gliner25/results_step1/laptop/seed_42/test/pair_predictions.jsonl
+  OK       pipeline_gliner25/results_step2/laptop/seed_42_hier_splittasks_s1neg/training/best
+  OK       pipeline_gliner25/results_pipeline_full/laptop/seed_42_hier_cart_s1neg/test/reports.json
+
+== ModernBERT pipeline
+  OK       src/acos_model.py
+  OK       src/acos_utils.py
+  OK       baseline_moderbert_seed42/models/best_multitask_extractor_restaurant/pytorch_model.bin
+  OK       baseline_moderbert_seed42/models/best_model_restaurant
+  OK       baseline_moderbert_seed42/models/best_classifier_restaurant/pytorch_model.bin
+  OK       baseline_moderbert_seed42/data/data_coppie/restaurant_categories.pkl
+  OK       baseline_moderbert_seed42/results/results_step2/risultati_step2_rest/test_step2_restaurant.json
+  OK       baseline_moderbert_seed42/results/pred_e2e_restaurant.pt
+  OK       baseline_moderbert_seed42/results/e2e_restaurant.json
+  OK       baseline_moderbert_seed42/models/best_multitask_extractor_laptop/pytorch_model.bin
+  OK       baseline_moderbert_seed42/models/best_model_laptop
+  OK       baseline_moderbert_seed42/models/best_classifier_laptop/pytorch_model.bin
+  OK       baseline_moderbert_seed42/data/data_coppie/laptop_categories.pkl
+  OK       baseline_moderbert_seed42/results/results_step2/risultati_step2_laptop/test_step2_laptop.json
+  OK       baseline_moderbert_seed42/results/pred_e2e_laptop.pt
+  OK       baseline_moderbert_seed42/results/e2e_laptop.json
+
+All files present.
+GPU: NVIDIA GeForce RTX 3090 | torch 2.11.0+cu128 | transformers 4.49.0 | src: /workspace/src
+restaurant per_sentence | Step 1 29.3s | Step 2 47.4s | total 76.7s (+- 4.5) | 132 ms/sentence | pairs 1334 | sentences different from saved 0 | F1 0.4768 (reported 0.4768)
+Saved: /workspace/baseline_moderbert_seed42/results/timing_end_to_end_modernbert_per_sentence_NVIDIA-GeForce-RTX-3090_restaurant.json
+restaurant batched      | Step 1 2.8s | Step 2 2.4s | total 5.2s (+- 0.2) | 9 ms/sentence | pairs 1337 | sentences different from saved 0 | F1 0.4768 (reported 0.4768)
+Saved: /workspace/baseline_moderbert_seed42/results/timing_end_to_end_modernbert_batched_NVIDIA-GeForce-RTX-3090_restaurant.json
+/usr/local/lib/python3.11/site-packages/gliner2/models/boundary/model.py:1147: RuntimeWarning: Encoder rejected attn_implementation='sdpa'; falling back to 'eager' (DebertaV2Model does not support an attention implementation through torch.nn.functional.scaled_dot_product_attention yet. Please request the support for this architecture: https://github.com/huggingface/transformers/issues/28005. If you believe this error is a bug, please open an issue in Transformers GitHub repository and load your model with the argument `attn_implementation="eager"` meanwhile. Example: `model = AutoModel.from_pretrained("openai/whisper-tiny", attn_implementation="eager")`)
+  self.encoder = self._load_encoder(
+============================================================
+🧠 Model Configuration
+============================================================
+Encoder model      : microsoft/deberta-v3-large
+Counting layer     : count_lstm
+Token pooling      : first
+============================================================
+Run 1/3: Stage 1 5.9s | Stage 2 22.2s | total 28.2s
+Run 2/3: Stage 1 10.4s | Stage 2 30.7s | total 41.1s
+Run 3/3: Stage 1 4.3s | Stage 2 24.3s | total 28.6s
+
+restaurant | NVIDIA GeForce RTX 3090 | 583 test sentences
+Total (mean of 3): 32.6s ± 7.3 | Stage 1 6.9s + Stage 2 25.8s
+Per sentence: 56.0 ms | peak memory 3.90 GB
+check_stage1_sentences_different_from_saved: 0
+check_ACOS_f1_this_run: 0.5874799357945425
+check_ACOS_f1_reported: 0.5874799357945425
+Saved: /workspace/pipeline_gliner25/results_timing/restaurant/timing_end_to_end_final_cart_s1neg_NVIDIA-GeForce-RTX-3090_20261116_164853.json
+============================================================
+🧠 Model Configuration
+============================================================
+Encoder model      : microsoft/deberta-v3-base
+Counting layer     : count_lstm_v2
+Token pooling      : first
+============================================================
+gliner2 v1 restaurant | NVIDIA GeForce RTX 3090 | 583 sentences | checkpoint /workspace/gliner2/results_finetuning/restaurant/best_model
+Run 1: 8.42 s (14.4 ms/sentence)
+Run 2: 6.88 s (11.8 ms/sentence)
+Run 3: 7.60 s (13.0 ms/sentence)
+{
+  "ms_per_sentence": 13.0900064293719,
+  "total_std_s": 0.7709873727379988,
+  "batch_size": 16,
+  "test_acos_f1": 46.8937875751503,
+  "expected_test_acos_f1": 46.89
+}
+Saved: /workspace/inference_timing/gliner2_joint_v1_restaurant_NVIDIA-GeForce-RTX-3090.json
+/usr/local/lib/python3.11/site-packages/gliner2/models/boundary/model.py:1147: RuntimeWarning: Encoder rejected attn_implementation='sdpa'; falling back to 'eager' (DebertaV2Model does not support an attention implementation through torch.nn.functional.scaled_dot_product_attention yet. Please request the support for this architecture: https://github.com/huggingface/transformers/issues/28005. If you believe this error is a bug, please open an issue in Transformers GitHub repository and load your model with the argument `attn_implementation="eager"` meanwhile. Example: `model = AutoModel.from_pretrained("openai/whisper-tiny", attn_implementation="eager")`)
+  self.encoder = self._load_encoder(
+gliner25 v1 restaurant | NVIDIA GeForce RTX 3090 | 583 sentences | checkpoint /workspace/gliner25/results_finetuning/restaurant/seed_42/training/best
+Run 1: 25.57 s (43.9 ms/sentence)
+Run 2: 23.99 s (41.2 ms/sentence)
+Run 3: 23.71 s (40.7 ms/sentence)
+{
+  "ms_per_sentence": 41.89365050260759,
+  "total_std_s": 0.9983879104070644,
+  "batch_size": 16,
+  "test_acos_f1": 43.59737939249553,
+  "expected_test_acos_f1": 43.6
+}
+Saved: /workspace/inference_timing/gliner25_joint_v1_restaurant_NVIDIA-GeForce-RTX-3090.json
+============================================================
+🧠 Model Configuration
+============================================================
+Encoder model      : microsoft/deberta-v3-base
+Counting layer     : count_lstm_v2
+Token pooling      : first
+============================================================
+gliner2 v2 restaurant | NVIDIA GeForce RTX 3090 | 583 sentences | checkpoint /workspace/gliner2/results_finetuning_v2/restaurant/best_model
+Run 1: 8.03 s (13.8 ms/sentence)
+Run 2: 7.62 s (13.1 ms/sentence)
+Run 3: 7.56 s (13.0 ms/sentence)
+{
+  "ms_per_sentence": 13.270845741625681,
+  "total_std_s": 0.25387807852377997,
+  "batch_size": 16,
+  "test_acos_f1": 48.65220249835634,
+  "expected_test_acos_f1": 48.65
+}
+Saved: /workspace/inference_timing/gliner2_joint_v2_restaurant_NVIDIA-GeForce-RTX-3090.json
+/usr/local/lib/python3.11/site-packages/gliner2/models/boundary/model.py:1147: RuntimeWarning: Encoder rejected attn_implementation='sdpa'; falling back to 'eager' (DebertaV2Model does not support an attention implementation through torch.nn.functional.scaled_dot_product_attention yet. Please request the support for this architecture: https://github.com/huggingface/transformers/issues/28005. If you believe this error is a bug, please open an issue in Transformers GitHub repository and load your model with the argument `attn_implementation="eager"` meanwhile. Example: `model = AutoModel.from_pretrained("openai/whisper-tiny", attn_implementation="eager")`)
+  self.encoder = self._load_encoder(
+gliner25 v2 restaurant | NVIDIA GeForce RTX 3090 | 583 sentences | checkpoint /workspace/gliner25/results_finetuning_v2/restaurant/seed_42/training/best
+Run 1: 22.85 s (39.2 ms/sentence)
+Run 2: 19.30 s (33.1 ms/sentence)
+Run 3: 19.24 s (33.0 ms/sentence)
+{
+  "ms_per_sentence": 35.10094535009368,
+  "total_std_s": 2.065286223254348,
+  "batch_size": 16,
+  "test_acos_f1": 41.9612314709236,
+  "expected_test_acos_f1": 41.96
+}
+Saved: /workspace/inference_timing/gliner25_joint_v2_restaurant_NVIDIA-GeForce-RTX-3090.json
+GPU: NVIDIA GeForce RTX 3090 | torch 2.11.0+cu128 | transformers 4.49.0 | src: /workspace/src
+laptop     per_sentence | Step 1 32.2s | Step 2 56.4s | total 88.6s (+- 0.2) | 109 ms/sentence | pairs 1474 | sentences different from saved 1 | F1 0.3768 (reported 0.3766)
+Saved: /workspace/baseline_moderbert_seed42/results/timing_end_to_end_modernbert_per_sentence_NVIDIA-GeForce-RTX-3090_laptop.json
+laptop     batched      | Step 1 2.4s | Step 2 2.6s | total 5.0s (+- 0.0) | 6 ms/sentence | pairs 1474 | sentences different from saved 1 | F1 0.3764 (reported 0.3766)
+Saved: /workspace/baseline_moderbert_seed42/results/timing_end_to_end_modernbert_batched_NVIDIA-GeForce-RTX-3090_laptop.json
+/usr/local/lib/python3.11/site-packages/gliner2/models/boundary/model.py:1147: RuntimeWarning: Encoder rejected attn_implementation='sdpa'; falling back to 'eager' (DebertaV2Model does not support an attention implementation through torch.nn.functional.scaled_dot_product_attention yet. Please request the support for this architecture: https://github.com/huggingface/transformers/issues/28005. If you believe this error is a bug, please open an issue in Transformers GitHub repository and load your model with the argument `attn_implementation="eager"` meanwhile. Example: `model = AutoModel.from_pretrained("openai/whisper-tiny", attn_implementation="eager")`)
+  self.encoder = self._load_encoder(
+============================================================
+🧠 Model Configuration
+============================================================
+Encoder model      : microsoft/deberta-v3-large
+Counting layer     : count_lstm
+Token pooling      : first
+============================================================
+Run 1/3: Stage 1 5.9s | Stage 2 28.1s | total 33.9s
+Run 2/3: Stage 1 5.7s | Stage 2 28.0s | total 33.8s
+Run 3/3: Stage 1 4.9s | Stage 2 26.8s | total 31.7s
+
+laptop | NVIDIA GeForce RTX 3090 | 816 test sentences
+Total (mean of 3): 33.1s ± 1.3 | Stage 1 5.5s + Stage 2 27.6s
+Per sentence: 40.6 ms | peak memory 2.91 GB
+check_stage1_sentences_different_from_saved: 0
+check_ACOS_f1_this_run: 0.43397106859542695
+check_ACOS_f1_reported: 0.43397106859542695
+Saved: /workspace/pipeline_gliner25/results_timing/laptop/timing_end_to_end_final_cart_s1neg_NVIDIA-GeForce-RTX-3090_20261116_170048.json
+============================================================
+🧠 Model Configuration
+============================================================
+Encoder model      : microsoft/deberta-v3-base
+Counting layer     : count_lstm_v2
+Token pooling      : first
+============================================================
+gliner2 v1 laptop | NVIDIA GeForce RTX 3090 | 816 sentences | checkpoint /workspace/gliner2/results_finetuning/laptop_epochs10/best_model
+Run 1: 8.26 s (10.1 ms/sentence)
+Run 2: 7.71 s (9.5 ms/sentence)
+Run 3: 7.53 s (9.2 ms/sentence)
+{
+  "ms_per_sentence": 9.600437447326746,
+  "total_std_s": 0.3761888633631574,
+  "batch_size": 16,
+  "test_acos_f1": 35.82395087001024,
+  "expected_test_acos_f1": 35.82
+}
+Saved: /workspace/inference_timing/gliner2_joint_v1_laptop_NVIDIA-GeForce-RTX-3090.json
+/usr/local/lib/python3.11/site-packages/gliner2/models/boundary/model.py:1147: RuntimeWarning: Encoder rejected attn_implementation='sdpa'; falling back to 'eager' (DebertaV2Model does not support an attention implementation through torch.nn.functional.scaled_dot_product_attention yet. Please request the support for this architecture: https://github.com/huggingface/transformers/issues/28005. If you believe this error is a bug, please open an issue in Transformers GitHub repository and load your model with the argument `attn_implementation="eager"` meanwhile. Example: `model = AutoModel.from_pretrained("openai/whisper-tiny", attn_implementation="eager")`)
+  self.encoder = self._load_encoder(
+gliner25 v1 laptop | NVIDIA GeForce RTX 3090 | 816 sentences | checkpoint /workspace/gliner25/results_finetuning/laptop_shared_prefix/seed_42_20260918_141412/training/best
+Run 1: 45.25 s (55.5 ms/sentence)
+Run 2: 44.74 s (54.8 ms/sentence)
+Run 3: 44.79 s (54.9 ms/sentence)
+{
+  "ms_per_sentence": 55.05694693914658,
+  "total_std_s": 0.2801319969360671,
+  "batch_size": 16,
+  "test_acos_f1": 31.52610441767068,
+  "expected_test_acos_f1": 31.51
+}
+Saved: /workspace/inference_timing/gliner25_joint_v1_laptop_NVIDIA-GeForce-RTX-3090.json
+============================================================
+🧠 Model Configuration
+============================================================
+Encoder model      : microsoft/deberta-v3-base
+Counting layer     : count_lstm_v2
+Token pooling      : first
+============================================================
+gliner2 v2 laptop | NVIDIA GeForce RTX 3090 | 816 sentences | checkpoint /workspace/gliner2/results_finetuning_v2/laptop/best_model
+Run 1: 8.24 s (10.1 ms/sentence)
+Run 2: 7.68 s (9.4 ms/sentence)
+Run 3: 7.38 s (9.0 ms/sentence)
+{
+  "ms_per_sentence": 9.516170232981334,
+  "total_std_s": 0.4385610193210032,
+  "batch_size": 16,
+  "test_acos_f1": 35.29411764705882,
+  "expected_test_acos_f1": 35.29
+}
+Saved: /workspace/inference_timing/gliner2_joint_v2_laptop_NVIDIA-GeForce-RTX-3090.json
+/usr/local/lib/python3.11/site-packages/gliner2/models/boundary/model.py:1147: RuntimeWarning: Encoder rejected attn_implementation='sdpa'; falling back to 'eager' (DebertaV2Model does not support an attention implementation through torch.nn.functional.scaled_dot_product_attention yet. Please request the support for this architecture: https://github.com/huggingface/transformers/issues/28005. If you believe this error is a bug, please open an issue in Transformers GitHub repository and load your model with the argument `attn_implementation="eager"` meanwhile. Example: `model = AutoModel.from_pretrained("openai/whisper-tiny", attn_implementation="eager")`)
+  self.encoder = self._load_encoder(
+gliner25 v2 laptop | NVIDIA GeForce RTX 3090 | 816 sentences | checkpoint /workspace/gliner25/results_finetuning_v2/laptop_shared_prefix/seed_42_20260924_141604/training/best
+Run 1: 55.66 s (68.2 ms/sentence)
+Run 2: 55.90 s (68.5 ms/sentence)
+Run 3: 55.20 s (67.7 ms/sentence)
+{
+  "ms_per_sentence": 68.12018241936468,
+  "total_std_s": 0.35121256089173725,
+  "batch_size": 16,
+  "test_acos_f1": 31.9661733615222,
+  "expected_test_acos_f1": 31.97
+}
+Saved: /workspace/inference_timing/gliner25_joint_v2_laptop_NVIDIA-GeForce-RTX-3090.json
+Fine: Mon Nov 16 05:07:39 PM UTC 2026
