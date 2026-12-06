@@ -94,8 +94,7 @@ All models are evaluated using exact quadruple micro-F1 (`(Aspect, Category, Opi
 │   ├── acos_report.py                                  # Micro/macro metrics, EA/IA/EO/IO & cardinality breakdowns
 │   └── evaluator.py                                    # Official string-level ACOS quadruple evaluator
 ├── data_quad/                                      # Raw Restaurant-ACOS & Laptop-ACOS TSV splits
-├── data_parsing/                                   # Parsed intermediate pickle splits
-├── training/                                       # Legacy GLiNER2 & ModernBERT training notebooks
+├── data_parsing/                                   # Parsed intermediate pickle splits                                
 ├── timing/ & inference_timing/                     # Latency benchmarking scripts & GPU timing logs
 ├── docker/ & build/                                # Dockerfiles & shell scripts for reproducible execution
 └── README.md
